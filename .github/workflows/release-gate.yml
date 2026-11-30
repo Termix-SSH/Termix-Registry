@@ -309,7 +309,7 @@ jobs:
             -v "$PWD/dist/plugins:/app/dist/plugins:ro" -v hostile-data:/app/data \
             --security-opt no-new-privileges:true --tmpfs /tmp \
             --cap-drop ALL --cap-add CHOWN --cap-add DAC_OVERRIDE --cap-add FOWNER \
-            --cap-add SETUID --cap-add SETGID --cap-add NET_ADMIN \
+            --cap-add SETUID --cap-add SETGID --cap-add KILL --cap-add NET_ADMIN \
             termix-hostile
           for _ in $(seq 1 120); do
             if curl -fsS http://localhost:8080/health > /dev/null; then exit 0; fi
