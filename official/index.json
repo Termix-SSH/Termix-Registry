@@ -23,7 +23,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-01T23:49:39.376Z",
+  "updatedAt": "2026-12-01T23:58:14.343Z",
   "plugins": [
     {
       "id": "acme-ssl",
@@ -1985,6 +1985,37 @@
       "versions": [],
       "gated": [
         {
+          "version": "1.2.1",
+          "api": "2",
+          "url": "https://github.com/Termix-SSH/Plugin-Classic-Layout/releases/download/v1.2.1/classic-layout-1.2.1.tmxplug",
+          "sha256": "228d34b125507ad165ebe7aaa39b17700001607c21b8ba3a35b727e6952a62a6",
+          "signature": "Li+8ziZ9/jJDqynaNvxs0JmaDGAd9EpU5y6y9mql7dgAOwewe4VK1z63eyr1cMFYu1VeVFcBTWA+RzCaxs8hAA==",
+          "size": 2389408,
+          "capabilities": [
+            "files:own",
+            "network:serve",
+            "settings:read-core",
+            "ui:layout",
+            "ui:surface"
+          ],
+          "engine": {
+            "api": "^2.6.0",
+            "termix": ">=26.11.2-0"
+          },
+          "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-Classic-Layout/releases/tag/v1.2.1",
+          "notes": "### Added\n\n- Pick IPv4 or IPv6 for a host in the host editor\n- Host rows show the icon a plugin gives a host\n- Desktop app settings: a switch to keep logins of web pages after a restart, on desktop apps that support it\n\n### Changed\n\n- Group host click settings and label the desktop connection source\n- Desktop app settings: a switch to turn hardware acceleration off\n\n### Fixed\n\n- Searching a host or host defaults now finds plugin sections like Tmux Monitor by name\n- Drop a folder onto another folder to nest it, and find the drag toggle next to Sort\n- Hosts stopped pulsing as checking when host status checks are turned off\n- API keys made from your account or a user's page can now pick their access, instead of always being read only",
+          "provenance": {
+            "url": "https://github.com/Termix-SSH/Plugin-Classic-Layout/releases/download/v1.2.1/classic-layout-1.2.1.tmxplug.sigstore.json"
+          },
+          "publishedAt": "2026-12-01T23:36:30.000Z",
+          "signatures": [
+            {
+              "keyId": "a7b173b2ec703171",
+              "sig": "KHs4xddK3UGtC2ujk9lvTEQ1UvEsDAlQ35arLbJF1a18XTrMmcBppqJ0BGC2QYVlFVln7kEHa3ZAObbeCHTyBg=="
+            }
+          ]
+        },
+        {
           "version": "1.2.0",
           "api": "2",
           "url": "https://github.com/Termix-SSH/Plugin-Classic-Layout/releases/download/v1.2.0/classic-layout-1.2.0.tmxplug",
@@ -2003,11 +2034,11 @@
             "termix": ">=26.11.2-0"
           },
           "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-Classic-Layout/releases/tag/v1.2.0",
-          "notes": "### Added\n\n- Report a bug opens the diagnostics report on Termix 26.11.3 and newer, so the issue gets a file with logs and errors attached\n- Settings has a Diagnostics item for admins on Termix 26.11.3 and newer that opens the diagnostics page\n- Hosts and credentials: Pick from a vault fills the username and password with references from a secret source, with the Secret Sources plugin\n- Create folder suggests your existing folders as you type the name, so a subfolder lands under the right parent\n\n### Fixed\n\n- Quick Connect: pressing Enter connects again instead of saying nothing installed can connect\n- The Import / Export menu in the Hosts panel shows its items again instead of an error\n- The orange line under the open tab stays the full tab width when a tab gets a new button, like Share",
           "provenance": {
             "url": "https://github.com/Termix-SSH/Plugin-Classic-Layout/releases/download/v1.2.0/classic-layout-1.2.0.tmxplug.sigstore.json"
           },
           "publishedAt": "2026-11-21T08:08:56.000Z",
+          "notes": "### Added\n\n- Report a bug opens the diagnostics report on Termix 26.11.3 and newer, so the issue gets a file with logs and errors attached\n- Settings has a Diagnostics item for admins on Termix 26.11.3 and newer that opens the diagnostics page\n- Hosts and credentials: Pick from a vault fills the username and password with references from a secret source, with the Secret Sources plugin\n- Create folder suggests your existing folders as you type the name, so a subfolder lands under the right parent\n\n### Fixed\n\n- Quick Connect: pressing Enter connects again instead of saying nothing installed can connect\n- The Import / Export menu in the Hosts panel shows its items again instead of an error\n- The orange line under the open tab stays the full tab width when a tab gets a new button, like Share",
           "signatures": [
             {
               "keyId": "a7b173b2ec703171",
@@ -3588,6 +3619,46 @@
       ],
       "gated": [
         {
+          "version": "1.4.0",
+          "api": "2",
+          "url": "https://github.com/Termix-SSH/Plugin-File-Manager/releases/download/v1.4.0/file-manager-1.4.0.tmxplug",
+          "sha256": "df80118513472f061dde08df53d6585a5ac2d4f0ed0b595750b8c1e6918b6b61",
+          "signature": "6DUR16dyg2op559IlllcserFW/+PWfOLSXOuGYWDHgCtMQKRCWvMMvfKbi6mDBhILTzgML9zLAOHHY9k4eZ0Cw==",
+          "size": 8893271,
+          "capabilities": [
+            "hosts:read",
+            "credentials:use",
+            "credentials:read",
+            "ssh:connect",
+            "db:own",
+            "network:serve",
+            "ui:surface",
+            "events:core",
+            "kv:own",
+            "files:own",
+            "users:impersonate",
+            "desktop:local",
+            "operations:provide",
+            "network:sockets"
+          ],
+          "engine": {
+            "api": "^2.7.0",
+            "termix": ">=26.11.3-0"
+          },
+          "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-File-Manager/releases/tag/v1.4.0",
+          "notes": "### Added\n\n- Assistant and MCP actions to read and write text files on a host\n- A Properties window with file details and folder sizes\n\n### Changed\n\n- Downloads go straight from the server to your browser, so the save dialog shows at once and big files never have to fit in memory first. Needs Termix 26.12.0\n\n### Fixed\n\n- File Manager connections were missing from recent host activity\n- Copy to host and other transfers show their progress and errors again, instead of failing without a word\n- File uploads fall back to SSH when the host's SFTP server is missing and exits with code 127\n- Desktop app: download remote folders from the File Manager context menu, including nested files and empty folders\n- Archive creation explains missing tools and permission failures on the remote host",
+          "provenance": {
+            "url": "https://github.com/Termix-SSH/Plugin-File-Manager/releases/download/v1.4.0/file-manager-1.4.0.tmxplug.sigstore.json"
+          },
+          "publishedAt": "2026-12-01T23:35:56.000Z",
+          "signatures": [
+            {
+              "keyId": "a7b173b2ec703171",
+              "sig": "jcm1dZrAl23qNnEgd4yaTlhUxt5mjFbuGonhPPFJEI6pd5qXXeTu2KrV51Gq2CFbyoMr4fXKfRJ9nrEtb3csBQ=="
+            }
+          ]
+        },
+        {
           "version": "1.3.0",
           "api": "2",
           "url": "https://github.com/Termix-SSH/Plugin-File-Manager/releases/download/v1.3.0/file-manager-1.3.0.tmxplug",
@@ -3615,11 +3686,11 @@
             "termix": ">=26.11.3-0"
           },
           "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-File-Manager/releases/tag/v1.3.0",
-          "notes": "### Added\n\n- A lock button in the toolbar that blocks moving, renaming, deleting, uploading, creating and saving files until you unlock it, so browsing can't change anything by mistake\n- Desktop app: Open externally works for pictures and other non text files too, and saves come back as they are\n- Desktop app: a setting to open chosen file types, or every file, outside Termix when you open them\n- The delete prompt has a Delete permanently checkbox that skips the Trash, and Shift+Delete opens it already ticked. Its text now says where the files go. Needs Termix 26.11.3\n- WebDAV hosts, like Nextcloud, ownCloud or a NAS: browse, upload, download, edit, rename and delete files over HTTP or HTTPS\n- SMB shares, like a Samba server, a NAS or a Windows share: browse and change files over SMB 2 with an NTLMv2 login\n- A protocol picker in the toolbar when a host has more than one way in, so a host with SSH can also open its SMB share or WebDAV\n\n### Fixed\n\n- A folder the host could not list shows the error instead of \"This folder is empty\"",
           "provenance": {
             "url": "https://github.com/Termix-SSH/Plugin-File-Manager/releases/download/v1.3.0/file-manager-1.3.0.tmxplug.sigstore.json"
           },
           "publishedAt": "2026-11-21T08:25:33.000Z",
+          "notes": "### Added\n\n- A lock button in the toolbar that blocks moving, renaming, deleting, uploading, creating and saving files until you unlock it, so browsing can't change anything by mistake\n- Desktop app: Open externally works for pictures and other non text files too, and saves come back as they are\n- Desktop app: a setting to open chosen file types, or every file, outside Termix when you open them\n- The delete prompt has a Delete permanently checkbox that skips the Trash, and Shift+Delete opens it already ticked. Its text now says where the files go. Needs Termix 26.11.3\n- WebDAV hosts, like Nextcloud, ownCloud or a NAS: browse, upload, download, edit, rename and delete files over HTTP or HTTPS\n- SMB shares, like a Samba server, a NAS or a Windows share: browse and change files over SMB 2 with an NTLMv2 login\n- A protocol picker in the toolbar when a host has more than one way in, so a host with SSH can also open its SMB share or WebDAV\n\n### Fixed\n\n- A folder the host could not list shows the error instead of \"This folder is empty\"",
           "signatures": [
             {
               "keyId": "a7b173b2ec703171",
@@ -4883,6 +4954,43 @@
       ],
       "gated": [
         {
+          "version": "1.6.0",
+          "api": "2",
+          "url": "https://github.com/Termix-SSH/Plugin-Host-Metrics/releases/download/v1.6.0/host-metrics-1.6.0.tmxplug",
+          "sha256": "40285ed0b5d791de6ceffa1d6cda798b328bde9c53a0adbde5068821f0640f3c",
+          "signature": "H6tmZOkO5qBXI2pVzRc2jrRzxUHdY/LltFWWdEnZiQ7UhVplgXEkmdYAajnv7KSbIjHGw4pQdcG7c+NRTQHVDQ==",
+          "size": 928002,
+          "capabilities": [
+            "hosts:read",
+            "credentials:use",
+            "credentials:read",
+            "ssh:connect",
+            "db:own",
+            "network:serve",
+            "ui:surface",
+            "events:core",
+            "users:impersonate",
+            "notify:send",
+            "operations:provide"
+          ],
+          "engine": {
+            "api": "^2.7.0",
+            "termix": ">=26.12.0-0"
+          },
+          "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-Host-Metrics/releases/tag/v1.6.0",
+          "notes": "### Added\n\n- Use a 24-hour clock by default in charts and recent logins, with a 12-hour option\n\n### Fixed\n\n- No longer starts every 10 minutes on an idle server just to clean up\n- Live updates on a macOS host now back off instead of polling and starting new streams forever",
+          "provenance": {
+            "url": "https://github.com/Termix-SSH/Plugin-Host-Metrics/releases/download/v1.6.0/host-metrics-1.6.0.tmxplug.sigstore.json"
+          },
+          "publishedAt": "2026-12-01T23:34:17.000Z",
+          "signatures": [
+            {
+              "keyId": "a7b173b2ec703171",
+              "sig": "iy/0tFTEuC0Q7m9YnWm5V3ctsdNYtgO6FZ8H69EBBqPktw3zI2ZeSY9p5zywnSYPwJEQU6VkzZlukxeIR0Q6BA=="
+            }
+          ]
+        },
+        {
           "version": "1.5.0",
           "api": "2",
           "url": "https://github.com/Termix-SSH/Plugin-Host-Metrics/releases/download/v1.5.0/host-metrics-1.5.0.tmxplug",
@@ -4907,11 +5015,11 @@
             "termix": ">=26.11.2-0"
           },
           "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-Host-Metrics/releases/tag/v1.5.0",
-          "notes": "### Added\n\n- A Main mount setting per host that picks which mount the disk card and dashboards show first\n\n### Fixed\n\n- The first sample after Termix starts no longer fails with \"probeTargets needs an acting user\"\n- Shared hosts with your own folder credentials show metrics instead of saying 'none' authentication is not supported",
           "provenance": {
             "url": "https://github.com/Termix-SSH/Plugin-Host-Metrics/releases/download/v1.5.0/host-metrics-1.5.0.tmxplug.sigstore.json"
           },
           "publishedAt": "2026-11-21T07:58:21.000Z",
+          "notes": "### Added\n\n- A Main mount setting per host that picks which mount the disk card and dashboards show first\n\n### Fixed\n\n- The first sample after Termix starts no longer fails with \"probeTargets needs an acting user\"\n- Shared hosts with your own folder credentials show metrics instead of saying 'none' authentication is not supported",
           "signatures": [
             {
               "keyId": "a7b173b2ec703171",
@@ -7278,6 +7386,7 @@
       "category": "Productivity",
       "repository": "https://github.com/Termix-SSH/Plugin-Original-Layout",
       "icon": "PanelsLeftBottom",
+      "video": "https://www.youtube.com/watch?v=3lH5TYudQ3g",
       "features": [
         "Floating sidebar with a card for each host folder",
         "Floating tab bar with rounded tabs over a framed tab area",
@@ -7292,9 +7401,37 @@
         "tabs",
         "themes"
       ],
-      "video": "https://www.youtube.com/watch?v=3lH5TYudQ3g",
       "versions": [],
       "gated": [
+        {
+          "version": "1.0.1",
+          "api": "2",
+          "url": "https://github.com/Termix-SSH/Plugin-Original-Layout/releases/download/v1.0.1/original-layout-1.0.1.tmxplug",
+          "sha256": "97de8338b468d05deba0501aef62230777d166fa38f6499afa28744b650b0bcc",
+          "signature": "yzNL/yQFa9c6eneEItivq4TH9kS12ywnLjflh/YwtgzOr57FCZvp8L/pfAzZbc+zfl7yGSLGCFtCDwv7QP9WBw==",
+          "size": 2291207,
+          "capabilities": [
+            "ui:layout",
+            "ui:surface",
+            "ui:theme"
+          ],
+          "engine": {
+            "api": "^2.6.0",
+            "termix": ">=26.11.2-0"
+          },
+          "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-Original-Layout/releases/tag/v1.0.1",
+          "notes": "### Added\n\n- Pick IPv4 or IPv6 for a host in the host editor\n- Host rows show the icon a plugin gives a host\n- Desktop app settings: a switch to keep logins of web pages after a restart, on desktop apps that support it\n\n### Changed\n\n- Group host click settings and label the desktop connection source\n- Desktop app settings: a switch to turn hardware acceleration off\n\n### Fixed\n\n- Searching a host or host defaults now finds plugin sections like Tmux Monitor by name\n- Drop a folder onto another folder to nest it, and find the drag toggle next to Sort\n- Hosts stopped pulsing as checking when host status checks are turned off\n- API keys made from your account or a user's page can now pick their access, instead of always being read only",
+          "provenance": {
+            "url": "https://github.com/Termix-SSH/Plugin-Original-Layout/releases/download/v1.0.1/original-layout-1.0.1.tmxplug.sigstore.json"
+          },
+          "publishedAt": "2026-12-01T23:35:29.000Z",
+          "signatures": [
+            {
+              "keyId": "a7b173b2ec703171",
+              "sig": "DenVWwgimKI88uIdWwnCVxSoKgmHh5tUay9QTC+8lceZeXH+wvg4vdam9mEJjurPan5P/seSFy/hlUKcY5leAQ=="
+            }
+          ]
+        },
         {
           "version": "1.0.0",
           "api": "2",
@@ -7312,11 +7449,11 @@
             "termix": ">=26.11.2-0"
           },
           "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-Original-Layout/releases/tag/v1.0.0",
-          "notes": "### Added\n\n- The Termix layout from before 2.3.0: a floating host sidebar, a floating tab bar and a framed tab area\n- A card for each host folder, with sub-folders and sub-hosts inside, that you can fold and that stays folded\n- Host rows with a status dot, buttons for the tools you use most and a menu for the rest\n- Host search by name or with tag:, name:, user:, ip:, port:, folder: and auth:\n- Apps menu in the sidebar with everything the icon rail had\n- Account menu at the bottom of the sidebar with Profile, Admin Settings, Plugins, Settings, theme and Log out\n- Rounded tabs with the open one underlined, plus Tools and Quick Connect buttons in the tab bar\n- Tools sidebar on the right for snippets, history and other panels\n- Original Dark and Original Light themes with the old colors\n- The old system font, white highlights, rounded corners and rounded sub-tab groups while the layout or an Original theme is on\n- Dashboard with the old header and links, and cards as separate boxes\n- Host Manager with Host Viewer, Add Host, Credentials Viewer and Add Credential tabs, and cards in folder sections\n- Settings, admin pages, host and credential editors, command palette and mobile bar from Classic Layout",
           "provenance": {
             "url": "https://github.com/Termix-SSH/Plugin-Original-Layout/releases/download/v1.0.0/original-layout-1.0.0.tmxplug.sigstore.json"
           },
           "publishedAt": "2026-11-21T10:18:45.000Z",
+          "notes": "### Added\n\n- The Termix layout from before 2.3.0: a floating host sidebar, a floating tab bar and a framed tab area\n- A card for each host folder, with sub-folders and sub-hosts inside, that you can fold and that stays folded\n- Host rows with a status dot, buttons for the tools you use most and a menu for the rest\n- Host search by name or with tag:, name:, user:, ip:, port:, folder: and auth:\n- Apps menu in the sidebar with everything the icon rail had\n- Account menu at the bottom of the sidebar with Profile, Admin Settings, Plugins, Settings, theme and Log out\n- Rounded tabs with the open one underlined, plus Tools and Quick Connect buttons in the tab bar\n- Tools sidebar on the right for snippets, history and other panels\n- Original Dark and Original Light themes with the old colors\n- The old system font, white highlights, rounded corners and rounded sub-tab groups while the layout or an Original theme is on\n- Dashboard with the old header and links, and cards as separate boxes\n- Host Manager with Host Viewer, Add Host, Credentials Viewer and Add Credential tabs, and cards in folder sections\n- Settings, admin pages, host and credential editors, command palette and mobile bar from Classic Layout",
           "signatures": [
             {
               "keyId": "a7b173b2ec703171",
@@ -10938,6 +11075,46 @@
       ],
       "gated": [
         {
+          "version": "1.6.0",
+          "api": "2",
+          "url": "https://github.com/Termix-SSH/Plugin-SSH-Terminal/releases/download/v1.6.0/ssh-terminal-1.6.0.tmxplug",
+          "sha256": "8608a9ae57fb1ded28ef69d139b5f66d97f6d4d9c947d887f1aef96fc6bea021",
+          "signature": "YhePkU47sDJPdc5yopD8uyR2A18L2HVi+hqpGdVXyKvUdwgUBAgPAFajCsAb/hdkwRSO1704Ajq4CG74VgyiCw==",
+          "size": 2973846,
+          "capabilities": [
+            "hosts:read",
+            "credentials:use",
+            "credentials:read",
+            "ssh:connect",
+            "ssh:transport",
+            "network:serve",
+            "db:own",
+            "events:core",
+            "ui:surface",
+            "desktop:local",
+            "notify:send",
+            "operations:provide",
+            "network:sockets",
+            "files:own"
+          ],
+          "engine": {
+            "api": "^2.7.0",
+            "termix": ">=26.11.2-0"
+          },
+          "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-SSH-Terminal/releases/tag/v1.6.0",
+          "notes": "### Added\n\n- Actions to run a command on a host and to open, type into, read and close a terminal session, for the assistant and MCP. A session opened this way shows in Open terminals with an AI badge, and you can open it in a tab to watch or take over\n\n### Changed\n\n- A PNG or JPEG over 16 megapixels (8 for a 16-bit PNG), or an interlaced PNG, is stored as it came instead of as an upright PNG, because converting it could run the terminal's backend out of memory\n- An image that would be over the 10 MB limit as a PNG, like most phone photos, is stored as it came instead of being refused, as long as the file itself is under 10 MB\n- An image file over 10 MB is refused right away instead of being converted first, even if it would fit as a PNG\n\n### Fixed\n\n- Select all inside tmux copies the whole pane history, not only the lines on screen\n- Pasting or dropping an image works again (needs Termix 26.11.3). Plugins can't load native modules any more, so a PNG or JPEG is now turned into an upright PNG in plain JavaScript, and a GIF, WebP, AVIF, HEIC/HEIF, TIFF, JPEG 2000 or JPEG XL image is stored as it came, with its own extension\n- A host set to password or key login with nothing saved now asks for it instead of failing to connect\n- SSH activity is recorded as the signed-in user, and host key answers no longer log an unknown message warning\n- A local image folder written the Windows way, with backslashes, is accepted on the desktop app\n- Nerd Font icons show right away in Chrome and Edge instead of as boxes until you zoom\n- The $ask username prompt shows above the Connecting screen instead of behind it\n- A terminal whose host went away without closing the connection, like a host behind Tailscale rebooting, shows Connection lost with Reconnect a few seconds after you type, instead of hanging for minutes\n- Broadcast input reaches terminals in other tabs and split panes again, and lists them as targets\n- Progress that redraws several lines, like docker compose pull, no longer blinks between colored and plain\n- Auto-Tmux needs Tmux Monitor 1.3.1 or newer, so an older one no longer makes it open a plain shell without a word\n- A host name the server can't resolve no longer crashes SSH Terminal until Termix turns it off",
+          "provenance": {
+            "url": "https://github.com/Termix-SSH/Plugin-SSH-Terminal/releases/download/v1.6.0/ssh-terminal-1.6.0.tmxplug.sigstore.json"
+          },
+          "publishedAt": "2026-12-01T23:35:56.000Z",
+          "signatures": [
+            {
+              "keyId": "a7b173b2ec703171",
+              "sig": "Vm1EEfOtzGvnfMO5d/ruJm0ib9luYKIisTLLenzvlaATI+IJptwdNnV8yIsfTRtuNb3BbgwjOFK7PV8aGXyUAg=="
+            }
+          ]
+        },
+        {
           "version": "1.5.0",
           "api": "2",
           "url": "https://github.com/Termix-SSH/Plugin-SSH-Terminal/releases/download/v1.5.0/ssh-terminal-1.5.0.tmxplug",
@@ -10965,11 +11142,11 @@
             "termix": ">=26.11.2-0"
           },
           "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-SSH-Terminal/releases/tag/v1.5.0",
-          "notes": "### Added\n\n- A host saved with the username `$ask` asks who to log in as each time you connect, and offers the last names you used for it\n- The terminal draws with WebGL, so heavy output stays smooth. It falls back to the old renderer when WebGL can't start, and GPU rendering can be turned off in your settings\n- Pictures printed with sixel or the iTerm image format show in the terminal, so chafa, img2sixel and yazi or ranger previews work. Inline images can be turned off in your settings\n- X11 forwarding: windows of graphical programs started in the terminal, like xclock, show on an X server the admin picks, such as VcXsrv or XQuartz next to the desktop app. Turn it on per host\n- Drop any file on a terminal, not just an image, to upload it to the host and type its path. Other files keep their name, go to /tmp/termix-files over SFTP with the image expiry and limits, and can be up to 50 MB\n- A host whose login comes from a vault you still have to unlock, like your own Vaultwarden in Secret Sources, shows Verify to open the unlock page instead of a failed login (needs Termix 26.11.3)\n\n### Changed\n\n- An uploaded image's path is typed with a space after it, like a file's, so the next word you type or the next path you drop or paste is a separate argument. A path dropped or pasted right after a typed word gets a space in front\n\n### Fixed\n\n- Check login works on Windows hosts whose SSH shell is PowerShell or cmd, instead of showing Exit 1\n- The local terminal shows again in the desktop app (needs Termix 26.11.3)\n- People who open a shared session link see the terminal again (needs Termix 26.11.3)\n- Share from the tab or its right-click menu opens the share panel beside the terminal (needs Termix 26.11.3)\n- Snippets, macros and other plugins can type into terminals again, thanks to ZacharyZcR\n- Filling the saved password or sudo password at a prompt works again\n- The SSH login check no longer runs on hosts with SSH turned off, even when the Terminal setting is still on\n- Keys bound to the shell or another plugin, like Next tab, work while a terminal has focus\n- Split screen and tab number shortcuts work while a terminal has focus\n- In the desktop app, terminals to hosts set to connect from the server go through the server again, instead of failing when the address only resolves there\n- Cmd+K clears the terminal on a Mac instead of opening the quick panel",
           "provenance": {
             "url": "https://github.com/Termix-SSH/Plugin-SSH-Terminal/releases/download/v1.5.0/ssh-terminal-1.5.0.tmxplug.sigstore.json"
           },
           "publishedAt": "2026-11-21T09:04:35.000Z",
+          "notes": "### Added\n\n- A host saved with the username `$ask` asks who to log in as each time you connect, and offers the last names you used for it\n- The terminal draws with WebGL, so heavy output stays smooth. It falls back to the old renderer when WebGL can't start, and GPU rendering can be turned off in your settings\n- Pictures printed with sixel or the iTerm image format show in the terminal, so chafa, img2sixel and yazi or ranger previews work. Inline images can be turned off in your settings\n- X11 forwarding: windows of graphical programs started in the terminal, like xclock, show on an X server the admin picks, such as VcXsrv or XQuartz next to the desktop app. Turn it on per host\n- Drop any file on a terminal, not just an image, to upload it to the host and type its path. Other files keep their name, go to /tmp/termix-files over SFTP with the image expiry and limits, and can be up to 50 MB\n- A host whose login comes from a vault you still have to unlock, like your own Vaultwarden in Secret Sources, shows Verify to open the unlock page instead of a failed login (needs Termix 26.11.3)\n\n### Changed\n\n- An uploaded image's path is typed with a space after it, like a file's, so the next word you type or the next path you drop or paste is a separate argument. A path dropped or pasted right after a typed word gets a space in front\n\n### Fixed\n\n- Check login works on Windows hosts whose SSH shell is PowerShell or cmd, instead of showing Exit 1\n- The local terminal shows again in the desktop app (needs Termix 26.11.3)\n- People who open a shared session link see the terminal again (needs Termix 26.11.3)\n- Share from the tab or its right-click menu opens the share panel beside the terminal (needs Termix 26.11.3)\n- Snippets, macros and other plugins can type into terminals again, thanks to ZacharyZcR\n- Filling the saved password or sudo password at a prompt works again\n- The SSH login check no longer runs on hosts with SSH turned off, even when the Terminal setting is still on\n- Keys bound to the shell or another plugin, like Next tab, work while a terminal has focus\n- Split screen and tab number shortcuts work while a terminal has focus\n- In the desktop app, terminals to hosts set to connect from the server go through the server again, instead of failing when the address only resolves there\n- Cmd+K clears the terminal on a Mac instead of opening the quick panel",
           "signatures": [
             {
               "keyId": "a7b173b2ec703171",

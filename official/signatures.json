@@ -512,6 +512,15 @@
       }
     ]
   },
+  "classic-layout@1.2.1": {
+    "sha256": "228d34b125507ad165ebe7aaa39b17700001607c21b8ba3a35b727e6952a62a6",
+    "signatures": [
+      {
+        "keyId": "a7b173b2ec703171",
+        "sig": "KHs4xddK3UGtC2ujk9lvTEQ1UvEsDAlQ35arLbJF1a18XTrMmcBppqJ0BGC2QYVlFVln7kEHa3ZAObbeCHTyBg=="
+      }
+    ]
+  },
   "classic-themes@1.0.0": {
     "sha256": "919283f95701d41727c826637a7d349bd6a646abd61f9ac9017149bd0bee782c",
     "signatures": [
@@ -899,6 +908,15 @@
       }
     ]
   },
+  "file-manager@1.4.0": {
+    "sha256": "df80118513472f061dde08df53d6585a5ac2d4f0ed0b595750b8c1e6918b6b61",
+    "signatures": [
+      {
+        "keyId": "a7b173b2ec703171",
+        "sig": "jcm1dZrAl23qNnEgd4yaTlhUxt5mjFbuGonhPPFJEI6pd5qXXeTu2KrV51Gq2CFbyoMr4fXKfRJ9nrEtb3csBQ=="
+      }
+    ]
+  },
   "firewall@1.0.0": {
     "sha256": "7199701e7d8c8dd6341121d288fc9f86e7e7bf6d1d36a56baee29d069f7119bf",
     "signatures": [
@@ -1202,6 +1220,15 @@
       {
         "keyId": "a7b173b2ec703171",
         "sig": "YiY5sGW9zu1eFaLx6Xo/zqgQAHWkA4ppd/utJhXLa+TiTw/T5QVVhf1JHT0E+R4+mXHED1oPrkuWwcWHsN8lCQ=="
+      }
+    ]
+  },
+  "host-metrics@1.6.0": {
+    "sha256": "40285ed0b5d791de6ceffa1d6cda798b328bde9c53a0adbde5068821f0640f3c",
+    "signatures": [
+      {
+        "keyId": "a7b173b2ec703171",
+        "sig": "iy/0tFTEuC0Q7m9YnWm5V3ctsdNYtgO6FZ8H69EBBqPktw3zI2ZeSY9p5zywnSYPwJEQU6VkzZlukxeIR0Q6BA=="
       }
     ]
   },
@@ -1697,6 +1724,15 @@
       {
         "keyId": "a7b173b2ec703171",
         "sig": "ed0+D5KdFHfHR90AbECT4a/PUAj6h2wWq7Az2/BDCVQiG2AkKW2hExBvl41SOxi04uHqhIma6xBcjPOAzWEtCw=="
+      }
+    ]
+  },
+  "original-layout@1.0.1": {
+    "sha256": "97de8338b468d05deba0501aef62230777d166fa38f6499afa28744b650b0bcc",
+    "signatures": [
+      {
+        "keyId": "a7b173b2ec703171",
+        "sig": "DenVWwgimKI88uIdWwnCVxSoKgmHh5tUay9QTC+8lceZeXH+wvg4vdam9mEJjurPan5P/seSFy/hlUKcY5leAQ=="
       }
     ]
   },
@@ -2606,6 +2642,15 @@
       {
         "keyId": "a7b173b2ec703171",
         "sig": "iK/i36mBY+bEfaBln7XKE8HQAHJN2cjMJoYitaFSnnvRa/4Rw3M6w3YUvjoloCrnAIuoW8pOLdgqQ6hGydn+Ag=="
+      }
+    ]
+  },
+  "ssh-terminal@1.6.0": {
+    "sha256": "8608a9ae57fb1ded28ef69d139b5f66d97f6d4d9c947d887f1aef96fc6bea021",
+    "signatures": [
+      {
+        "keyId": "a7b173b2ec703171",
+        "sig": "Vm1EEfOtzGvnfMO5d/ruJm0ib9luYKIisTLLenzvlaATI+IJptwdNnV8yIsfTRtuNb3BbgwjOFK7PV8aGXyUAg=="
       }
     ]
   },
