@@ -23,7 +23,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-20T21:18:20.467Z",
+  "updatedAt": "2026-12-01T13:49:01.277Z",
   "plugins": [
     {
       "id": "command-editor",
@@ -277,6 +277,82 @@
       ]
     },
     {
+      "id": "coolify",
+      "name": "Coolify for Termix",
+      "description": "Coolify inside Termix: servers become hosts (tunnels included), one-click container shells, deploys, logs, variables, backups and alerts, and the full Coolify API.",
+      "author": "pacnpal",
+      "category": "Infrastructure",
+      "repository": "https://github.com/pacnpal/termix-coolify-plugin",
+      "icon": "Rocket",
+      "features": [
+        "Connect one or more Coolify instances with an API token",
+        "Coolify servers become locked Termix hosts, Cloudflare tunnels included",
+        "One-click shells and database consoles in any Coolify container",
+        "Start, stop, restart and deploy applications, services and databases",
+        "Server metrics, traffic and package updates",
+        "Public read-only status pages",
+        "Every Coolify API operation from Termix's API, CLI and MCP"
+      ],
+      "docs": "https://github.com/pacnpal/termix-coolify-plugin/tree/main/docs",
+      "contributes": [
+        "dashboardCards",
+        "hostSections",
+        "mobile",
+        "operations",
+        "panels",
+        "permissions",
+        "settings",
+        "tabs",
+        "uses"
+      ],
+      "versions": [],
+      "gated": [
+        {
+          "version": "1.0.6",
+          "api": "2",
+          "url": "https://github.com/pacnpal/termix-coolify-plugin/releases/download/v1.0.6/coolify-1.0.6.tmxplug",
+          "sha256": "bd48cb745cb32d30e69c1b91d8038c885d2b3dcd49e9ec9fcba1cfaa3d364cf7",
+          "signature": "Pq3N8mjSymt2m8z/cir7Zcey/f6oGL/4KuTgNB21uDtu5GRK+HBbNAzVkCQVIMj4mR3j69sihrd8RKnbFq1nDw==",
+          "size": 975157,
+          "capabilities": [
+            "db:own",
+            "secrets:own",
+            "kv:own",
+            "network:serve",
+            "network:outbound",
+            "ui:surface",
+            "hosts:read",
+            "hosts:write",
+            "hosts:lock",
+            "credentials:write",
+            "credentials:use",
+            "ssh:connect",
+            "operations:provide",
+            "notify:send",
+            "events:core",
+            "plugins:read",
+            "operations:invoke"
+          ],
+          "engine": {
+            "api": "^2.7.0",
+            "termix": ">=26.11.2-0"
+          },
+          "releaseNotesUrl": "https://github.com/pacnpal/termix-coolify-plugin/releases/tag/v1.0.6",
+          "notes": "### Fixed\n\n- The connection editor shows the webhook, polling and exec settings as soon as a new connection is\n  saved, instead of only after closing and reopening it, and reads the webhook's status again after a\n  save changes the connection's address\n- The event log saves the cleanup of rows an interrupted event left behind, as every other database\n  write does",
+          "provenance": {
+            "url": "https://github.com/pacnpal/termix-coolify-plugin/releases/download/v1.0.6/coolify-1.0.6.tmxplug.sigstore.json"
+          },
+          "publishedAt": "2026-11-24T22:18:14.000Z",
+          "signatures": [
+            {
+              "keyId": "89d5fca007e3704a",
+              "sig": "wcOseRbpKqD0fD1un9D/WmIEiNIfP4vi6aHtjrRadR6gdXt2hRTvc0yno/3ySrFDp9RSDO8OIHjjWWmw5H4VAA=="
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "deep-connect",
       "name": "Deep Connect",
       "description": "Opens Termix sessions from URLs (URI → session launcher): connects saved hosts or ad-hoc addresses over SSH, RDP or VNC, with a confirm before every connect.",
@@ -289,7 +365,8 @@
         "Saved hosts connect by name or address with their own logins",
         "Ad-hoc quick connects to addresses over SSH, RDP or VNC",
         "On your confirm, ad-hoc links can become saved hosts in the Ad-Hoc Hosts folder with a credential attached by reference",
-        "Every connect shows a confirm dialog first; links never carry secrets"
+        "Every connect shows a confirm dialog first; links never carry secrets",
+        "Desktop termix:// links connect through the same grammar, on the same confirm"
       ],
       "docs": "https://github.com/samsclub91/termix-plugin-deep-connect/tree/main/docs",
       "contributes": [
@@ -298,6 +375,37 @@
       ],
       "versions": [],
       "gated": [
+        {
+          "version": "2.0.0",
+          "api": "2",
+          "url": "https://github.com/samsclub91/termix-plugin-deep-connect/releases/download/v2.0.0/deep-connect-2.0.0.tmxplug",
+          "sha256": "b18a92ba99ff743e530a71bff7b2a083bbcfdafa17561a4425428ae392cb13d8",
+          "signature": "ygPrt7XnY6RmBzFUaA6ywR48/hNq66mQeBKoWMOiWEojISFYEzwCYv1WWjuwo3aEKVKBjub69g9uSEvlZpKOBw==",
+          "size": 53289,
+          "capabilities": [
+            "ui:surface",
+            "hosts:read",
+            "hosts:write",
+            "credentials:use",
+            "network:serve"
+          ],
+          "engine": {
+            "api": "2",
+            "termix": ">=26.11.3-0"
+          },
+          "releaseNotesUrl": "https://github.com/samsclub91/termix-plugin-deep-connect/releases/tag/v2.0.0",
+          "notes": "### Changed\n\n- Ported to plugin API 2 (engine.api `\"2\"`, `@termix-ssh/plugin-sdk` 2.11.0); requires Termix 26.11.3. API-1 manifests stopped loading on Termix 26.11.2, hence the major bump; nothing about link behavior changed with it\n- Web links changed shape to match Termix 26.11.3: the supported entry is now `https://<termix>/?view=deep-connect&<grammar>`. A bare `/?connect=…` URL is not routed by the web UI anymore — it stays a desktop-app behavior, so asset actions should use the `?view=` form\n- The `?view=deep-connect` page now consumes the link itself, in place: it is core's own full-screen view (Termix runs API-2 plugins in sandboxed frames there) and renders the plugin's own confirm card (target, type, credential by name, view-only). Because a sandboxed frame has no shell session surface, the page finishes honestly: a saved host — or a credentialed ad-hoc link whose record you agreed to save (the save is verified by the backend response) — opens **Termix in one new tab** with the record ready, and you start the session from the Hosts list there; the card says plainly that the page itself cannot open sessions (Termix requires its shell), with an Open Termix button as the manual path. This keeps every web connect confirm-first while preserving the one-click Lansweeper flow; the earlier relaunch-to-app-root design could not survive core's framing (no top-level navigation from a plugin frame), so the in-view confirm was adopted instead\n- Nothing on the web page claims a session anymore: the machinery that handed the connect to a `go=1` tab that \"auto-connected\" is gone (a frame cannot open sessions — those bridge calls dead-end unobservably there), and so is the false \"Session opened\" success state. When a link cannot finish on the page — an ad-hoc address without a `credential=` to attach, a type the save route cannot create, a missing host or credential name, or a failed save — it says so plainly and opens nothing; its only control is the manual Open Termix button. A crafted `go=1` link is just an ordinary grammar link now: it shows the same confirm card\n- Ad-hoc RDP/VNC links name a credential (`credential=<name>`): the quick connect now carries it by id (`quickConnectLogin.credentialId`) and the remote-desktop plugin resolves it server-side — no username or password rides the link, and its secret never reaches the browser. Ad-hoc SSH keeps the 1.2 behavior exactly (a saved credential still cannot ride a quick SSH connect; its username does, and the session prompts). When the named credential does not exist, the link is refused (the same credentialNotFound refusal as in 1.2).\n- Adopting an ad-hoc RDP/VNC link falls back to a quick connect that also carries the credential by id, instead of the old \"will be asked for in the session\" path; the note about being prompted is gone there\n\n### Added\n\n- `viewonly=1` now applies: ad-hoc RDP/VNC quick connects open with the session's input off (`quickConnectLogin.viewOnly`). It stays restrict-only — the parameter is accepted exactly as `1` and can only turn input off, never on; every other value is ignored. Saved hosts and SSH links still read the note without acting on it\n- Desktop app `termix://` links (`app.deepLinks`, Termix 26.11.3) connect through the same grammar: `termix://connect/<target>?type=…` and `termix://…?connect=…&type=…&…` forms reach the same plan, the same confirm and the same connect path as browser `?connect=` links. Core's own `termix://host/<id>` form is left to Termix, and every `termix://` connect still confirms first — the OS scheme is reachable from anywhere, so nothing opens without your click\n- Repeated replays of the same desktop link are ignored per session: the desktop layer replays recently seen `termix://` links to every new listener registration (a plugin disable/enable cycle re-delivers them), so a link that already ran its confirm this session is dropped instead of re-confirmed — a port of core's own replay guard\n\n### Fixed\n\n- VNC and RDP ad-hoc links from the standalone `?view=` page work now: the web landing classified ad-hoc intents against the shell's protocol registry, which never populates on that page (the shell never mounts there), so every vnc/rdp link spent its whole settle budget waiting for it and then refused with \"no plugin provides this type\" before any save attempt — VNC console links were dead from the web. The landing no longer polls the unreachable registry and classifies the ADOPTION by the link's own `type=`: exactly ssh, vnc and rdp (the set the adopt route itself validates), so a credentialed ad-hoc vnc/rdp link is saved to Termix and lands there like an ssh link; a type the save route cannot create still refuses; credential-less links still cannot attach anything; the page still opens no session — connecting happens in Termix",
+          "provenance": {
+            "url": "https://github.com/samsclub91/termix-plugin-deep-connect/releases/download/v2.0.0/deep-connect-2.0.0.tmxplug.sigstore.json"
+          },
+          "publishedAt": "2026-11-24T12:41:15.000Z",
+          "signatures": [
+            {
+              "keyId": "89d5fca007e3704a",
+              "sig": "85geuBhrKsU1sWsAElZMGxP3sRUpT/7DFDIOcvUrlDPyEExG7hz5xYhoSQD/BHXQBsJjzLqykn1VGz9GzgpXCQ=="
+            }
+          ]
+        },
         {
           "version": "1.2.0",
           "api": "1",
@@ -963,6 +1071,39 @@
         }
       ],
       "gated": [
+        {
+          "version": "0.8.3",
+          "api": "2",
+          "url": "https://github.com/jeakob/termix-plugin-pve-power/releases/download/v0.8.3/pve-power-0.8.3.tmxplug",
+          "sha256": "535c0fea6c4f1533ca101660ba601bf42409695aa510a7f61ed62c56498d50ea",
+          "signature": "Vys7WwrADgXQvg77/ttmb9rYGlm7XG0n6HxQgAchNfBSRPBZAzooc5DuR2XRO3io4An1QrxjRlMovrGAfEGrAw==",
+          "size": 44293,
+          "capabilities": [
+            "files:own",
+            "network:serve",
+            "hosts:read",
+            "ssh:connect",
+            "credentials:use",
+            "users:impersonate",
+            "ui:surface"
+          ],
+          "engine": {
+            "api": "^2.1",
+            "termix": ">=26.11.1"
+          },
+          "releaseNotesUrl": "https://github.com/jeakob/termix-plugin-pve-power/releases/tag/v0.8.3",
+          "notes": "### Fixed\n\n- Fixed the plugin failing to start (\"did not start: EACCES: permission denied, open '.../pve-power/vm.json'\") after upgrading from 0.8.0 or earlier. Those versions saved your guests as the Termix server's user. Since 0.8.1 the plugin runs as its own user and could not read that file.\n- When the saved file cannot be read, the plugin now starts with no guests, keeps the old file as `vm.json.unreadable-*` so it cannot be overwritten, and shows a warning in the Proxmox Power tab.\n- To get your saved guests back, run this once, before adding guests again, then restart the plugin. `/app/data` is the default Docker data folder; replace `<termix-container>` with your container name: `docker exec -u 0 <termix-container> sh -c 'cd /app/data/plugin-data/pve-power && chown --reference=. vm.json.unreadable-* && mv vm.json.unreadable-* vm.json'`\n- A leftover temporary state file that the plugin cannot write no longer blocks saving.",
+          "provenance": {
+            "url": "https://github.com/jeakob/termix-plugin-pve-power/releases/download/v0.8.3/pve-power-0.8.3.tmxplug.sigstore.json"
+          },
+          "publishedAt": "2026-11-20T19:56:40.000Z",
+          "signatures": [
+            {
+              "keyId": "89d5fca007e3704a",
+              "sig": "IkuH8hVCMO21BdxSYluHcgjyBJEQdSmx+8Etl20WddAA9FZs4WeYowre2Cw1Tfzb7mXCDpHEI7u/JjnU2YRODA=="
+            }
+          ]
+        },
         {
           "version": "0.8.2",
           "api": "2",

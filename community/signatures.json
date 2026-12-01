@@ -62,12 +62,30 @@
       }
     ]
   },
+  "coolify@1.0.6": {
+    "sha256": "bd48cb745cb32d30e69c1b91d8038c885d2b3dcd49e9ec9fcba1cfaa3d364cf7",
+    "signatures": [
+      {
+        "keyId": "89d5fca007e3704a",
+        "sig": "wcOseRbpKqD0fD1un9D/WmIEiNIfP4vi6aHtjrRadR6gdXt2hRTvc0yno/3ySrFDp9RSDO8OIHjjWWmw5H4VAA=="
+      }
+    ]
+  },
   "deep-connect@1.2.0": {
     "sha256": "f73da68e3248390f5cb9a804da84dbf9076a8b5b7ef85f19b3e72f54d4580ed5",
     "signatures": [
       {
         "keyId": "89d5fca007e3704a",
         "sig": "r96sicY4lW2uw7VQO8AoOF2nh98hjctarnBIUR5fSY4COYN3IoJYT66ufXLh/GgspFG6kv1lCPmRZSJvfeuOAQ=="
+      }
+    ]
+  },
+  "deep-connect@2.0.0": {
+    "sha256": "b18a92ba99ff743e530a71bff7b2a083bbcfdafa17561a4425428ae392cb13d8",
+    "signatures": [
+      {
+        "keyId": "89d5fca007e3704a",
+        "sig": "85geuBhrKsU1sWsAElZMGxP3sRUpT/7DFDIOcvUrlDPyEExG7hz5xYhoSQD/BHXQBsJjzLqykn1VGz9GzgpXCQ=="
       }
     ]
   },
@@ -239,6 +257,15 @@
       {
         "keyId": "89d5fca007e3704a",
         "sig": "f5FUNEsiwanuFgmYKV8QvKC0SlsA7+xW0Sb40jb6lAQtwRkesGWhuHisWPV0EIO7vTT/E1n8MXr0mCcYzm6nCQ=="
+      }
+    ]
+  },
+  "pve-power@0.8.3": {
+    "sha256": "535c0fea6c4f1533ca101660ba601bf42409695aa510a7f61ed62c56498d50ea",
+    "signatures": [
+      {
+        "keyId": "89d5fca007e3704a",
+        "sig": "IkuH8hVCMO21BdxSYluHcgjyBJEQdSmx+8Etl20WddAA9FZs4WeYowre2Cw1Tfzb7mXCDpHEI7u/JjnU2YRODA=="
       }
     ]
   },
