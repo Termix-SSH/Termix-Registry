@@ -1,0 +1,12 @@
+{
+  "$schema": "../../community-submission-schema.json",
+  "id": "authenticator",
+  "repository": "https://github.com/tobiasreichel/termix-plugin-authenticator",
+  "maintainers": ["tobiasreichel"],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "sha256": "6feca9033b98bec0366ca6a8ecd899c0d3b60486f406ac4f235166151e10935a"
+    }
+  ]
+}
