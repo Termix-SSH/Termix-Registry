@@ -1,0 +1,12 @@
+{
+  "$schema": "../../community-submission-schema.json",
+  "id": "mac-manager",
+  "repository": "https://github.com/Li-Lee/termix-plugin-mac-manager",
+  "maintainers": ["Li-Lee"],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "sha256": "9ef8a7ccbe8c70f9e1a35664837ba495e90fb3ee047ac779c51ae6a012697a51"
+    }
+  ]
+}
