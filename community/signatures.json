@@ -1,4 +1,13 @@
 {
+  "authenticator@1.0.0": {
+    "sha256": "6feca9033b98bec0366ca6a8ecd899c0d3b60486f406ac4f235166151e10935a",
+    "signatures": [
+      {
+        "keyId": "89d5fca007e3704a",
+        "sig": "ocCjJUfhCkEfMbh7nYKkYHYxzbbWTTRBFfG7OeRxM34ErR9FZnuntcbZ9He1ci90JXDm3pmdB84E7F4iR72jDw=="
+      }
+    ]
+  },
   "command-editor@1.0.0": {
     "sha256": "1d253b3d3dc29f292478b2b67b3df65dca4f3a3c09528c01849ca3c1706ba5bb",
     "signatures": [
@@ -134,6 +143,15 @@
       }
     ]
   },
+  "host-auth-badges@1.2.0": {
+    "sha256": "2e19dc5b69c486f1a5538bfba907e26540ba0ee1e1bb3a5b90a64304afb90fea",
+    "signatures": [
+      {
+        "keyId": "89d5fca007e3704a",
+        "sig": "KKdhLb7DfIW9ShWQNqcBiR4MiyzAaXA+ElB25RqqZBgMBX1oC4K6fDEMreT7oRY9bVy2NMQbrtaghL2C8BRRAA=="
+      }
+    ]
+  },
   "host-icons@0.2.0": {
     "sha256": "9c9e2984575f4a1c5f95eb5596cede91bae7da66024ede685d36c04049f36e73",
     "signatures": [
@@ -194,6 +212,15 @@
       {
         "keyId": "89d5fca007e3704a",
         "sig": "2wYZIgBAW/60QQTw4WZUh3Ii2FDDc/6drtOEOLmdiUZA71rpWJbe+VwW5EJ63PJdzJ2aqN6YocUF6AlNvyF1DQ=="
+      }
+    ]
+  },
+  "mac-manager@1.0.0": {
+    "sha256": "9ef8a7ccbe8c70f9e1a35664837ba495e90fb3ee047ac779c51ae6a012697a51",
+    "signatures": [
+      {
+        "keyId": "89d5fca007e3704a",
+        "sig": "mapbLIJcflrxNQR70vJIuRHpxe/+GXFXFuhXnj3ieyNnJjrjEeB04XdbG8W6+NSPZNA37MLWL3c4og8QQ7OFBw=="
       }
     ]
   },
@@ -266,6 +293,15 @@
       {
         "keyId": "89d5fca007e3704a",
         "sig": "IkuH8hVCMO21BdxSYluHcgjyBJEQdSmx+8Etl20WddAA9FZs4WeYowre2Cw1Tfzb7mXCDpHEI7u/JjnU2YRODA=="
+      }
+    ]
+  },
+  "selkies@0.1.0": {
+    "sha256": "d590cc2d0d3386dac094b3e61515464ed1a0aa1f5199a4e7fb136e2f4ecd4e1b",
+    "signatures": [
+      {
+        "keyId": "89d5fca007e3704a",
+        "sig": "SFA5b3rKDe1wbBZA2k8qlSi9C70YFU3ZjSutN9GZ/tN7BwHmKS+3ap0SMgW2B5amqoBFjSqVmHaUC+GYInrnDw=="
       }
     ]
   },

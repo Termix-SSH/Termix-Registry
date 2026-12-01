@@ -23,8 +23,65 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-01T13:49:01.277Z",
+  "updatedAt": "2026-12-01T13:53:23.159Z",
   "plugins": [
+    {
+      "id": "authenticator",
+      "name": "Authenticator",
+      "description": "A personal TOTP vault: save secrets and copy live codes. Not Termix login 2FA.",
+      "author": "Tobias Reichel",
+      "category": "Access & Security",
+      "repository": "https://github.com/tobiasreichel/termix-plugin-authenticator",
+      "icon": "KeyRound",
+      "features": [
+        "Save TOTP secrets for any site or app",
+        "Live codes with a countdown, ready to copy",
+        "Paste otpauth:// URIs from exports",
+        "Secrets encrypted at rest by Termix"
+      ],
+      "docs": "https://github.com/tobiasreichel/termix-plugin-authenticator/tree/main/docs",
+      "contributes": [
+        "mobile",
+        "operations",
+        "permissions",
+        "settings",
+        "tabs"
+      ],
+      "versions": [],
+      "gated": [
+        {
+          "version": "1.0.0",
+          "api": "2",
+          "url": "https://github.com/tobiasreichel/termix-plugin-authenticator/releases/download/v1.0.0/authenticator-1.0.0.tmxplug",
+          "sha256": "6feca9033b98bec0366ca6a8ecd899c0d3b60486f406ac4f235166151e10935a",
+          "signature": "j+ytqGBlVUyvN5UsgylGK8rccPakBDevCExvKoJ7xghazbIpS7Q3C49IH7S140DqivCq//uyEncNP4WUfLk6DQ==",
+          "size": 36627,
+          "capabilities": [
+            "db:own",
+            "secrets:own",
+            "network:serve",
+            "ui:surface",
+            "operations:provide"
+          ],
+          "engine": {
+            "api": "^2.0.0",
+            "termix": ">=26.11.2-0"
+          },
+          "releaseNotesUrl": "https://github.com/tobiasreichel/termix-plugin-authenticator/releases/tag/v1.0.0",
+          "notes": "### Added\n\n- Authenticator tab for saving TOTP accounts and copying live codes\n- Add accounts from a Base32 secret or an `otpauth://` URI\n- Favorites, search, edit and delete\n- Optional setting to hide codes until clicked\n- Secrets sealed with Termix (`secrets:own`)",
+          "provenance": {
+            "url": "https://github.com/tobiasreichel/termix-plugin-authenticator/releases/download/v1.0.0/authenticator-1.0.0.tmxplug.sigstore.json"
+          },
+          "publishedAt": "2026-11-28T19:53:56.000Z",
+          "signatures": [
+            {
+              "keyId": "89d5fca007e3704a",
+              "sig": "ocCjJUfhCkEfMbh7nYKkYHYxzbbWTTRBFfG7OeRxM34ErR9FZnuntcbZ9He1ci90JXDm3pmdB84E7F4iR72jDw=="
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "command-editor",
       "name": "Command Editor",
@@ -531,7 +588,7 @@
       "features": [
         "See the authentication source and method of SSH, RDP and other hosts at a glance",
         "Customize icons, text labels and colors separately for every category",
-        "Choose from 12 single-line layouts and 18 color palettes",
+        "Choose from three native badge styles and 18 color palettes",
         "Search more than 100 built-in icons without storing or accessing secrets",
         "Use Termix native host, folder and user settings with inherited defaults",
         "Read-only badges with viewport-aware store subscriptions"
@@ -542,6 +599,35 @@
       ],
       "versions": [],
       "gated": [
+        {
+          "version": "1.2.0",
+          "api": "2",
+          "url": "https://github.com/Reydan46/termix-plugin-host-auth-badges/releases/download/v1.2.0/host-auth-badges-1.2.0.tmxplug",
+          "sha256": "2e19dc5b69c486f1a5538bfba907e26540ba0ee1e1bb3a5b90a64304afb90fea",
+          "signature": "Wmv2oK7s1OlaXs/vtos8NpttbmbuwApQpWEG19iL8eFNijN3THC2A4+sEFMwNos4hKK54vb1PXDV06HEkhZ5Dg==",
+          "size": 86932,
+          "capabilities": [
+            "ui:surface",
+            "network:serve",
+            "hosts:read"
+          ],
+          "engine": {
+            "api": "^2.0.0",
+            "termix": ">=26.11.3"
+          },
+          "releaseNotesUrl": "https://github.com/Reydan46/termix-plugin-host-auth-badges/releases/tag/v1.2.0",
+          "notes": "### Changed\n\n- Customize Source and Method independently with icons, labels and unframed, outlined or filled styles.\n- Choose standard Termix colors or a palette, with optional category colors, saturation and brightness adjustments.\n- Preview badge appearance while adjusting settings.\n- Restore and save badge inheritance with one click beside Save in the host editor; host-list badges update immediately.\n- Shared non-SSH host authentication is marked uncertain when the recipient's credential is unavailable.\n- Requires Termix 26.11.3 or newer.",
+          "provenance": {
+            "url": "https://github.com/Reydan46/termix-plugin-host-auth-badges/releases/download/v1.2.0/host-auth-badges-1.2.0.tmxplug.sigstore.json"
+          },
+          "publishedAt": "2026-11-29T21:10:20.000Z",
+          "signatures": [
+            {
+              "keyId": "89d5fca007e3704a",
+              "sig": "KKdhLb7DfIW9ShWQNqcBiR4MiyzAaXA+ElB25RqqZBgMBX1oC4K6fDEMreT7oRY9bVy2NMQbrtaghL2C8BRRAA=="
+            }
+          ]
+        },
         {
           "version": "1.1.0",
           "api": "2",
@@ -865,6 +951,62 @@
       ]
     },
     {
+      "id": "mac-manager",
+      "name": "Mac Manager",
+      "description": "Sleep, wake, restart and check on the Macs in your host list.",
+      "author": "Li-Lee",
+      "category": "Infrastructure",
+      "repository": "https://github.com/Li-Lee/termix-plugin-mac-manager",
+      "icon": "Command",
+      "features": [
+        "A ⌘ button on your Macs in the host list: Sleep, Wake, Restart, Shut Down and Mac Info",
+        "On supported Macs with FileVault, Restart and Unlock brings the Mac back unlocked",
+        "Mac Info: model, chip, memory, macOS version, uptime, battery, free disk and software updates"
+      ],
+      "docs": "https://github.com/Li-Lee/termix-plugin-mac-manager/tree/main/docs",
+      "contributes": [
+        "permissions",
+        "settings",
+        "tabs"
+      ],
+      "versions": [],
+      "gated": [
+        {
+          "version": "1.0.0",
+          "api": "2",
+          "url": "https://github.com/Li-Lee/termix-plugin-mac-manager/releases/download/v1.0.0/mac-manager-1.0.0.tmxplug",
+          "sha256": "9ef8a7ccbe8c70f9e1a35664837ba495e90fb3ee047ac779c51ae6a012697a51",
+          "signature": "3lIvpe57aGf3dvECpXeMYcHVNn1rcOMwnrDoICF4L+WH0PgsUI6/OTcQ+BIXNVBLILriLrpgpzCCanNzZ+bkDg==",
+          "size": 80284,
+          "capabilities": [
+            "hosts:read",
+            "hosts:connect-policy",
+            "ssh:connect",
+            "credentials:use",
+            "kv:own",
+            "network:serve",
+            "ui:surface"
+          ],
+          "engine": {
+            "api": "^2.9.0",
+            "termix": ">=26.11.3-0"
+          },
+          "releaseNotesUrl": "https://github.com/Li-Lee/termix-plugin-mac-manager/releases/tag/v1.0.0",
+          "notes": "First release.\n\n### Added\n\n- A ⌘ button on your Macs in the host list: Sleep, Wake, Restart, Shut Down and Mac Info\n- Sleep closes every Termix connection to the Mac and holds off background connections until you wake it, so the Mac stays asleep\n- Sleep, Restart and Shut Down ask for the Mac user's password and use it once. An optional sudoers line skips the password.\n- On supported Macs with FileVault, Restart and Unlock brings the Mac back unlocked\n- Pick your Macs in Settings, with Find Macs, or by tagging them `macos`, `mac` or `darwin`",
+          "provenance": {
+            "url": "https://github.com/Li-Lee/termix-plugin-mac-manager/releases/download/v1.0.0/mac-manager-1.0.0.tmxplug.sigstore.json"
+          },
+          "publishedAt": "2026-11-29T00:05:09.000Z",
+          "signatures": [
+            {
+              "keyId": "89d5fca007e3704a",
+              "sig": "mapbLIJcflrxNQR70vJIuRHpxe/+GXFXFuhXnj3ieyNnJjrjEeB04XdbG8W6+NSPZNA37MLWL3c4og8QQ7OFBw=="
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "netbird",
       "name": "NetBird",
       "description": "Lists the peers of your NetBird network, signs you in with your identity provider or a token, imports peers as hosts and explains which access policy lets Termix reach them.",
@@ -1164,6 +1306,71 @@
             {
               "keyId": "89d5fca007e3704a",
               "sig": "jGYxeW3oTDxboZnuuOcHpbi3XULw3VPId8xtH1Zon8L0iYkNecoixef6Wv4DuqEkio89AbCKhzOwdklCqKkQCg=="
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "selkies",
+      "name": "Selkies",
+      "description": "Selkies remote desktops in WebSocket mode, such as linuxserver's webtop, other docker-baseimage-selkies images or Selkies' own server, in a Termix tab, with sound.",
+      "author": "TheDuffman85",
+      "category": "Terminal",
+      "repository": "https://github.com/TheDuffman85/Termix-Plugin-Selkies",
+      "icon": "MonitorPlay",
+      "features": [
+        "Selkies desktops in WebSocket mode (webtop, any docker-baseimage-selkies image, or Selkies' own server and images) in a Termix tab",
+        "Basic login, no login, or a Selkies access token for servers in secure mode",
+        "Desktop audio, keyboard, mouse, clipboard and file uploads through Termix",
+        "Reaches the container directly or through the host's SSH connection",
+        "The container's login stays on the server and never reaches the browser",
+        "Open in browser for microphone, gamepads, fullscreen and file downloads",
+        "Optional start on connect and stop after a configurable time with no connected desktops, for a Docker container or a systemd service",
+        "Restart or stop the desktop from the tab, for example after logging out of it"
+      ],
+      "docs": "https://github.com/TheDuffman85/Termix-Plugin-Selkies/tree/main/docs",
+      "contributes": [
+        "mobile",
+        "permissions",
+        "protocols",
+        "settings",
+        "tabs"
+      ],
+      "versions": [],
+      "gated": [
+        {
+          "version": "0.1.0",
+          "api": "2",
+          "url": "https://github.com/TheDuffman85/Termix-Plugin-Selkies/releases/download/v0.1.0/selkies-0.1.0.tmxplug",
+          "sha256": "d590cc2d0d3386dac094b3e61515464ed1a0aa1f5199a4e7fb136e2f4ecd4e1b",
+          "signature": "O83YMjw2/xNgmO30nfXbhjEOBxbGXRvYMtNPowEeJfz/kfQrFLvJJrdKxBnQ57ufKDqU5Eau3u7tcy4PllbhAA==",
+          "size": 99692,
+          "capabilities": [
+            "hosts:read",
+            "users:impersonate",
+            "kv:own",
+            "credentials:read",
+            "credentials:use",
+            "ssh:connect",
+            "network:serve",
+            "network:sockets",
+            "ui:surface"
+          ],
+          "engine": {
+            "api": "^2.7.0",
+            "termix": ">=26.11.2-0"
+          },
+          "releaseNotesUrl": "https://github.com/TheDuffman85/Termix-Plugin-Selkies/releases/tag/v0.1.0",
+          "notes": "### Added\n\n- Optional per-host Docker startup over SSH and shutdown after a configurable idle time with no connected desktops\n- Automatic startup and idle shutdown can manage a systemd user or system service instead of a Docker container, for Selkies installed directly on the machine\n- Restart desktop in the tab restarts the managed Docker container or systemd service over SSH, for a desktop that was logged out or stopped responding while Selkies kept running\n- Stop desktop in the tab stops the managed Docker container or systemd service right away, instead of waiting for idle shutdown\n- Selkies desktops in WebSocket mode (webtop and other docker-baseimage-selkies images, or Selkies' own server and images) in a Termix tab, with desktop audio\n- An optional access token for Selkies servers in secure mode, added on the server and never sent to the browser\n- Test connection and the tab explain a server in WebRTC mode, or one in secure mode without a valid token\n- Reaches the container directly or through the host's SSH connection\n- The container's login is kept by Termix and added on the server, never sent to the browser\n- Open in browser, for microphone, gamepads, fullscreen and file downloads, turned on per host (off by default)\n- Test connection in the host editor\n- Shows in the Termix mobile app, opened from a host; the desktop opens in the phone's browser\n\n### Fixed\n\n- Docker idle shutdown keeps running when Termix would stop the idle plugin process, and resumes after a Termix restart\n- Docker startup errors explain SSH host key verification and Docker access requirements, including with the Direct desktop route\n- Test connection and launch use Selkies' HTTP readiness probe so that the browser's WebSocket can connect immediately\n- Closed sessions disconnect the browser WebSocket through Termix's sandbox bridge\n- HTTPS through SSH verifies the certificate against the saved host address\n- Requires Plugin API 2.7 for shell state in web frames\n- A Docker stop that fails because the connecting user can't be acted as anymore is retried after the idle interval instead of every 15 seconds\n- Launch stops waiting for the container, and opens no session, once the browser has dropped the request\n- The desktop stream answers 504 when the container doesn't answer its WebSocket upgrade within 30 seconds\n- Queries reach the container exactly as the client wrote them, and file downloads keep their size\n- HTML files downloaded from the desktop arrive unchanged, with no size limit, instead of rewritten like the desktop page\n- Focusing a saved password or access token in the host editor no longer clears it on save, and typing over it keeps the field focused; Clear removes it\n- A launch and a stop on request asked for at the same moment run one after the other instead of side by side\n- Desktop HTML in an encoding the proxy can't read is refused instead of sent garbled\n- Port and idle minutes in the host editor only save whole numbers in range\n- Disconnect shows that the desktop is disconnected rather than an error, and switching language no longer reconnects it\n- The host editor notes when Test connection would use saved settings that differ from the form\n\n### Security\n\n- Rechecks Termix host access and connect policy, and closes active desktop streams when access ends\n- Caps the size of decompressed desktop HTML\n- Redirects from a container on port 80 or 443 stay inside the session, and no redirect carries the access token to the browser\n- Refuses escaped slashes and empty path segments, so refused Selkies routes can't be reached under another spelling\n- Each user has at most 20 open desktops, and a new desktop never ends another user's live one",
+          "provenance": {
+            "url": "https://github.com/TheDuffman85/Termix-Plugin-Selkies/releases/download/v0.1.0/selkies-0.1.0.tmxplug.sigstore.json"
+          },
+          "publishedAt": "2026-11-24T21:39:19.000Z",
+          "signatures": [
+            {
+              "keyId": "89d5fca007e3704a",
+              "sig": "SFA5b3rKDe1wbBZA2k8qlSi9C70YFU3ZjSutN9GZ/tN7BwHmKS+3ap0SMgW2B5amqoBFjSqVmHaUC+GYInrnDw=="
             }
           ]
         }
