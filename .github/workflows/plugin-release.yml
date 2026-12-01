@@ -324,9 +324,21 @@ jobs:
           # Draft first, so nobody sees it before every file is on it.
           gh release create "$TAG" "${files[@]}" \
             --draft --title "$TAG" --target "$TARGET" --notes-file RELEASE_NOTES.md
-          rid=$(gh api --paginate "repos/$GITHUB_REPOSITORY/releases?per_page=100" \
-            --jq '.[] | select(.tag_name == env.TAG and .draft) | .id' | head -1)
+          # The release list can lag behind a new draft, so look again with backoff.
+          rid=""
+          for wait in 2 4 8 16 32 64; do
+            rid=$(gh api --paginate "repos/$GITHUB_REPOSITORY/releases?per_page=100" \
+              --jq '.[] | select(.tag_name == env.TAG and .draft) | .id' | head -1)
+            [ -n "$rid" ] && break
+            sleep "$wait"
+          done
           [ -n "$rid" ] || { echo "No draft found for $TAG."; exit 1; }
+          count=$(gh api "repos/$GITHUB_REPOSITORY/releases/$rid" --jq '.assets | length')
+          if [ "$count" != "${#files[@]}" ]; then
+            echo "The draft has $count files, expected ${#files[@]}. Not publishing."
+            gh api -X DELETE "repos/$GITHUB_REPOSITORY/releases/$rid"
+            exit 1
+          fi
           # Publishing creates the tag at the final commit.
           gh api -X PATCH "repos/$GITHUB_REPOSITORY/releases/$rid" \
             -F draft=false -F prerelease="$PRERELEASE" -f target_commitish="$TARGET" > /dev/null
