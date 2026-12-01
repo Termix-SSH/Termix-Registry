@@ -251,6 +251,15 @@
       }
     ]
   },
+  "nutanix@1.0.0": {
+    "sha256": "6af5d2fce89a5e56187ec6beeb26e5d5d8191568226ae9bb27f5f1365d94d90c",
+    "signatures": [
+      {
+        "keyId": "89d5fca007e3704a",
+        "sig": "4jZctCXUn0p/twgs6Lp0NHeIfg4q8cYJKaXFSdBUXyXGqO+vHRK7XB/rxMTHw0INfe8Gsopx9/VEtAN6CCoSAw=="
+      }
+    ]
+  },
   "pve-power@0.6.8": {
     "sha256": "91e26e7264bfce30858bfbb73de12af2c879589e7e0626e4701e27a0f43d82b2",
     "signatures": [

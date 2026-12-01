@@ -23,7 +23,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-01T13:53:23.159Z",
+  "updatedAt": "2026-12-01T23:47:41.487Z",
   "plugins": [
     {
       "id": "authenticator",
@@ -1125,6 +1125,61 @@
             {
               "keyId": "89d5fca007e3704a",
               "sig": "Foq77Usbe+51fREh/hqcnat5TnBYk4VOYaQmeqgKVq+BwPy3QCmDqUKITbsqSBLoO7aB7mvZ8e5zCsUlzdrECQ=="
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nutanix",
+      "name": "Nutanix",
+      "description": "Monitor Nutanix Prism clusters, AHV hosts, storage containers, and virtual machines, control VM power state, and import VMs into Termix.",
+      "author": "erviker",
+      "category": "Infrastructure",
+      "repository": "https://github.com/erviker/termix-plugin-nutanix",
+      "icon": "Server",
+      "features": [
+        "Cluster, AHV node CPU/RAM/disk usage, expandable node VM overview, and storage container telemetry from Prism Central and Prism Element",
+        "Per-VM live CPU, RAM, allocated vDisk usage, and storage controller IOPS/bandwidth telemetry",
+        "Virtual machine inventory with multi-NIC IP matching against Termix hosts",
+        "VM power control (ON / OFF) with audit logging and Operations Center integration",
+        "One-click import of discovered VMs into a configurable Termix host folder"
+      ],
+      "docs": "https://github.com/erviker/termix-plugin-nutanix/tree/main/docs",
+      "contributes": [
+        "operations",
+        "permissions",
+        "settings",
+        "tabs"
+      ],
+      "versions": [],
+      "gated": [
+        {
+          "version": "1.0.0",
+          "api": "2",
+          "url": "https://github.com/erviker/termix-plugin-nutanix/releases/download/v1.0.0/nutanix-1.0.0.tmxplug",
+          "sha256": "6af5d2fce89a5e56187ec6beeb26e5d5d8191568226ae9bb27f5f1365d94d90c",
+          "signature": "hw9FJk0I01XEBu/ayVlSkpUBhh8VlQiPHTLIPKe85dYpW0298nhc8UQgdWRtUq7S3sBp9Z83dfuY5EDeA2OGDg==",
+          "size": 47305,
+          "capabilities": [
+            "network:serve",
+            "network:outbound",
+            "hosts:read",
+            "hosts:write",
+            "ui:surface",
+            "operations:provide"
+          ],
+          "engine": {
+            "api": "^2.0.0",
+            "termix": ">=26.11.2-0"
+          },
+          "releaseNotesUrl": "https://github.com/erviker/termix-plugin-nutanix/releases/tag/v1.0.0",
+          "notes": "### Added\n\n- Initial release of the Nutanix plugin for Termix (`nutanix`).\n- Prism Central v3 inventory for clusters, AHV hosts, and virtual machines.\n- Per-node CPU, RAM, disk usage, and expandable VM overview cards on the Overview tab.\n- Per-VM CPU, RAM, vDisk, and storage controller IOPS/bandwidth telemetry in both the VMs view and node VM overviews.\n- Optional Prism Element v1/v2 telemetry for per-host CPU/memory/disk usage, VM controller stats fallback, and storage containers.\n- Multi-NIC IP and case-insensitive host matching between Nutanix VMs and Termix hosts.\n- VM power control (`ON` and `OFF`) with audit logging and Operations Center integration.\n- Bulk and per-VM host import into a configurable Termix host folder.",
+          "publishedAt": "2026-11-14T23:37:11.000Z",
+          "signatures": [
+            {
+              "keyId": "89d5fca007e3704a",
+              "sig": "4jZctCXUn0p/twgs6Lp0NHeIfg4q8cYJKaXFSdBUXyXGqO+vHRK7XB/rxMTHw0INfe8Gsopx9/VEtAN6CCoSAw=="
             }
           ]
         }
