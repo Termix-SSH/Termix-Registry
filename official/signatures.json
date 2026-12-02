@@ -161,6 +161,15 @@
       }
     ]
   },
+  "ai@1.4.5": {
+    "sha256": "bdceea1afd83174c2780e259d81f11a3215f55b8a042f27b734b528a1467b4e4",
+    "signatures": [
+      {
+        "keyId": "a7b173b2ec703171",
+        "sig": "qytcYfdqOr3NK04lIvrh+QQrFqg1gXOeKVjfGSOhyT4LCKyhB40RNbH0g/rOQ6KYo3alk/kz52JHfJyn3hsXBw=="
+      }
+    ]
+  },
   "alerts@1.0.0": {
     "sha256": "3fe008f9d2a32e2b7111399054a2264ea5cf5d71264cc31e85cdab3e909cc62f",
     "signatures": [
