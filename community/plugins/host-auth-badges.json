@@ -5,6 +5,10 @@
   "maintainers": ["Reydan46"],
   "versions": [
     {
+      "version": "1.2.1",
+      "sha256": "ab20495f858fb8c4aafc40f89d95daf2eb4e99623557811f4a37d097ddbf7ef5"
+    },
+    {
       "version": "1.2.0",
       "sha256": "2e19dc5b69c486f1a5538bfba907e26540ba0ee1e1bb3a5b90a64304afb90fea"
     },
