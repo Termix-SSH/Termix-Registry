@@ -1,0 +1,12 @@
+{
+  "$schema": "../../community-submission-schema.json",
+  "id": "adb",
+  "repository": "https://github.com/VaIeroK/termix-adb-plugin",
+  "maintainers": ["VaIeroK"],
+  "versions": [
+    {
+      "version": "1.2.3",
+      "sha256": "deafaaac7dd84b0136d640176f7e26eb2c1a01514e30ffc46d1cc4e1c892422c"
+    }
+  ]
+}
