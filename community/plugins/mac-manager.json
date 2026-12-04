@@ -5,6 +5,10 @@
   "maintainers": ["Li-Lee"],
   "versions": [
     {
+      "version": "1.1.0",
+      "sha256": "c2e3c86c363fa7162bbdc98e6ffbba86d11ca335b8c27588b2bea00b3936cec4"
+    },
+    {
       "version": "1.0.0",
       "sha256": "9ef8a7ccbe8c70f9e1a35664837ba495e90fb3ee047ac779c51ae6a012697a51"
     }
