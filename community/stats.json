@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T03:05:52.408Z",
+  "updatedAt": "2026-12-04T04:47:37.853Z",
   "plugins": {
     "authenticator": {
       "downloads": 5,
@@ -18,10 +18,10 @@
       }
     },
     "container-files": {
-      "downloads": 383,
+      "downloads": 388,
       "versions": {
         "1.1.0": {
-          "downloads": 72
+          "downloads": 77
         },
         "1.0.5": {
           "downloads": 133
@@ -44,28 +44,28 @@
       }
     },
     "coolify": {
-      "downloads": 70,
+      "downloads": 78,
       "versions": {
         "1.0.6": {
-          "downloads": 9
-        },
-        "1.0.5": {
-          "downloads": 9
-        },
-        "1.0.4": {
-          "downloads": 10
-        },
-        "1.0.3": {
-          "downloads": 9
-        },
-        "1.0.2": {
-          "downloads": 10
-        },
-        "1.0.1": {
           "downloads": 11
         },
-        "1.0.0": {
+        "1.0.5": {
+          "downloads": 10
+        },
+        "1.0.4": {
+          "downloads": 11
+        },
+        "1.0.3": {
+          "downloads": 10
+        },
+        "1.0.2": {
+          "downloads": 11
+        },
+        "1.0.1": {
           "downloads": 12
+        },
+        "1.0.0": {
+          "downloads": 13
         }
       }
     },
@@ -102,10 +102,10 @@
       }
     },
     "herdr": {
-      "downloads": 144,
+      "downloads": 146,
       "versions": {
         "1.4.0": {
-          "downloads": 67
+          "downloads": 69
         },
         "1.1.0": {
           "downloads": 2
@@ -116,10 +116,13 @@
       }
     },
     "host-auth-badges": {
-      "downloads": 129,
+      "downloads": 135,
       "versions": {
+        "1.2.1": {
+          "downloads": 3
+        },
         "1.2.0": {
-          "downloads": 10
+          "downloads": 13
         },
         "1.1.0": {
           "downloads": 32
@@ -136,13 +139,13 @@
       }
     },
     "host-icons": {
-      "downloads": 449,
+      "downloads": 454,
       "versions": {
         "0.7.0": {
-          "downloads": 4
+          "downloads": 5
         },
         "0.6.0": {
-          "downloads": 262
+          "downloads": 266
         },
         "0.5.0": {
           "downloads": 56
@@ -173,21 +176,24 @@
       }
     },
     "mac-manager": {
-      "downloads": 7,
+      "downloads": 16,
       "versions": {
+        "1.1.0": {
+          "downloads": 5
+        },
         "1.0.0": {
-          "downloads": 7
+          "downloads": 11
         }
       }
     },
     "netbird": {
-      "downloads": 209,
+      "downloads": 213,
       "versions": {
         "2.0.2": {
           "downloads": 4
         },
         "2.0.1": {
-          "downloads": 53
+          "downloads": 57
         },
         "2.0.0": {
           "downloads": 11
@@ -212,10 +218,10 @@
       }
     },
     "pve-power": {
-      "downloads": 401,
+      "downloads": 407,
       "versions": {
         "0.8.3": {
-          "downloads": 34
+          "downloads": 40
         },
         "0.8.2": {
           "downloads": 88
@@ -244,10 +250,10 @@
       }
     },
     "selkies": {
-      "downloads": 7,
+      "downloads": 8,
       "versions": {
         "0.1.0": {
-          "downloads": 7
+          "downloads": 8
         }
       }
     },
