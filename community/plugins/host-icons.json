@@ -5,6 +5,10 @@
   "maintainers": ["ZarenOFF"],
   "versions": [
     {
+      "version": "0.7.0",
+      "sha256": "6ef2398992a2594b7d5d6cfea8624f0bc1aac8f9964606316d2458381cd1f92f"
+    },
+    {
       "version": "0.6.0",
       "sha256": "8672d7d8173f9dc8160b4281d4dd30f88ffeb374f8f01d3ee64384a1e47121b6"
     },
