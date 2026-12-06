@@ -1,27 +1,44 @@
 {
-  "updatedAt": "2026-12-05T12:35:57.814Z",
+  "updatedAt": "2026-12-06T12:36:06.127Z",
   "plugins": {
+    "adb": {
+      "downloads": 12,
+      "versions": {
+        "1.2.3": {
+          "downloads": 8
+        },
+        "1.2.2": {
+          "downloads": 1
+        },
+        "1.2.1": {
+          "downloads": 2
+        },
+        "1.0.1": {
+          "downloads": 1
+        }
+      }
+    },
     "authenticator": {
-      "downloads": 5,
+      "downloads": 6,
       "versions": {
         "1.0.0": {
-          "downloads": 5
+          "downloads": 6
         }
       }
     },
     "command-editor": {
-      "downloads": 101,
+      "downloads": 104,
       "versions": {
         "1.0.0": {
-          "downloads": 101
+          "downloads": 104
         }
       }
     },
     "container-files": {
-      "downloads": 392,
+      "downloads": 395,
       "versions": {
         "1.1.0": {
-          "downloads": 81
+          "downloads": 84
         },
         "1.0.5": {
           "downloads": 133
@@ -70,10 +87,10 @@
       }
     },
     "deep-connect": {
-      "downloads": 81,
+      "downloads": 82,
       "versions": {
         "2.0.0": {
-          "downloads": 10
+          "downloads": 11
         },
         "1.2.0": {
           "downloads": 49
@@ -102,10 +119,10 @@
       }
     },
     "herdr": {
-      "downloads": 146,
+      "downloads": 147,
       "versions": {
         "1.4.0": {
-          "downloads": 69
+          "downloads": 70
         },
         "1.1.0": {
           "downloads": 2
@@ -116,22 +133,22 @@
       }
     },
     "host-auth-badges": {
-      "downloads": 137,
+      "downloads": 145,
       "versions": {
         "1.2.1": {
-          "downloads": 3
+          "downloads": 7
         },
         "1.2.0": {
-          "downloads": 15
+          "downloads": 16
         },
         "1.1.0": {
-          "downloads": 32
+          "downloads": 33
         },
         "1.0.2": {
-          "downloads": 54
+          "downloads": 55
         },
         "1.0.1": {
-          "downloads": 30
+          "downloads": 31
         },
         "1.0.0": {
           "downloads": 3
@@ -139,33 +156,33 @@
       }
     },
     "host-icons": {
-      "downloads": 455,
+      "downloads": 473,
       "versions": {
         "0.7.0": {
-          "downloads": 5
+          "downloads": 16
         },
         "0.6.0": {
-          "downloads": 267
+          "downloads": 270
         },
         "0.5.0": {
-          "downloads": 56
+          "downloads": 57
         },
         "0.4.0": {
-          "downloads": 35
+          "downloads": 36
         },
         "0.3.0": {
-          "downloads": 38
+          "downloads": 39
         },
         "0.2.0": {
-          "downloads": 54
+          "downloads": 55
         }
       }
     },
     "incus": {
-      "downloads": 36,
+      "downloads": 37,
       "versions": {
         "0.3.0": {
-          "downloads": 14
+          "downloads": 15
         },
         "0.2.0": {
           "downloads": 21
@@ -176,24 +193,24 @@
       }
     },
     "mac-manager": {
-      "downloads": 16,
+      "downloads": 21,
       "versions": {
         "1.1.0": {
-          "downloads": 5
+          "downloads": 7
         },
         "1.0.0": {
-          "downloads": 11
+          "downloads": 14
         }
       }
     },
     "netbird": {
-      "downloads": 215,
+      "downloads": 216,
       "versions": {
         "2.0.2": {
           "downloads": 5
         },
         "2.0.1": {
-          "downloads": 58
+          "downloads": 59
         },
         "2.0.0": {
           "downloads": 11
@@ -218,10 +235,10 @@
       }
     },
     "pve-power": {
-      "downloads": 413,
+      "downloads": 419,
       "versions": {
         "0.8.3": {
-          "downloads": 46
+          "downloads": 52
         },
         "0.8.2": {
           "downloads": 88
@@ -250,10 +267,10 @@
       }
     },
     "selkies": {
-      "downloads": 8,
+      "downloads": 9,
       "versions": {
         "0.1.0": {
-          "downloads": 8
+          "downloads": 9
         }
       }
     },
