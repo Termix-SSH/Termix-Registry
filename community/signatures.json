@@ -1,4 +1,13 @@
 {
+  "adb@1.2.3": {
+    "sha256": "deafaaac7dd84b0136d640176f7e26eb2c1a01514e30ffc46d1cc4e1c892422c",
+    "signatures": [
+      {
+        "keyId": "89d5fca007e3704a",
+        "sig": "UL8Io2GR+Vh4F/6uxTrkISyicn2GxHoT+96jh+9wYYMZ02/arxyAG0O0o8IZNOsz7/2J7iKAFXl16iU9/PlADA=="
+      }
+    ]
+  },
   "authenticator@1.0.0": {
     "sha256": "6feca9033b98bec0366ca6a8ecd899c0d3b60486f406ac4f235166151e10935a",
     "signatures": [
@@ -206,6 +215,15 @@
       }
     ]
   },
+  "host-icons@0.7.0": {
+    "sha256": "6ef2398992a2594b7d5d6cfea8624f0bc1aac8f9964606316d2458381cd1f92f",
+    "signatures": [
+      {
+        "keyId": "89d5fca007e3704a",
+        "sig": "QXPYCX+ygreArhhWimJzL9eT7D7ZG5up99/OR7Wht/NBQQQ4yxeFntnkz+cB3wJzFc63ThOQyhxq0CdBCy3yBA=="
+      }
+    ]
+  },
   "incus@0.2.0": {
     "sha256": "d75c38bd69075fd43cd38e8c56dff650793101e0e15b0de36ab68260036bf8fd",
     "signatures": [
@@ -230,6 +248,15 @@
       {
         "keyId": "89d5fca007e3704a",
         "sig": "mapbLIJcflrxNQR70vJIuRHpxe/+GXFXFuhXnj3ieyNnJjrjEeB04XdbG8W6+NSPZNA37MLWL3c4og8QQ7OFBw=="
+      }
+    ]
+  },
+  "mac-manager@1.1.0": {
+    "sha256": "c2e3c86c363fa7162bbdc98e6ffbba86d11ca335b8c27588b2bea00b3936cec4",
+    "signatures": [
+      {
+        "keyId": "89d5fca007e3704a",
+        "sig": "duuZibMF21BeJHAsCPgBQyowM7SJVYmZyhj2soPEwcjoPFi1Mg4ugwKybqnSN0Wh7EghGcuGbJZpXhxWo8qCDg=="
       }
     ]
   },

@@ -23,8 +23,63 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-06T01:33:42.066Z",
+  "updatedAt": "2026-12-06T01:36:28.487Z",
   "plugins": [
+    {
+      "id": "adb",
+      "name": "ADB",
+      "description": "An Android shell over ADB in your browser. Termix speaks the ADB protocol itself, so the server needs no adb binary.",
+      "author": "ValeroK",
+      "category": "Terminal",
+      "repository": "https://github.com/VaIeroK/termix-adb-plugin",
+      "icon": "Smartphone",
+      "features": [
+        "adb shell with a real terminal: colors, arrow keys, vim, window resize",
+        "Connects straight to the device over TCP, with no adb binary on the server",
+        "One RSA key for the whole server, approved once on the device",
+        "Tabs, split screen and host sharing like any other session"
+      ],
+      "docs": "https://github.com/VaIeroK/termix-adb-plugin/tree/main/docs",
+      "contributes": [
+        "permissions",
+        "protocols",
+        "settings",
+        "tabs"
+      ],
+      "versions": [],
+      "gated": [
+        {
+          "version": "1.2.3",
+          "api": "2",
+          "url": "https://github.com/VaIeroK/termix-adb-plugin/releases/download/v1.2.3/adb-1.2.3.tmxplug",
+          "sha256": "deafaaac7dd84b0136d640176f7e26eb2c1a01514e30ffc46d1cc4e1c892422c",
+          "signature": "6icGiUZOIqyW/1LGP0x40CxrPQ1E8PreCyv9B901OvMA0OtFP39S1CrnP2MieExBk5Gb+aRAZEjgAyHswSmzCg==",
+          "size": 7656874,
+          "capabilities": [
+            "hosts:read",
+            "network:serve",
+            "network:sockets",
+            "ui:surface"
+          ],
+          "engine": {
+            "api": "^2.7.0",
+            "termix": ">=26.11.3-0"
+          },
+          "releaseNotesUrl": "https://github.com/VaIeroK/termix-adb-plugin/releases/tag/v1.2.3",
+          "notes": "### Changed\n\n- The file manager opens at `/sdcard` when the connected device has that directory.\n- \"Open in terminal\" opens a separate window positioned relative to the file manager and starts in the selected folder.\n- Archive creation supports plain `.tar`, `.tar.gz`, `.tar.bz2` and `.tar.xz`, using Android's built-in `tar` compression modes. Extraction is limited to supported ZIP and TAR formats.\n- Removed unsupported host-to-host transfer controls and their unused progress UI from the ADB file manager.\n\n### Fixed\n\n- Canceling deletion in the confirmation step leaves the selected files in place.\n- Confirming archive creation now reaches the ADB operation instead of failing on a stale format variable.",
+          "provenance": {
+            "url": "https://github.com/VaIeroK/termix-adb-plugin/releases/download/v1.2.3/adb-1.2.3.tmxplug.sigstore.json"
+          },
+          "publishedAt": "2026-11-30T20:46:33.000Z",
+          "signatures": [
+            {
+              "keyId": "89d5fca007e3704a",
+              "sig": "UL8Io2GR+Vh4F/6uxTrkISyicn2GxHoT+96jh+9wYYMZ02/arxyAG0O0o8IZNOsz7/2J7iKAFXl16iU9/PlADA=="
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "authenticator",
       "name": "Authenticator",
@@ -745,9 +800,9 @@
       "icon": "Palette",
       "features": [
         "Pick an icon or a brand logo (Linux, Windows, Kubernetes and more) for each host",
-        "Optional icon color",
+        "Optional icon color and corner badge",
         "Set a default icon for a whole folder",
-        "Large icon left of the host, or small before or after the name, at the size you like",
+        "Show icons left of the host name or after it",
         "Text icons: a short label such as DB or K8S, as a frame, a plate or plain text",
         "Upload your own SVG or PNG icons to a library shared with everyone",
         "Automatic icons for hosts by tag, name or regular expression"
@@ -863,6 +918,35 @@
         }
       ],
       "gated": [
+        {
+          "version": "0.7.0",
+          "api": "2",
+          "url": "https://github.com/ZarenOFF/termix-plugin-host-icons/releases/download/v0.7.0/host-icons-0.7.0.tmxplug",
+          "sha256": "6ef2398992a2594b7d5d6cfea8624f0bc1aac8f9964606316d2458381cd1f92f",
+          "signature": "JmmSFgDsaWjfhuCVQ+FLDFcmcFsHLqN/AUzyeuWHx+9rJu43jtX9gIHNTT0+8+iwLDMMN3TGvy3E+ZWq9AdLAA==",
+          "size": 449523,
+          "capabilities": [
+            "db:own",
+            "network:serve",
+            "ui:surface"
+          ],
+          "engine": {
+            "api": "^2.0.0",
+            "termix": ">=26.12.0"
+          },
+          "releaseNotesUrl": "https://github.com/ZarenOFF/termix-plugin-host-icons/releases/tag/v0.7.0",
+          "notes": "### Changed\n\n- Migrated to Plugin API 2 (needs Termix 26.12.0 or newer), running the backend in its own process and plugin views in sandboxed frames\n- Leading host icons now use Termix 26.12's native host icon slot (`registerHostIcon`) with unified SVG rendering across Lucide icons, brand logos, text icons, uploaded SVG/PNG icons, corner badges, and empty-slot alignment\n- Simplified Icon position to **Left of the name** (default) and **After the name** (previously saved Large/Small settings map to Left of the name)\n- Icon size now scales all leading host icons uniformly from 50% to 100% inside the layout's icon slot\n- Priority order help in plugin settings now opens in a compact overlay dialog on click instead of expanding the settings frame on hover\n\n### Removed\n\n- Removed Folder icon size setting, as sandboxed Plugin API 2 frames cannot style folder rows with custom CSS",
+          "provenance": {
+            "url": "https://github.com/ZarenOFF/termix-plugin-host-icons/releases/download/v0.7.0/host-icons-0.7.0.tmxplug.sigstore.json"
+          },
+          "publishedAt": "2026-12-02T09:27:45.000Z",
+          "signatures": [
+            {
+              "keyId": "89d5fca007e3704a",
+              "sig": "QXPYCX+ygreArhhWimJzL9eT7D7ZG5up99/OR7Wht/NBQQQ4yxeFntnkz+cB3wJzFc63ThOQyhxq0CdBCy3yBA=="
+            }
+          ]
+        },
         {
           "version": "0.6.0",
           "api": "1",
@@ -1001,6 +1085,39 @@
       ],
       "versions": [],
       "gated": [
+        {
+          "version": "1.1.0",
+          "api": "2",
+          "url": "https://github.com/Li-Lee/termix-plugin-mac-manager/releases/download/v1.1.0/mac-manager-1.1.0.tmxplug",
+          "sha256": "c2e3c86c363fa7162bbdc98e6ffbba86d11ca335b8c27588b2bea00b3936cec4",
+          "signature": "1rPlXaX2YyHx2XLaia1rjdKqNKDOtBQ8wfR88i4kjwbeo3BKDZ7BAvDYubJ3eivRkSkAGVLbf7XL+iT/VzW4DA==",
+          "size": 84224,
+          "capabilities": [
+            "hosts:read",
+            "hosts:connect-policy",
+            "ssh:connect",
+            "credentials:use",
+            "kv:own",
+            "network:serve",
+            "ui:surface"
+          ],
+          "engine": {
+            "api": "^2.9.0",
+            "termix": ">=26.11.3-0"
+          },
+          "releaseNotesUrl": "https://github.com/Li-Lee/termix-plugin-mac-manager/releases/tag/v1.1.0",
+          "notes": "### Added\n\n- Mac Info shows the startup disk's health and warns when the disk is failing\n- Mac Info shows the startup disk's wear, spare blocks, data written, data errors and temperature, where macOS shares them",
+          "provenance": {
+            "url": "https://github.com/Li-Lee/termix-plugin-mac-manager/releases/download/v1.1.0/mac-manager-1.1.0.tmxplug.sigstore.json"
+          },
+          "publishedAt": "2026-12-04T00:32:31.000Z",
+          "signatures": [
+            {
+              "keyId": "89d5fca007e3704a",
+              "sig": "duuZibMF21BeJHAsCPgBQyowM7SJVYmZyhj2soPEwcjoPFi1Mg4ugwKybqnSN0Wh7EghGcuGbJZpXhxWo8qCDg=="
+            }
+          ]
+        },
         {
           "version": "1.0.0",
           "api": "2",
