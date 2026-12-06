@@ -23,7 +23,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-01T23:47:41.487Z",
+  "updatedAt": "2026-12-06T01:33:42.066Z",
   "plugins": [
     {
       "id": "authenticator",
@@ -599,6 +599,36 @@
       ],
       "versions": [],
       "gated": [
+        {
+          "version": "1.2.1",
+          "api": "2",
+          "url": "https://github.com/Reydan46/termix-plugin-host-auth-badges/releases/download/v1.2.1/host-auth-badges-1.2.1.tmxplug",
+          "sha256": "ab20495f858fb8c4aafc40f89d95daf2eb4e99623557811f4a37d097ddbf7ef5",
+          "signature": "g9s+33Kx53SOaxNVmGyXsEltG2AgpnLOm/5U4d2cgixRLYlaB/zT1cYzZP78lDTKirJjeKGoKyPHHPxi/OFBAg==",
+          "size": 89029,
+          "capabilities": [
+            "ui:surface",
+            "network:serve",
+            "hosts:read",
+            "credentials:use"
+          ],
+          "engine": {
+            "api": "^2.0.0",
+            "termix": ">=26.11.3"
+          },
+          "releaseNotesUrl": "https://github.com/Reydan46/termix-plugin-host-auth-badges/releases/tag/v1.2.1",
+          "notes": "### Fixed\n\n- Declare the `credentials:use` capability so Termix 26.12.0+ exposes saved credential types to the plugin frame, restoring `METHOD` badges instead of `?` for credential-backed hosts.\n- Classify Quick Connect sessions backed by a saved `credentialId` and refresh credential metadata once when a host references a newly created credential ID.\n\n### Changed\n\n- Skip redundant credential store updates when fetched credential types are unchanged, cache parsed host overrides per base preference object, and short-circuit inheritance snapshot lookups when empty to reduce host-list re-renders.",
+          "provenance": {
+            "url": "https://github.com/Reydan46/termix-plugin-host-auth-badges/releases/download/v1.2.1/host-auth-badges-1.2.1.tmxplug.sigstore.json"
+          },
+          "publishedAt": "2026-12-03T06:55:22.000Z",
+          "signatures": [
+            {
+              "keyId": "89d5fca007e3704a",
+              "sig": "S8YZz6XZIqKYnEsZKIxKX20fSCJzafUVHonzjEFtXN8/fWxAx+Ky3eh8TPXH80w1R54leU7JwRuRnM5t9aGCBw=="
+            }
+          ]
+        },
         {
           "version": "1.2.0",
           "api": "2",

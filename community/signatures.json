@@ -152,6 +152,15 @@
       }
     ]
   },
+  "host-auth-badges@1.2.1": {
+    "sha256": "ab20495f858fb8c4aafc40f89d95daf2eb4e99623557811f4a37d097ddbf7ef5",
+    "signatures": [
+      {
+        "keyId": "89d5fca007e3704a",
+        "sig": "S8YZz6XZIqKYnEsZKIxKX20fSCJzafUVHonzjEFtXN8/fWxAx+Ky3eh8TPXH80w1R54leU7JwRuRnM5t9aGCBw=="
+      }
+    ]
+  },
   "host-icons@0.2.0": {
     "sha256": "9c9e2984575f4a1c5f95eb5596cede91bae7da66024ede685d36c04049f36e73",
     "signatures": [
