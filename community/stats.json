@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-06T12:36:06.127Z",
+  "updatedAt": "2026-12-07T14:12:00.132Z",
   "plugins": {
     "adb": {
-      "downloads": 12,
+      "downloads": 13,
       "versions": {
         "1.2.3": {
-          "downloads": 8
+          "downloads": 9
         },
         "1.2.2": {
           "downloads": 1
@@ -35,10 +35,10 @@
       }
     },
     "container-files": {
-      "downloads": 395,
+      "downloads": 398,
       "versions": {
         "1.1.0": {
-          "downloads": 84
+          "downloads": 87
         },
         "1.0.5": {
           "downloads": 133
@@ -61,10 +61,10 @@
       }
     },
     "coolify": {
-      "downloads": 87,
+      "downloads": 88,
       "versions": {
         "1.0.6": {
-          "downloads": 14
+          "downloads": 15
         },
         "1.0.5": {
           "downloads": 11
@@ -119,10 +119,10 @@
       }
     },
     "herdr": {
-      "downloads": 147,
+      "downloads": 149,
       "versions": {
         "1.4.0": {
-          "downloads": 70
+          "downloads": 72
         },
         "1.1.0": {
           "downloads": 2
@@ -133,10 +133,10 @@
       }
     },
     "host-auth-badges": {
-      "downloads": 145,
+      "downloads": 150,
       "versions": {
         "1.2.1": {
-          "downloads": 7
+          "downloads": 12
         },
         "1.2.0": {
           "downloads": 16
@@ -156,10 +156,10 @@
       }
     },
     "host-icons": {
-      "downloads": 473,
+      "downloads": 487,
       "versions": {
         "0.7.0": {
-          "downloads": 16
+          "downloads": 30
         },
         "0.6.0": {
           "downloads": 270
@@ -193,10 +193,10 @@
       }
     },
     "mac-manager": {
-      "downloads": 21,
+      "downloads": 22,
       "versions": {
         "1.1.0": {
-          "downloads": 7
+          "downloads": 8
         },
         "1.0.0": {
           "downloads": 14
@@ -235,10 +235,10 @@
       }
     },
     "pve-power": {
-      "downloads": 419,
+      "downloads": 422,
       "versions": {
         "0.8.3": {
-          "downloads": 52
+          "downloads": 55
         },
         "0.8.2": {
           "downloads": 88
@@ -275,10 +275,10 @@
       }
     },
     "termix-vscode": {
-      "downloads": 163,
+      "downloads": 165,
       "versions": {
         "1.1.1": {
-          "downloads": 160
+          "downloads": 162
         },
         "1.1.0": {
           "downloads": 3
