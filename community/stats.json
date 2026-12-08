@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-07T14:12:00.132Z",
+  "updatedAt": "2026-12-08T14:53:38.879Z",
   "plugins": {
     "adb": {
-      "downloads": 13,
+      "downloads": 15,
       "versions": {
         "1.2.3": {
-          "downloads": 9
+          "downloads": 11
         },
         "1.2.2": {
           "downloads": 1
@@ -35,13 +35,13 @@
       }
     },
     "container-files": {
-      "downloads": 398,
+      "downloads": 400,
       "versions": {
         "1.1.0": {
-          "downloads": 87
+          "downloads": 88
         },
         "1.0.5": {
-          "downloads": 133
+          "downloads": 134
         },
         "1.0.4": {
           "downloads": 24
@@ -156,10 +156,10 @@
       }
     },
     "host-icons": {
-      "downloads": 487,
+      "downloads": 492,
       "versions": {
         "0.7.0": {
-          "downloads": 30
+          "downloads": 35
         },
         "0.6.0": {
           "downloads": 270
@@ -193,10 +193,10 @@
       }
     },
     "mac-manager": {
-      "downloads": 22,
+      "downloads": 23,
       "versions": {
         "1.1.0": {
-          "downloads": 8
+          "downloads": 9
         },
         "1.0.0": {
           "downloads": 14
@@ -204,13 +204,13 @@
       }
     },
     "netbird": {
-      "downloads": 216,
+      "downloads": 217,
       "versions": {
         "2.0.2": {
           "downloads": 5
         },
         "2.0.1": {
-          "downloads": 59
+          "downloads": 60
         },
         "2.0.0": {
           "downloads": 11
@@ -235,10 +235,10 @@
       }
     },
     "pve-power": {
-      "downloads": 422,
+      "downloads": 424,
       "versions": {
         "0.8.3": {
-          "downloads": 55
+          "downloads": 57
         },
         "0.8.2": {
           "downloads": 88
