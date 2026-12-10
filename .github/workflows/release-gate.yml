@@ -14,7 +14,10 @@ name: Release gate
 #                  caller's token can read the repo's alerts; Release Plugin
 #                  checks it in its publish job with the App instead)
 #   lab            the argus lab's "Lab" check on this commit: red fails,
-#                  none or unfinished only warns
+#                  none or unfinished only warns. The "Lab release" check
+#                  (a release candidate run) must be green on this commit,
+#                  or below only core Release bookkeeping commits, unless
+#                  lab-override gives a reason. A red "Lab" has no override.
 # No job here holds a secret.
 
 on:
@@ -42,6 +45,10 @@ on:
         default: false
       aliases:
         description: npm aliases the lockfile may hold (see the supply chain action)
+        type: string
+        default: ""
+      lab-override:
+        description: Why this release goes out without a green Lab release check (shown in the run)
         type: string
         default: ""
 
@@ -360,6 +367,7 @@ jobs:
     runs-on: ubuntu-24.04
     permissions:
       checks: read
+      contents: read
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -377,6 +385,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           REPO: ${{ inputs.repo }}
           SHA: ${{ inputs.sha }}
+          LAB_OVERRIDE: ${{ inputs.lab-override }}
         run: node registry/scripts/release-gate/gate.mjs lab --repo "$REPO" --sha "$SHA"
 
   # One result for callers to need.

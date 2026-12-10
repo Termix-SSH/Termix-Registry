@@ -40,6 +40,11 @@ on:
         required: false
         default: ""
         type: string
+      lab-override:
+        description: "Release without a green Lab release check, and why (optional)"
+        required: false
+        default: ""
+        type: string
 
 permissions: {}
 
@@ -83,6 +88,7 @@ jobs:
       sha: ${{ matrix.sha }}
       channel: ${{ inputs.channel }}
       mode: ${{ inputs.mode }}
+      lab-override: ${{ inputs.lab-override }}
     permissions:
       contents: read
       id-token: write

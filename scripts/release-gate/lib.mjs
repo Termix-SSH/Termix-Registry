@@ -133,3 +133,73 @@ export function labVerdict(checkRuns) {
   }
   return { block: false, ok: `The lab run on this commit is green.` };
 }
+
+// Commits core's Release workflow adds on top of the tested dev head before
+// the gate runs. Only these may sit between a release candidate and the
+// released commit.
+const BOOKKEEPING = [
+  /^chore: update translations and plugin pins$/,
+  /^chore: lint, format, and bump version to v?\d+\.\d+\.\d+(-[0-9A-Za-z.]+)?$/,
+  /^Merge (remote-tracking branch 'origin\/main'|branch 'main')( of \S+)?( into \S+)?$/,
+];
+
+/** True for a commit message core's Release workflow writes itself. */
+export function isBookkeeping(message) {
+  const first = String(message ?? "")
+    .split("\n")[0]
+    .trim();
+  return BOOKKEEPING.some((re) => re.test(first));
+}
+
+/** Newest finished check run with this name, or undefined. */
+function newest(checkRuns, name) {
+  return (checkRuns ?? [])
+    .filter((c) => c.name === name && c.status === "completed")
+    .sort((a, b) =>
+      String(b.completed_at).localeCompare(String(a.completed_at)),
+    )[0];
+}
+
+/**
+ * Reads the "Lab release" check the argus lab posts on a release candidate.
+ * `chain` starts at the released commit and follows first parents:
+ * [{ sha, message, checkRuns }]. The first commit with a finished check
+ * decides; commits without one may only be Release bookkeeping. Anything but
+ * a green check blocks.
+ */
+export function labReleaseVerdict(chain) {
+  for (const [i, commit] of chain.entries()) {
+    const check = newest(commit.checkRuns, "Lab release");
+    if (check) {
+      const where =
+        i === 0
+          ? "this commit"
+          : `${commit.sha.slice(0, 7)} (${i} Release bookkeeping commit${i > 1 ? "s" : ""} below the released one)`;
+      if (check.conclusion === "success")
+        return {
+          block: false,
+          ok: `The Lab release check on ${where} is green.`,
+        };
+      return {
+        block: true,
+        message:
+          `The Lab release check on ${where} ended ${check.conclusion}: ${check.output?.title ?? ""} ${check.html_url ?? ""}`.trim(),
+      };
+    }
+    if (!isBookkeeping(commit.message)) break;
+  }
+  return {
+    block: true,
+    message:
+      "No Lab release check on this commit. Request a release candidate first (Lab run workflow, kind release) and wait for it, or give lab-override a reason.",
+  };
+}
+
+/** A reason typed into the release workflow, on one line. */
+export function overrideReason(text) {
+  return String(text ?? "")
+    .replace(/[\r\n]+/g, " ")
+    .replace(/::/g, ": ")
+    .trim()
+    .slice(0, 300);
+}

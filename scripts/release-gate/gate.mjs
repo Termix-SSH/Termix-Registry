@@ -2,7 +2,8 @@
 //   ghsa-list --dir <repo>                 list GHSA regression tests, refuse skipped ones
 //   ghsa-report --dir <repo> --report <f>  check the vitest JSON report of that run
 //   code-scanning --repo <o/r> [--ref <branch>]...  refuse new high or critical CodeQL alerts
-//   lab --repo <o/r> --sha <sha>           refuse a red argus lab run, warn when there is none
+//   lab --repo <o/r> --sha <sha>           refuse a red argus lab run, and a release without a
+//                                          green Lab release check unless LAB_OVERRIDE gives a reason
 import fs from "node:fs";
 import path from "node:path";
 import process from "node:process";
@@ -11,7 +12,10 @@ import {
   checkVitestReport,
   describeAlert,
   findGhsaTests,
+  isBookkeeping,
+  labReleaseVerdict,
   labVerdict,
+  overrideReason,
   skipMarkers,
   triageAlerts,
 } from "./lib.mjs";
@@ -137,25 +141,78 @@ async function codeScanning(opts) {
     console.log(`No new high or critical CodeQL alerts in ${opts.repo}.`);
 }
 
-async function lab(opts) {
-  const token = process.env.GH_TOKEN;
-  if (!token) return fail("GH_TOKEN is not set.");
-  const url = `https://api.github.com/repos/${opts.repo}/commits/${opts.sha}/check-runs?check_name=Lab&per_page=100`;
-  const res = await fetch(url, {
+async function api(token, url) {
+  const res = await fetch(`https://api.github.com${url}`, {
     headers: {
       Authorization: `Bearer ${token}`,
       Accept: "application/vnd.github+json",
       "X-GitHub-Api-Version": "2022-11-28",
     },
   });
-  if (!res.ok) {
-    console.log(`::warning::Could not read lab checks (${res.status}).`);
-    return;
+  if (!res.ok) throw new Error(`${url} answered ${res.status}`);
+  return res.json();
+}
+
+/** The released commit and its first parents while they are bookkeeping. */
+async function releaseChain(token, repo, sha) {
+  const chain = [];
+  let next = sha;
+  while (next && chain.length < 6) {
+    const commit = await api(token, `/repos/${repo}/commits/${next}`);
+    const checks = await api(
+      token,
+      `/repos/${repo}/commits/${commit.sha}/check-runs?check_name=${encodeURIComponent("Lab release")}&per_page=100`,
+    );
+    chain.push({
+      sha: commit.sha,
+      message: commit.commit?.message ?? "",
+      checkRuns: checks.check_runs ?? [],
+    });
+    if (chain.at(-1).checkRuns.some((c) => c.status === "completed")) break;
+    if (!isBookkeeping(chain.at(-1).message)) break;
+    next = commit.parents?.[0]?.sha;
   }
-  const verdict = labVerdict((await res.json()).check_runs ?? []);
-  if (verdict.block) fail(verdict.message);
-  else if (verdict.warn) console.log(`::warning::${verdict.warn}`);
-  else console.log(verdict.ok);
+  return chain;
+}
+
+async function lab(opts) {
+  const token = process.env.GH_TOKEN;
+  if (!token) return fail("GH_TOKEN is not set.");
+  // A red Lab run always blocks; no override reaches it.
+  try {
+    const data = await api(
+      token,
+      `/repos/${opts.repo}/commits/${opts.sha}/check-runs?check_name=Lab&per_page=100`,
+    );
+    const verdict = labVerdict(data.check_runs ?? []);
+    if (verdict.block) fail(verdict.message);
+    else if (verdict.warn) console.log(`::warning::${verdict.warn}`);
+    else console.log(verdict.ok);
+  } catch (err) {
+    console.log(`::warning::Could not read lab checks (${err.message}).`);
+  }
+
+  let release;
+  try {
+    release = labReleaseVerdict(await releaseChain(token, opts.repo, opts.sha));
+  } catch (err) {
+    release = {
+      block: true,
+      message: `Could not read the Lab release check (${err.message}).`,
+    };
+  }
+  if (!release.block) return console.log(release.ok);
+  const reason = overrideReason(process.env.LAB_OVERRIDE);
+  if (!reason) return fail(release.message);
+  console.log(
+    `::warning::Lab release check overridden. ${release.message} Reason: ${reason}`,
+  );
+  if (process.env.GITHUB_STEP_SUMMARY) {
+    fs.appendFileSync(
+      process.env.GITHUB_STEP_SUMMARY,
+      `### Lab release check overridden\n\n${release.message}\n\nReason given: ${reason}\n`,
+    );
+  }
 }
 
 const [command, ...rest] = process.argv.slice(2);
@@ -165,9 +222,7 @@ else if (command === "ghsa-report") ghsaReport(opts);
 else if (command === "code-scanning") {
   await codeScanning(opts).catch((err) => fail(err.message));
 } else if (command === "lab") {
-  await lab(opts).catch((err) =>
-    console.log(`::warning::Lab check failed: ${err.message}`),
-  );
+  await lab(opts).catch((err) => fail(`Lab check failed: ${err.message}`));
 } else {
   fail(
     `Unknown command ${command ?? ""}. Use ghsa-list, ghsa-report, code-scanning or lab.`,

@@ -6,7 +6,10 @@ import { test } from "node:test";
 import {
   checkVitestReport,
   findGhsaTests,
+  isBookkeeping,
+  labReleaseVerdict,
   labVerdict,
+  overrideReason,
   skipMarkers,
   triageAlerts,
 } from "../../../scripts/release-gate/lib.mjs";
@@ -167,4 +170,87 @@ test("lab verdict: newest finished Lab run decides", () => {
       .block,
     false,
   );
+});
+
+test("Lab release: only a green check on the commit or below bookkeeping passes", () => {
+  const check = (conclusion, completed_at = "2026-12-09T01:00:00Z") => ({
+    name: "Lab release",
+    status: "completed",
+    conclusion,
+    completed_at,
+  });
+  const commit = (sha, message, checkRuns = []) => ({
+    sha,
+    message,
+    checkRuns,
+  });
+  const dev = commit("aaaaaaa1", "feat: add a thing", [check("success")]);
+
+  assert.equal(labReleaseVerdict([dev]).block, false);
+  assert.equal(labReleaseVerdict([commit("x", "feat: y")]).block, true);
+  assert.match(labReleaseVerdict([]).message, /release candidate/);
+  for (const c of ["failure", "neutral"])
+    assert.equal(
+      labReleaseVerdict([commit("x", "feat: y", [check(c)])]).block,
+      true,
+    );
+  // The newest check decides.
+  assert.equal(
+    labReleaseVerdict([
+      commit("x", "feat: y", [
+        check("success", "2026-12-09T01:00:00Z"),
+        check("failure", "2026-12-09T02:00:00Z"),
+      ]),
+    ]).block,
+    true,
+  );
+  // Other check names never count.
+  assert.equal(
+    labReleaseVerdict([
+      commit("x", "feat: y", [{ ...check("success"), name: "Lab" }]),
+    ]).block,
+    true,
+  );
+  // Core's Release adds bookkeeping commits on top of the tested head.
+  const ok = labReleaseVerdict([
+    commit("m", "Merge remote-tracking branch 'origin/main' into dev-26.12.1"),
+    commit("b", "chore: lint, format, and bump version to 26.12.1"),
+    commit("t", "chore: update translations and plugin pins"),
+    dev,
+  ]);
+  assert.equal(ok.block, false);
+  assert.match(ok.ok, /3 Release bookkeeping commits/);
+  // Any other commit in between needs a new candidate.
+  assert.equal(
+    labReleaseVerdict([
+      commit("t", "chore: update translations and plugin pins"),
+      commit("f", "fix: late change"),
+      dev,
+    ]).block,
+    true,
+  );
+});
+
+test("bookkeeping messages", () => {
+  assert.ok(isBookkeeping("chore: update translations and plugin pins"));
+  assert.ok(
+    isBookkeeping("chore: lint, format, and bump version to 26.12.1-beta.2"),
+  );
+  assert.ok(
+    isBookkeeping(
+      "Merge remote-tracking branch 'origin/main' into dev-26.12.1",
+    ),
+  );
+  assert.ok(!isBookkeeping("chore: update translations"));
+  assert.ok(
+    !isBookkeeping("chore: lint, format, and bump version to 26.12.1 and more"),
+  );
+  assert.ok(!isBookkeeping("Merge branch 'feature' into dev-26.12.1"));
+});
+
+test("override reason stays on one line and holds no workflow command", () => {
+  assert.equal(overrideReason("  "), "");
+  assert.equal(overrideReason(undefined), "");
+  assert.equal(overrideReason("lab down\n::error::x"), "lab down : error: x");
+  assert.equal(overrideReason("x".repeat(400)).length, 300);
 });
