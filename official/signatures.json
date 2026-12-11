@@ -1214,6 +1214,15 @@
       }
     ]
   },
+  "host-layout@1.0.2": {
+    "sha256": "28d4f3dfc8603c1d2501f3723790ddf919ba55a4a4f45c8979a32d412ce54262",
+    "signatures": [
+      {
+        "keyId": "a7b173b2ec703171",
+        "sig": "QhPadctiyuLh+imT7LQdlDrTV57BoJFcfOYR0/uPTSHQ8xjcBZUn4E9pqEEFRpyQ+sBP6lPagJroJnH6uxBoAg=="
+      }
+    ]
+  },
   "host-metrics@1.0.0": {
     "sha256": "1afce5489038e5e30b55210e8e43ba93e0446fe087e2952af75a402dbf809ea9",
     "signatures": [
