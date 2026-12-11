@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T18:54:52.850Z",
+  "updatedAt": "2026-12-11T20:06:05.285Z",
   "plugins": {
     "adb": {
       "downloads": 21,
@@ -27,18 +27,18 @@
       }
     },
     "command-editor": {
-      "downloads": 105,
+      "downloads": 108,
       "versions": {
         "1.0.0": {
-          "downloads": 105
+          "downloads": 108
         }
       }
     },
     "container-files": {
-      "downloads": 405,
+      "downloads": 407,
       "versions": {
         "1.1.0": {
-          "downloads": 93
+          "downloads": 95
         },
         "1.0.5": {
           "downloads": 134
@@ -87,10 +87,10 @@
       }
     },
     "deep-connect": {
-      "downloads": 84,
+      "downloads": 86,
       "versions": {
         "2.0.0": {
-          "downloads": 13
+          "downloads": 15
         },
         "1.2.0": {
           "downloads": 49
@@ -119,10 +119,10 @@
       }
     },
     "herdr": {
-      "downloads": 151,
+      "downloads": 154,
       "versions": {
         "1.4.0": {
-          "downloads": 74
+          "downloads": 77
         },
         "1.1.0": {
           "downloads": 2
@@ -133,10 +133,10 @@
       }
     },
     "host-auth-badges": {
-      "downloads": 151,
+      "downloads": 152,
       "versions": {
         "1.2.1": {
-          "downloads": 13
+          "downloads": 14
         },
         "1.2.0": {
           "downloads": 16
@@ -156,10 +156,10 @@
       }
     },
     "host-icons": {
-      "downloads": 501,
+      "downloads": 506,
       "versions": {
         "0.7.0": {
-          "downloads": 44
+          "downloads": 49
         },
         "0.6.0": {
           "downloads": 270
@@ -193,10 +193,10 @@
       }
     },
     "mac-manager": {
-      "downloads": 24,
+      "downloads": 27,
       "versions": {
         "1.1.0": {
-          "downloads": 10
+          "downloads": 13
         },
         "1.0.0": {
           "downloads": 14
@@ -204,13 +204,13 @@
       }
     },
     "netbird": {
-      "downloads": 218,
+      "downloads": 220,
       "versions": {
         "2.0.2": {
           "downloads": 5
         },
         "2.0.1": {
-          "downloads": 61
+          "downloads": 63
         },
         "2.0.0": {
           "downloads": 11
@@ -224,21 +224,47 @@
       }
     },
     "nutanix": {
-      "downloads": 9,
+      "downloads": 10,
       "versions": {
         "1.0.1": {
           "downloads": 2
         },
         "1.0.0": {
-          "downloads": 7
+          "downloads": 8
+        }
+      }
+    },
+    "openbao-secrets": {
+      "downloads": 60,
+      "versions": {
+        "1.0.7": {
+          "downloads": 9
+        },
+        "1.0.6": {
+          "downloads": 12
+        },
+        "1.0.5": {
+          "downloads": 10
+        },
+        "1.0.3": {
+          "downloads": 8
+        },
+        "1.0.2": {
+          "downloads": 9
+        },
+        "1.0.1": {
+          "downloads": 10
+        },
+        "1.0.0": {
+          "downloads": 2
         }
       }
     },
     "pve-power": {
-      "downloads": 433,
+      "downloads": 435,
       "versions": {
         "0.8.3": {
-          "downloads": 64
+          "downloads": 66
         },
         "0.8.2": {
           "downloads": 88
@@ -266,11 +292,79 @@
         }
       }
     },
+    "runbooks": {
+      "downloads": 174,
+      "versions": {
+        "1.4.19": {
+          "downloads": 4
+        },
+        "1.4.18": {
+          "downloads": 11
+        },
+        "1.4.17": {
+          "downloads": 6
+        },
+        "1.4.16": {
+          "downloads": 6
+        },
+        "1.4.15": {
+          "downloads": 8
+        },
+        "1.4.13": {
+          "downloads": 9
+        },
+        "1.4.12": {
+          "downloads": 2
+        },
+        "1.4.11": {
+          "downloads": 8
+        },
+        "1.4.10": {
+          "downloads": 9
+        },
+        "1.4.8": {
+          "downloads": 9
+        },
+        "1.4.7": {
+          "downloads": 9
+        },
+        "1.4.6": {
+          "downloads": 9
+        },
+        "1.4.5": {
+          "downloads": 12
+        },
+        "1.4.4": {
+          "downloads": 8
+        },
+        "1.4.3": {
+          "downloads": 8
+        },
+        "1.4.2": {
+          "downloads": 9
+        },
+        "1.4.0": {
+          "downloads": 10
+        },
+        "1.2.0": {
+          "downloads": 8
+        },
+        "1.1.0": {
+          "downloads": 10
+        },
+        "1.0.1": {
+          "downloads": 8
+        },
+        "1.0.0": {
+          "downloads": 11
+        }
+      }
+    },
     "selkies": {
-      "downloads": 12,
+      "downloads": 13,
       "versions": {
         "0.1.0": {
-          "downloads": 12
+          "downloads": 13
         }
       }
     },
