@@ -10,6 +10,11 @@
       "sha256": "dba112623381e6acb7ada2c965b32b23c5a0462c2051c53af821e1efe0214394",
       "run": "https://github.com/Termix-SSH/Termix-Registry/actions/runs/44880987943",
       "at": "2026-11-21T07:54:21.988Z"
+    },
+    "1.2.3": {
+      "sha256": "cd45d106edb20bb83232f879cf65ac1f2293229c0cce7496a31870644a7a8cf0",
+      "run": "https://github.com/Termix-SSH/Termix-Registry/actions/runs/48747899496",
+      "at": "2026-12-11T08:51:54.264Z"
     }
   }
 }
