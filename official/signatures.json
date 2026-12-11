@@ -2078,6 +2078,15 @@
       }
     ]
   },
+  "proxmox@1.5.0": {
+    "sha256": "2449133be4a2315ae99d14a17861e1acd1f9f83ccb74739ce5ca2e49be660664",
+    "signatures": [
+      {
+        "keyId": "a7b173b2ec703171",
+        "sig": "M90zolUlq1u1dNWj2gmxFTsHZqBoxPgo78McSE4WwZ48r1KQIwJMGROtgRWfJ3JB62L/oIebSNTqL9mfFXUDBg=="
+      }
+    ]
+  },
   "remote-desktop@1.0.0": {
     "sha256": "7b24691953550458ee1609372443eeb5580d20091b02c95011c0427268350efc",
     "signatures": [
@@ -2195,6 +2204,15 @@
       }
     ]
   },
+  "remote-desktop@1.4.5": {
+    "sha256": "ffe21b548c45912b15a37edb334cca88927fc8745417c3d3f7be37d872544773",
+    "signatures": [
+      {
+        "keyId": "a7b173b2ec703171",
+        "sig": "i8mbtc5MkhvDpuHygVIHA2A9xS725yysf+8F6qowRT4RARW5ZHlJkKoORVA0omtSokZKCQW6VLI2i+hJlSxsDg=="
+      }
+    ]
+  },
   "reverse-proxy@1.0.0": {
     "sha256": "2854f69d1c09661d137d958bb5851f79c6567e3451ed9ceb09427dcf766320da",
     "signatures": [
@@ -2237,6 +2255,15 @@
       {
         "keyId": "a7b173b2ec703171",
         "sig": "mmAZGukbLgxoYqp+irZbrlkuszKO60GcsKNePT5aIZ1jI1bQzXlzHxR373fZ7tupWTpAvR8uDB41zFj8+k17CQ=="
+      }
+    ]
+  },
+  "reverse-proxy@1.2.2": {
+    "sha256": "0aa796295955ee30d5b41f4ff1828c64367533d5a69892a2036d06029ed5052b",
+    "signatures": [
+      {
+        "keyId": "a7b173b2ec703171",
+        "sig": "VhiNtAPqe6+bYH3GIDFQBO7B9MfJ/5RJ5cOetMeBAsttekNj9yqV0RbDyG6YSWcrW0IYNNbdfMOqpvOiUzOoCw=="
       }
     ]
   },

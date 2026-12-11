@@ -23,7 +23,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-11T07:51:15.460Z",
+  "updatedAt": "2026-12-11T08:34:24.080Z",
   "plugins": [
     {
       "id": "acme-ssl",
@@ -8798,6 +8798,44 @@
       ],
       "gated": [
         {
+          "version": "1.5.0",
+          "api": "2",
+          "url": "https://github.com/Termix-SSH/Plugin-Proxmox/releases/download/v1.5.0/proxmox-1.5.0.tmxplug",
+          "sha256": "2449133be4a2315ae99d14a17861e1acd1f9f83ccb74739ce5ca2e49be660664",
+          "signature": "K/XbTMnLW1yGDq7kFGjWsE7DrfdrjiA69vI8R+/+5HmGlmvkd2u+5lE2LqV1TZHHnPwR8vdN/cFt9FDIfVjvCA==",
+          "size": 1261888,
+          "capabilities": [
+            "hosts:read",
+            "hosts:write",
+            "credentials:use",
+            "credentials:read",
+            "ssh:connect",
+            "db:own",
+            "network:serve",
+            "ui:surface",
+            "kv:own",
+            "notify:send",
+            "users:impersonate",
+            "operations:provide"
+          ],
+          "engine": {
+            "api": "^2.7.0",
+            "termix": ">=26.12.1-0"
+          },
+          "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-Proxmox/releases/tag/v1.5.0",
+          "notes": "### Added\n\n- Nest guests under their node: import and Auto sync put each guest under the host of the node it runs on and move it when it migrates",
+          "provenance": {
+            "url": "https://github.com/Termix-SSH/Plugin-Proxmox/releases/download/v1.5.0/proxmox-1.5.0.tmxplug.sigstore.json"
+          },
+          "publishedAt": "2026-12-11T08:31:28.000Z",
+          "signatures": [
+            {
+              "keyId": "a7b173b2ec703171",
+              "sig": "M90zolUlq1u1dNWj2gmxFTsHZqBoxPgo78McSE4WwZ48r1KQIwJMGROtgRWfJ3JB62L/oIebSNTqL9mfFXUDBg=="
+            }
+          ]
+        },
+        {
           "version": "1.4.1",
           "api": "2",
           "url": "https://github.com/Termix-SSH/Plugin-Proxmox/releases/download/v1.4.1/proxmox-1.4.1.tmxplug",
@@ -8823,11 +8861,11 @@
             "termix": ">=26.11.2-0"
           },
           "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-Proxmox/releases/tag/v1.4.1",
-          "notes": "### Added\n\n- Discovered guests link to hosts you already have with the same address or name, instead of making a copy\n\n### Fixed\n\n- Avoid rewriting hosts during Proxmox auto-sync when discovery finds no changes\n- Let guest consoles fill the available height",
           "provenance": {
             "url": "https://github.com/Termix-SSH/Plugin-Proxmox/releases/download/v1.4.1/proxmox-1.4.1.tmxplug.sigstore.json"
           },
           "publishedAt": "2026-12-01T23:33:38.000Z",
+          "notes": "### Added\n\n- Discovered guests link to hosts you already have with the same address or name, instead of making a copy\n\n### Fixed\n\n- Avoid rewriting hosts during Proxmox auto-sync when discovery finds no changes\n- Let guest consoles fill the available height",
           "signatures": [
             {
               "keyId": "a7b173b2ec703171",
@@ -9106,6 +9144,43 @@
       ],
       "gated": [
         {
+          "version": "1.4.5",
+          "api": "2",
+          "url": "https://github.com/Termix-SSH/Plugin-Remote-Desktop/releases/download/v1.4.5/remote-desktop-1.4.5.tmxplug",
+          "sha256": "ffe21b548c45912b15a37edb334cca88927fc8745417c3d3f7be37d872544773",
+          "signature": "K/ipUMekcitE6dgpDwm08jUmHFQ9HR315aBMYxDItIrEVK8eMyQtTnBVemmBo2FOm/1sMrF499X2Secp2vXsBQ==",
+          "size": 4844297,
+          "capabilities": [
+            "hosts:read",
+            "credentials:read",
+            "credentials:use",
+            "ssh:connect",
+            "network:serve",
+            "desktop:local",
+            "ui:surface",
+            "users:impersonate",
+            "operations:provide",
+            "network:sockets",
+            "files:own"
+          ],
+          "engine": {
+            "api": "^2.3.0",
+            "termix": ">=26.11.2-0"
+          },
+          "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-Remote-Desktop/releases/tag/v1.4.5",
+          "notes": "### Fixed\n\n- Default desktop connections keep working when the built in engine can only open a local display\n- Apple Remote Desktop shows the server cursor with a dot while no cursor is available\n- Switching back to a RustDesk monitor resumes its picture\n- Paste from the toolbar works on servers opened over plain HTTP\n- The Drive files panel lists folders and downloads files with your own guacd",
+          "provenance": {
+            "url": "https://github.com/Termix-SSH/Plugin-Remote-Desktop/releases/download/v1.4.5/remote-desktop-1.4.5.tmxplug.sigstore.json"
+          },
+          "publishedAt": "2026-12-11T08:31:25.000Z",
+          "signatures": [
+            {
+              "keyId": "a7b173b2ec703171",
+              "sig": "i8mbtc5MkhvDpuHygVIHA2A9xS725yysf+8F6qowRT4RARW5ZHlJkKoORVA0omtSokZKCQW6VLI2i+hJlSxsDg=="
+            }
+          ]
+        },
+        {
           "version": "1.4.4",
           "api": "2",
           "url": "https://github.com/Termix-SSH/Plugin-Remote-Desktop/releases/download/v1.4.4/remote-desktop-1.4.4.tmxplug",
@@ -9130,11 +9205,11 @@
             "termix": ">=26.11.2-0"
           },
           "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-Remote-Desktop/releases/tag/v1.4.4",
-          "notes": "### Added\n\n- Paste clipboard text from the session toolbar or with Shift+Insert\n\n### Fixed\n\n- Moonlight tab loads its stream page through Termix again instead of failing with a 401\n- Setup no longer asks for guacd when remote desktop runs built in, for example with REMOTE_DESKTOP_ENGINE=builtin\n- The RustDesk setting for unencrypted direct connections is saved with the host\n- RDP uses even monitor widths within the protocol's display size limits",
           "provenance": {
             "url": "https://github.com/Termix-SSH/Plugin-Remote-Desktop/releases/download/v1.4.4/remote-desktop-1.4.4.tmxplug.sigstore.json"
           },
           "publishedAt": "2026-12-01T23:34:09.000Z",
+          "notes": "### Added\n\n- Paste clipboard text from the session toolbar or with Shift+Insert\n\n### Fixed\n\n- Moonlight tab loads its stream page through Termix again instead of failing with a 401\n- Setup no longer asks for guacd when remote desktop runs built in, for example with REMOTE_DESKTOP_ENGINE=builtin\n- The RustDesk setting for unencrypted direct connections is saved with the host\n- RDP uses even monitor widths within the protocol's display size limits",
           "signatures": [
             {
               "keyId": "a7b173b2ec703171",
@@ -9438,6 +9513,43 @@
       "versions": [],
       "gated": [
         {
+          "version": "1.2.2",
+          "api": "2",
+          "url": "https://github.com/Termix-SSH/Plugin-Reverse-Proxy/releases/download/v1.2.2/reverse-proxy-1.2.2.tmxplug",
+          "sha256": "0aa796295955ee30d5b41f4ff1828c64367533d5a69892a2036d06029ed5052b",
+          "signature": "irEhzQJnivn9rkTeBhtqkiaNb1DdQIfEyA8lYf+0jBZ3xUFUJvcbfDfDQkXvGtCfOmGa6EDeF/OyDR935uftAQ==",
+          "size": 1176233,
+          "capabilities": [
+            "hosts:read",
+            "db:own",
+            "network:serve",
+            "network:outbound",
+            "network:sockets",
+            "secrets:own",
+            "kv:own",
+            "notify:send",
+            "users:impersonate",
+            "ui:surface",
+            "operations:provide"
+          ],
+          "engine": {
+            "api": "^2.0.0",
+            "termix": ">=26.11.2-0"
+          },
+          "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-Reverse-Proxy/releases/tag/v1.2.2",
+          "notes": "### Fixed\n\n- Phone keyboards no longer start the username on the route sign in page with a capital letter",
+          "provenance": {
+            "url": "https://github.com/Termix-SSH/Plugin-Reverse-Proxy/releases/download/v1.2.2/reverse-proxy-1.2.2.tmxplug.sigstore.json"
+          },
+          "publishedAt": "2026-12-11T08:31:24.000Z",
+          "signatures": [
+            {
+              "keyId": "a7b173b2ec703171",
+              "sig": "VhiNtAPqe6+bYH3GIDFQBO7B9MfJ/5RJ5cOetMeBAsttekNj9yqV0RbDyG6YSWcrW0IYNNbdfMOqpvOiUzOoCw=="
+            }
+          ]
+        },
+        {
           "version": "1.2.1",
           "api": "2",
           "url": "https://github.com/Termix-SSH/Plugin-Reverse-Proxy/releases/download/v1.2.1/reverse-proxy-1.2.1.tmxplug",
@@ -9462,11 +9574,11 @@
             "termix": ">=26.11.2-0"
           },
           "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-Reverse-Proxy/releases/tag/v1.2.1",
-          "notes": "### Changed\n\n- Runs in its own process on Termix 26.11.2 and later. It asks for the new Open its own network connections permission, which its listeners need\n\n### Fixed\n\n- Updated node-forge and follow-redirects to releases with security fixes\n- After signing in to a route, the browser always stays on that route's site",
           "provenance": {
             "url": "https://github.com/Termix-SSH/Plugin-Reverse-Proxy/releases/download/v1.2.1/reverse-proxy-1.2.1.tmxplug.sigstore.json"
           },
           "publishedAt": "2026-11-18T06:29:14.000Z",
+          "notes": "### Changed\n\n- Runs in its own process on Termix 26.11.2 and later. It asks for the new Open its own network connections permission, which its listeners need\n\n### Fixed\n\n- Updated node-forge and follow-redirects to releases with security fixes\n- After signing in to a route, the browser always stays on that route's site",
           "signatures": [
             {
               "keyId": "a7b173b2ec703171",
