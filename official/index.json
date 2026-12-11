@@ -23,7 +23,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-11T08:46:44.131Z",
+  "updatedAt": "2026-12-11T08:53:30.518Z",
   "plugins": [
     {
       "id": "acme-ssl",
@@ -11090,6 +11090,42 @@
       ],
       "gated": [
         {
+          "version": "1.2.3",
+          "api": "2",
+          "url": "https://github.com/Termix-SSH/Plugin-Session-Sharing/releases/download/v1.2.3/session-sharing-1.2.3.tmxplug",
+          "sha256": "cd45d106edb20bb83232f879cf65ac1f2293229c0cce7496a31870644a7a8cf0",
+          "signature": "4bRakSbFbWZ+8axPOpZpZ8nmL6KTeggh3r8A4LETYk/GKewj6ivxvvtS4FZkRFPlrTN91KhUZW91SEnSclOHBw==",
+          "size": 1777836,
+          "capabilities": [
+            "hosts:read",
+            "db:own",
+            "network:serve",
+            "ui:surface",
+            "users:impersonate",
+            "db:core-refs",
+            "operations:provide"
+          ],
+          "engine": {
+            "api": "^2.7.0",
+            "termix": ">=26.11.2-0"
+          },
+          "dependencies": {
+            "ssh-terminal": "^1.0.0"
+          },
+          "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-Session-Sharing/releases/tag/v1.2.3",
+          "notes": "### Fixed\n\n- Copy buttons work on servers opened over plain HTTP",
+          "provenance": {
+            "url": "https://github.com/Termix-SSH/Plugin-Session-Sharing/releases/download/v1.2.3/session-sharing-1.2.3.tmxplug.sigstore.json"
+          },
+          "publishedAt": "2026-12-11T08:50:59.000Z",
+          "signatures": [
+            {
+              "keyId": "a7b173b2ec703171",
+              "sig": "NVKKhRHO8FB0WkL34Q0gD291ya7gGRNjMQP0plI6j4jDqCtDGnIz2kBgZa7oEuNFu096kHYAUs/3cqWmBLMKBg=="
+            }
+          ]
+        },
+        {
           "version": "1.2.2",
           "api": "2",
           "url": "https://github.com/Termix-SSH/Plugin-Session-Sharing/releases/download/v1.2.2/session-sharing-1.2.2.tmxplug",
@@ -11113,11 +11149,11 @@
             "ssh-terminal": "^1.0.0"
           },
           "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-Session-Sharing/releases/tag/v1.2.2",
-          "notes": "### Changed\n\n- Sharing opens as a panel beside the terminal or remote desktop instead of a window over the whole screen (needs SSH Terminal 1.4.2 or Remote Desktop 1.4.3)\n\n### Fixed\n\n- Sharing a terminal works again: the Create link button no longer stays greyed out\n- Share links open again, and people without an account see the shared terminal (needs Termix 26.11.3 and SSH Terminal 1.4.2)",
           "provenance": {
             "url": "https://github.com/Termix-SSH/Plugin-Session-Sharing/releases/download/v1.2.2/session-sharing-1.2.2.tmxplug.sigstore.json"
           },
           "publishedAt": "2026-11-21T07:53:38.000Z",
+          "notes": "### Changed\n\n- Sharing opens as a panel beside the terminal or remote desktop instead of a window over the whole screen (needs SSH Terminal 1.4.2 or Remote Desktop 1.4.3)\n\n### Fixed\n\n- Sharing a terminal works again: the Create link button no longer stays greyed out\n- Share links open again, and people without an account see the shared terminal (needs Termix 26.11.3 and SSH Terminal 1.4.2)",
           "signatures": [
             {
               "keyId": "a7b173b2ec703171",
@@ -11219,6 +11255,34 @@
       "versions": [],
       "gated": [
         {
+          "version": "1.2.2",
+          "api": "2",
+          "url": "https://github.com/Termix-SSH/Plugin-Simple-Layout/releases/download/v1.2.2/simple-layout-1.2.2.tmxplug",
+          "sha256": "57e01ca09a721a050d95ae7db02e4026cd9e2f028a6dc77bcaefd5c337939e6b",
+          "signature": "hquF9wvTjEdd/9GaoYfoCnJE1rMboI5jMpza6QUgZeqRaMgnKn24iPieXdWq2mgn12lMDfCxdD10FbClpyzRCQ==",
+          "size": 213392,
+          "capabilities": [
+            "ui:layout",
+            "ui:surface"
+          ],
+          "engine": {
+            "api": "^2.6.0",
+            "termix": ">=26.11.2-0"
+          },
+          "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-Simple-Layout/releases/tag/v1.2.2",
+          "notes": "### Fixed\n\n- Plugin apps, tabs and host actions with an icon Termix can't draw show the plugin icon instead of crashing the layout",
+          "provenance": {
+            "url": "https://github.com/Termix-SSH/Plugin-Simple-Layout/releases/download/v1.2.2/simple-layout-1.2.2.tmxplug.sigstore.json"
+          },
+          "publishedAt": "2026-12-11T08:50:55.000Z",
+          "signatures": [
+            {
+              "keyId": "a7b173b2ec703171",
+              "sig": "CiItm9A8IJ1cbarunVdWPHI4xaWS1kBtLlFUAAl6TiyeqCycmhRsJE1GrW5IrN+4WJlW4C+C1ygGXBf9fZNkBw=="
+            }
+          ]
+        },
+        {
           "version": "1.2.1",
           "api": "2",
           "url": "https://github.com/Termix-SSH/Plugin-Simple-Layout/releases/download/v1.2.1/simple-layout-1.2.1.tmxplug",
@@ -11234,11 +11298,11 @@
             "termix": ">=26.11.2-0"
           },
           "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-Simple-Layout/releases/tag/v1.2.1",
-          "notes": "### Added\n\n- Pick where the desktop connects from in the host editor\n- Saving a host keeps the IPv4 or IPv6 choice made in another layout\n- Host cards show the icon a plugin gives a host",
           "provenance": {
             "url": "https://github.com/Termix-SSH/Plugin-Simple-Layout/releases/download/v1.2.1/simple-layout-1.2.1.tmxplug.sigstore.json"
           },
           "publishedAt": "2026-12-01T23:33:08.000Z",
+          "notes": "### Added\n\n- Pick where the desktop connects from in the host editor\n- Saving a host keeps the IPv4 or IPv6 choice made in another layout\n- Host cards show the icon a plugin gives a host",
           "signatures": [
             {
               "keyId": "a7b173b2ec703171",

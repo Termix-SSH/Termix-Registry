@@ -2618,6 +2618,15 @@
       }
     ]
   },
+  "session-sharing@1.2.3": {
+    "sha256": "cd45d106edb20bb83232f879cf65ac1f2293229c0cce7496a31870644a7a8cf0",
+    "signatures": [
+      {
+        "keyId": "a7b173b2ec703171",
+        "sig": "NVKKhRHO8FB0WkL34Q0gD291ya7gGRNjMQP0plI6j4jDqCtDGnIz2kBgZa7oEuNFu096kHYAUs/3cqWmBLMKBg=="
+      }
+    ]
+  },
   "simple-layout@1.0.0": {
     "sha256": "ee8ce87e76f95bedcb7ef4edf3349a2715ab274d5f2352e115e0914d57d61089",
     "signatures": [
@@ -2669,6 +2678,15 @@
       {
         "keyId": "a7b173b2ec703171",
         "sig": "a383DEI7ezwfamzWHthFAxarO0o5AQBe9PiLgj5QR5n88AFJkmnWrM58d2YTtrBmtNM6xg7C6paupuiHpekuDQ=="
+      }
+    ]
+  },
+  "simple-layout@1.2.2": {
+    "sha256": "57e01ca09a721a050d95ae7db02e4026cd9e2f028a6dc77bcaefd5c337939e6b",
+    "signatures": [
+      {
+        "keyId": "a7b173b2ec703171",
+        "sig": "CiItm9A8IJ1cbarunVdWPHI4xaWS1kBtLlFUAAl6TiyeqCycmhRsJE1GrW5IrN+4WJlW4C+C1ygGXBf9fZNkBw=="
       }
     ]
   },
