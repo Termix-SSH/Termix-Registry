@@ -23,7 +23,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-11T06:41:41.951Z",
+  "updatedAt": "2026-12-11T06:53:50.078Z",
   "plugins": [
     {
       "id": "acme-ssl",
@@ -5979,6 +5979,43 @@
       "versions": [],
       "gated": [
         {
+          "version": "1.3.1",
+          "api": "2",
+          "url": "https://github.com/Termix-SSH/Plugin-Import-Export/releases/download/v1.3.1/import-export-1.3.1.tmxplug",
+          "sha256": "db1b80aafa7d64eafa3207e49ea8f83250d509c860ee9b3ce442d31523d455c6",
+          "signature": "FghZwR64R5VIBgaOxnItMdCDBMSK4lWQa4uPqn6dwlmtKJmQrEGYmZvdrn8Epk27MIt9h9tshKx2LHlX34dlAA==",
+          "size": 416260,
+          "capabilities": [
+            "network:serve",
+            "hosts:read",
+            "hosts:write",
+            "hosts:export",
+            "credentials:write",
+            "ui:surface",
+            "operations:provide",
+            "kv:own",
+            "secrets:own",
+            "notify:send",
+            "users:impersonate"
+          ],
+          "engine": {
+            "api": "^2.0.0",
+            "termix": ">=26.11.2-0"
+          },
+          "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-Import-Export/releases/tag/v1.3.1",
+          "notes": "### Fixed\n\n- When hosts fail to import, the message says why instead of only how many\n- Importing a file exported without credentials keeps every host that signs in with a password or key (needs Termix 26.12.1)\n- The JSON and SSH config import views have a Cancel button to go back without picking a file",
+          "provenance": {
+            "url": "https://github.com/Termix-SSH/Plugin-Import-Export/releases/download/v1.3.1/import-export-1.3.1.tmxplug.sigstore.json"
+          },
+          "publishedAt": "2026-12-11T06:51:30.000Z",
+          "signatures": [
+            {
+              "keyId": "a7b173b2ec703171",
+              "sig": "WGLFB3hhwq4A0DpUjToKoJ2MIBOvI+O0UgjZBS3A8rsI7pdwew9jH5q3qyI4a18vl/PUvW6moFMq9QlGXVH/Bw=="
+            }
+          ]
+        },
+        {
           "version": "1.3.0",
           "api": "2",
           "url": "https://github.com/Termix-SSH/Plugin-Import-Export/releases/download/v1.3.0/import-export-1.3.0.tmxplug",
@@ -6003,11 +6040,11 @@
             "termix": ">=26.11.2-0"
           },
           "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-Import-Export/releases/tag/v1.3.0",
-          "notes": "### Added\n\n- Import from another app: hosts from Termius or another CSV, MobaXterm, PuTTY, SecureCRT and mRemoteNG, with their folders, RDP and VNC hosts and saved mRemoteNG passwords. You see what was found before anything is added\n- Back up to object storage: your hosts with their passwords and keys, locked with a passphrase, go to an S3 or other bucket every day, every week or when you press Back up now. Old backups are removed past the number to keep, and any backup can be restored from the same screen. Needs the Object Storage plugin 1.2.0\n\n### Fixed\n\n- The Import / Export menu and its views work again on Termix 26.11.2 and later instead of showing an error (needs Classic Layout 1.2.0). Importing a JSON or SSH config file now opens a view with a Pick file button, and Download Sample sits there too",
           "provenance": {
             "url": "https://github.com/Termix-SSH/Plugin-Import-Export/releases/download/v1.3.0/import-export-1.3.0.tmxplug.sigstore.json"
           },
           "publishedAt": "2026-11-21T08:08:57.000Z",
+          "notes": "### Added\n\n- Import from another app: hosts from Termius or another CSV, MobaXterm, PuTTY, SecureCRT and mRemoteNG, with their folders, RDP and VNC hosts and saved mRemoteNG passwords. You see what was found before anything is added\n- Back up to object storage: your hosts with their passwords and keys, locked with a passphrase, go to an S3 or other bucket every day, every week or when you press Back up now. Old backups are removed past the number to keep, and any backup can be restored from the same screen. Needs the Object Storage plugin 1.2.0\n\n### Fixed\n\n- The Import / Export menu and its views work again on Termix 26.11.2 and later instead of showing an error (needs Classic Layout 1.2.0). Importing a JSON or SSH config file now opens a view with a Pick file button, and Download Sample sits there too",
           "signatures": [
             {
               "keyId": "a7b173b2ec703171",
