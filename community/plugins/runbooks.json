@@ -1,0 +1,12 @@
+{
+  "$schema": "../../community-submission-schema.json",
+  "id": "runbooks",
+  "repository": "https://github.com/Coolroo/termix-plugin-runbooks",
+  "maintainers": ["Coolroo"],
+  "versions": [
+    {
+      "version": "1.4.18",
+      "sha256": "8492122bc062a90ffdd9b4a3c1b8e331047f135392d7c686911705b6312da917"
+    }
+  ]
+}
