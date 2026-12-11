@@ -23,7 +23,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-11T09:34:33.563Z",
+  "updatedAt": "2026-12-11T09:40:33.770Z",
   "plugins": [
     {
       "id": "acme-ssl",
@@ -13586,6 +13586,34 @@
       "versions": [],
       "gated": [
         {
+          "version": "1.0.2",
+          "api": "2",
+          "url": "https://github.com/Termix-SSH/Plugin-Terminal-Layout/releases/download/v1.0.2/terminal-layout-1.0.2.tmxplug",
+          "sha256": "50d1658efffdf2e8a48d0f3f73e123dcf340f5be54e1cb8882a59699d3f6fc5d",
+          "signature": "l61E/C4TSqst8AfscU7XeqK+WI0fsQzK0GdEgIekFX+fZz7ucIH7Q07QmXYTVDsCkek/lqAIirAlhM3gUpDmDQ==",
+          "size": 2243737,
+          "capabilities": [
+            "ui:layout",
+            "ui:surface"
+          ],
+          "engine": {
+            "api": "^2.6.0",
+            "termix": ">=26.11.2-0"
+          },
+          "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-Terminal-Layout/releases/tag/v1.0.2",
+          "notes": "### Fixed\n\n- Plugin apps, tabs and host actions with an icon Termix can't draw show the plugin icon instead of crashing the layout\n- Copy buttons work on servers opened over plain HTTP\n- Profile no longer asks for API keys for users who are not admins\n- Screen readers name the admin switches and the host editor's number and tag fields",
+          "provenance": {
+            "url": "https://github.com/Termix-SSH/Plugin-Terminal-Layout/releases/download/v1.0.2/terminal-layout-1.0.2.tmxplug.sigstore.json"
+          },
+          "publishedAt": "2026-12-11T09:38:15.000Z",
+          "signatures": [
+            {
+              "keyId": "a7b173b2ec703171",
+              "sig": "arIW5GpGyCyaKd8b5zSdPT5fYzHoYreQK+deAsP95MJZUJawlCnQMXhdltFJMhGHcqH8STv0YfpKzqWT4GVPAg=="
+            }
+          ]
+        },
+        {
           "version": "1.0.1",
           "api": "2",
           "url": "https://github.com/Termix-SSH/Plugin-Terminal-Layout/releases/download/v1.0.1/terminal-layout-1.0.1.tmxplug",
@@ -13601,11 +13629,11 @@
             "termix": ">=26.11.2-0"
           },
           "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-Terminal-Layout/releases/tag/v1.0.1",
-          "notes": "### Added\n\n- Pick IPv4 or IPv6 for a host in the host editor\n- Host rows show the icon a plugin gives a host\n- Desktop app settings: a switch to keep logins of web pages after a restart, on desktop apps that support it\n\n### Changed\n\n- Desktop app settings: a switch to turn hardware acceleration off\n\n### Fixed\n\n- Searching a host or host defaults now finds plugin sections like Tmux Monitor by name\n- API keys made from your account or a user's page can now pick their access, instead of always being read only",
           "provenance": {
             "url": "https://github.com/Termix-SSH/Plugin-Terminal-Layout/releases/download/v1.0.1/terminal-layout-1.0.1.tmxplug.sigstore.json"
           },
           "publishedAt": "2026-12-01T23:35:27.000Z",
+          "notes": "### Added\n\n- Pick IPv4 or IPv6 for a host in the host editor\n- Host rows show the icon a plugin gives a host\n- Desktop app settings: a switch to keep logins of web pages after a restart, on desktop apps that support it\n\n### Changed\n\n- Desktop app settings: a switch to turn hardware acceleration off\n\n### Fixed\n\n- Searching a host or host defaults now finds plugin sections like Tmux Monitor by name\n- API keys made from your account or a user's page can now pick their access, instead of always being read only",
           "signatures": [
             {
               "keyId": "a7b173b2ec703171",

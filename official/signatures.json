@@ -3212,6 +3212,15 @@
       }
     ]
   },
+  "terminal-layout@1.0.2": {
+    "sha256": "50d1658efffdf2e8a48d0f3f73e123dcf340f5be54e1cb8882a59699d3f6fc5d",
+    "signatures": [
+      {
+        "keyId": "a7b173b2ec703171",
+        "sig": "arIW5GpGyCyaKd8b5zSdPT5fYzHoYreQK+deAsP95MJZUJawlCnQMXhdltFJMhGHcqH8STv0YfpKzqWT4GVPAg=="
+      }
+    ]
+  },
   "termix-identity@1.0.0": {
     "sha256": "facd9f1c6036202e7c6b1020408ce49c7ba4bc687a8f8b93ccf60e97f473f897",
     "signatures": [
