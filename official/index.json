@@ -23,7 +23,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-11T10:46:45.530Z",
+  "updatedAt": "2026-12-11T12:16:14.656Z",
   "plugins": [
     {
       "id": "acme-ssl",
@@ -16764,6 +16764,40 @@
       "versions": [],
       "gated": [
         {
+          "version": "1.1.1",
+          "api": "2",
+          "url": "https://github.com/Termix-SSH/Plugin-WireGuard/releases/download/v1.1.1/wireguard-1.1.1.tmxplug",
+          "sha256": "40e9a2ca44485aace537c9c19af1c15e6a4f6d571ac4857927a3ff139111bff9",
+          "signature": "pcVVFX8TjG0+y/LZwuVWZ80w9xF52m+dJzifS7RcL2tw4rcmGwkVwabFv6PwccGe5YFXmZWnKn7XxI5teNxKDg==",
+          "size": 335986,
+          "capabilities": [
+            "hosts:read",
+            "credentials:use",
+            "ssh:connect",
+            "network:serve",
+            "ui:surface",
+            "operations:provide",
+            "kv:own",
+            "notify:send"
+          ],
+          "engine": {
+            "api": "^2.0.0",
+            "termix": ">=26.11.2-0"
+          },
+          "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-WireGuard/releases/tag/v1.1.1",
+          "notes": "### Fixed\n\n- Copy buttons work on servers opened over plain HTTP",
+          "provenance": {
+            "url": "https://github.com/Termix-SSH/Plugin-WireGuard/releases/download/v1.1.1/wireguard-1.1.1.tmxplug.sigstore.json"
+          },
+          "publishedAt": "2026-12-11T12:13:55.000Z",
+          "signatures": [
+            {
+              "keyId": "a7b173b2ec703171",
+              "sig": "dZeDTKjJixzlsiYEEQXnFu3XvyQ291t3YXEjHzo4A6da7re8bhqcZA7/aHN0gjsQKV7sR+8UiZi9ZGiJ4Ok2Bw=="
+            }
+          ]
+        },
+        {
           "version": "1.1.0",
           "api": "2",
           "url": "https://github.com/Termix-SSH/Plugin-WireGuard/releases/download/v1.1.0/wireguard-1.1.0.tmxplug",
@@ -16785,11 +16819,11 @@
             "termix": ">=26.11.2-0"
           },
           "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-WireGuard/releases/tag/v1.1.0",
-          "notes": "### Changed\n\n- Runs in its own process on Termix 26.11.2 and later, with no access to the server beyond what Termix allows it",
           "provenance": {
             "url": "https://github.com/Termix-SSH/Plugin-WireGuard/releases/download/v1.1.0/wireguard-1.1.0.tmxplug.sigstore.json"
           },
           "publishedAt": "2026-11-18T06:48:42.000Z",
+          "notes": "### Changed\n\n- Runs in its own process on Termix 26.11.2 and later, with no access to the server beyond what Termix allows it",
           "signatures": [
             {
               "keyId": "a7b173b2ec703171",

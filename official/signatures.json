@@ -3968,6 +3968,15 @@
       }
     ]
   },
+  "wireguard@1.1.1": {
+    "sha256": "40e9a2ca44485aace537c9c19af1c15e6a4f6d571ac4857927a3ff139111bff9",
+    "signatures": [
+      {
+        "keyId": "a7b173b2ec703171",
+        "sig": "dZeDTKjJixzlsiYEEQXnFu3XvyQ291t3YXEjHzo4A6da7re8bhqcZA7/aHN0gjsQKV7sR+8UiZi9ZGiJ4Ok2Bw=="
+      }
+    ]
+  },
   "workspaces@1.0.0": {
     "sha256": "1ee3a07bd8d61b46b6fbe118d2a424f8027575282287622b467e83a4356e6412",
     "signatures": [
