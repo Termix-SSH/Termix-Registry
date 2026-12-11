@@ -296,6 +296,15 @@
       }
     ]
   },
+  "openbao-secrets@1.0.7": {
+    "sha256": "db59a0748f285a431af27efea2a4896e8e0f47a561ee633ccfa345074cbed7e6",
+    "signatures": [
+      {
+        "keyId": "89d5fca007e3704a",
+        "sig": "+FoajXvkkAz/AJsd4DJ0gdGA9jznogj+lC32XqaOaUiE0kq173YUHEpeo/hUgM02e9EjF2sWQ4hNpWvvjDEfAw=="
+      }
+    ]
+  },
   "pve-power@0.6.8": {
     "sha256": "91e26e7264bfce30858bfbb73de12af2c879589e7e0626e4701e27a0f43d82b2",
     "signatures": [
@@ -338,6 +347,15 @@
       {
         "keyId": "89d5fca007e3704a",
         "sig": "IkuH8hVCMO21BdxSYluHcgjyBJEQdSmx+8Etl20WddAA9FZs4WeYowre2Cw1Tfzb7mXCDpHEI7u/JjnU2YRODA=="
+      }
+    ]
+  },
+  "runbooks@1.4.18": {
+    "sha256": "8492122bc062a90ffdd9b4a3c1b8e331047f135392d7c686911705b6312da917",
+    "signatures": [
+      {
+        "keyId": "89d5fca007e3704a",
+        "sig": "dFMXTbdVzvBEG+5wYED2REiz5wsGchpTNn0oOD191G3Budi+PpvSOrH6Ot2WZAsuSBow/Su8gF4jHt/hqmIZBw=="
       }
     ]
   },

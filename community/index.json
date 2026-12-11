@@ -23,7 +23,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-06T01:36:28.487Z",
+  "updatedAt": "2026-12-11T03:43:23.445Z",
   "plugins": [
     {
       "id": "adb",
@@ -1333,6 +1333,69 @@
       ]
     },
     {
+      "id": "openbao-secrets",
+      "name": "OpenBao Secrets",
+      "description": "Keep secrets in OpenBao or HashiCorp Vault, type them at a terminal's password prompt, and let other plugins store theirs.",
+      "author": "Coolroo",
+      "category": "Access & Security",
+      "repository": "https://github.com/Coolroo/termix-plugin-openbao-secrets",
+      "icon": "KeyRound",
+      "features": [
+        "One connection to OpenBao or HashiCorp Vault (KV v2), set up by an admin",
+        "The AppRole secret ID comes in a response-wrapped token and is never shown again",
+        "A Secrets tab for your own secrets and shared ones, by name, in folders",
+        "A saved value is never sent to the browser for display: no reveal, no copy",
+        "Type a secret at the cursor of an open terminal, for a password prompt",
+        "Put a secret in a shell variable, without showing it or saving it in history",
+        "A service other plugins use to store, read and delete secrets in their own area",
+        "Optional, off by default: other plugins may create (never read or replace) fields at app paths an admin allows",
+        "Secrets with an expiry time are deleted when it passes",
+        "Every read, write and delete is in the audit log, never with the value"
+      ],
+      "docs": "https://github.com/Coolroo/termix-plugin-openbao-secrets/tree/main/docs",
+      "contributes": [
+        "keybindingActions",
+        "permissions",
+        "settings",
+        "tabs",
+        "uses"
+      ],
+      "versions": [],
+      "gated": [
+        {
+          "version": "1.0.7",
+          "api": "2",
+          "url": "https://github.com/Coolroo/termix-plugin-openbao-secrets/releases/download/v1.0.7/openbao-secrets-1.0.7.tmxplug",
+          "sha256": "db59a0748f285a431af27efea2a4896e8e0f47a561ee633ccfa345074cbed7e6",
+          "signature": "kkY1NUPsU7pKfC1O8A3ahezMBH9RMaMDCfGYTBSg6URnFlCJJTeC9ptilyHfNjrOmWw0AfR+N9i4K3hiqE+DAw==",
+          "size": 98887,
+          "capabilities": [
+            "db:own",
+            "secrets:own",
+            "network:outbound",
+            "network:serve",
+            "ui:surface"
+          ],
+          "engine": {
+            "api": "^2.9",
+            "termix": ">=26.12.0"
+          },
+          "releaseNotesUrl": "https://github.com/Coolroo/termix-plugin-openbao-secrets/releases/tag/v1.0.7",
+          "notes": "For Termix 26.12.0 and later (plugin API 2.9). Termix 26.11.x keeps 1.0.6: this release does not run there, and it does not offer it.\n\n### Changed\n\n- OpenBao Secrets runs in its own process, and its tab, settings section, terminal toolbar button and side panel in sandboxed frames. What it does is the same as in 1.0.6.\n- The manifest asks for plugin API 2.9 and lists the hourly expiry sweep (`expiry-sweep`) in its `sandbox` block, as plugin API 2 needs. It needs Termix 26.12.0 or later.\n- Built with plugin SDK 2.12.0.\n\n### Security\n\n- **Termix API keys.** Termix 26.12.0 tells a plugin when a request came with a Termix API key (`tmx_...`), and OpenBao Secrets refuses the key (403) with the SDK's `sessionOnly()` wherever a person must act: **Type a secret** and **Put in a variable** (`POST /type`), and the admin's Connect, Disconnect, Test connection and connection status (`/admin/...`), as 1.0.6 does on Termix 26.11.0.\n- Add, Replace value and Delete (`POST`, `PUT` and `DELETE /secrets`) are now refused for a Termix API key too: a script holding a key can no longer store, change or delete a secret. The list of names and metadata (`GET /secrets`) and `GET /status` never carry a value, and stay open to a key that may use secrets.",
+          "provenance": {
+            "url": "https://github.com/Coolroo/termix-plugin-openbao-secrets/releases/download/v1.0.7/openbao-secrets-1.0.7.tmxplug.sigstore.json"
+          },
+          "publishedAt": "2026-12-09T05:37:16.000Z",
+          "signatures": [
+            {
+              "keyId": "89d5fca007e3704a",
+              "sig": "+FoajXvkkAz/AJsd4DJ0gdGA9jznogj+lC32XqaOaUiE0kq173YUHEpeo/hUgM02e9EjF2sWQ4hNpWvvjDEfAw=="
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "pve-power",
       "name": "Proxmox Power",
       "description": "Start Proxmox VMs and LXC containers on demand and shut them down after idle CPU use or a time limit.",
@@ -1508,6 +1571,82 @@
             {
               "keyId": "89d5fca007e3704a",
               "sig": "jGYxeW3oTDxboZnuuOcHpbi3XULw3VPId8xtH1Zon8L0iYkNecoixef6Wv4DuqEkio89AbCKhzOwdklCqKkQCg=="
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "runbooks",
+      "name": "Runbooks",
+      "description": "Runbooks an agent proposes and a person runs, one approved command at a time, with every output kept.",
+      "author": "Coolroo",
+      "category": "Productivity",
+      "repository": "https://github.com/Coolroo/termix-plugin-runbooks",
+      "icon": "ListChecks",
+      "features": [
+        "Agents propose runbooks through a token API or MCP; they can never run anything",
+        "Each agent token is limited to the hosts you choose for it",
+        "A person runs each step after seeing the exact command and host",
+        "Run over SSH or send the command to an open terminal and paste the output back",
+        "Every run is kept, and a repeat of the same command asks first",
+        "Values with {{name}} placeholders in commands and step text, filled by the author or captured from output",
+        "Outputs can be hidden from agents step by step",
+        "Standard input from an earlier step's output, a value or a secret",
+        "Secrets captured from output and kept in OpenBao through the OpenBao Secrets plugin, never shown",
+        "Agent steps: work the agent does itself between the person's steps, ended through the API",
+        "Runbook events an agent can read or get as a signed webhook, off by default",
+        "Send to agent on any step, with a short note",
+        "Steps run outside Termix: the command with a Copy button, the pasted output checked",
+        "Amendments: an agent fixes a step or adds one after it in place (3a), and later steps keep their numbers",
+        "Step kinds: each step shows who does it and how, with its own color, icon and label; the colors can be changed",
+        "A bar that goes to the next step (or press N) and a rail of the steps near you, for long runbooks",
+        "VM steps: one button starts, shuts down, restarts or shows a VM through HAW VM Manager, as the person who presses it",
+        "Sequences: one Run runs commands, delays, waits and wait events (container, unit, log, http, port, file, job) in order, with no sleep",
+        "A list in Open, Done and Abandoned sections with folders inside, each collapsible and remembered for each person, and a search over titles",
+        "Settings steps: the person applies values an agent asked for to a plugin's settings, from their own browser with their own Termix role"
+      ],
+      "docs": "https://github.com/Coolroo/termix-plugin-runbooks/tree/main/docs",
+      "contributes": [
+        "permissions",
+        "settings",
+        "tabs",
+        "uses"
+      ],
+      "versions": [],
+      "gated": [
+        {
+          "version": "1.4.18",
+          "api": "2",
+          "url": "https://github.com/Coolroo/termix-plugin-runbooks/releases/download/v1.4.18/runbooks-1.4.18.tmxplug",
+          "sha256": "8492122bc062a90ffdd9b4a3c1b8e331047f135392d7c686911705b6312da917",
+          "signature": "orBWvTI8/sa9/2j8fDHobg8zE24WwWuRfSZG86q4mUPIjjCi6okJSojf56VTRrD4HSY70acj7kGyfXRyO8sWDw==",
+          "size": 1353814,
+          "capabilities": [
+            "db:own",
+            "network:serve",
+            "ui:surface",
+            "hosts:read",
+            "ssh:connect",
+            "credentials:use",
+            "network:outbound",
+            "network:probe",
+            "secrets:own"
+          ],
+          "engine": {
+            "api": "^2.9",
+            "termix": ">=26.12.0"
+          },
+          "releaseNotesUrl": "https://github.com/Coolroo/termix-plugin-runbooks/releases/tag/v1.4.18",
+          "notes": "### Changed\n\n- **Runbooks needs Termix 26.12.0 and runs on plugin API 2** (termix T-031). Termix 26.12.0 runs a plugin's server part in its own process and its screens in sandboxed frames. The manifest asks for `engine.termix >=26.12.0` and `engine.api ^2.9`, and lists what that process does: the notification job (`sandbox.schedules`, id `notify`, every 30 s) and the two registry keys OpenBao Secrets and HAW hand their keys to (`sandbox.registry`). `contributes.uses` names the terminal actions Send to terminal calls (`terminal.listSessions`, `terminal.open`, `terminal.sendToSession`). Plugin SDK 2.12.0. Termix 26.11 cannot install this release: stay on 1.4.17 there.\n- **Termix API keys are refused where a person acts, as before** (Termix-SSH/Termix#1991). Termix 26.12.0 tells a plugin again when a request came with a Termix API key (`req.apiKeyId`), and Runbooks refuses such a request (403) on every route where a person acts: Run, Send to terminal, Mark done or failed, Skip, Reopen, notes, decisions, secret steps, VM steps, settings steps, the runbook's status, folders, Send to agent, the agent tokens and the notification settings. A key may still read runbooks. Agents' own `rbk_` tokens are not Termix API keys and work as before.\n- **The agent API asks Termix for the `Authorization` header** on its public routes (`publicAuthorization`): plugin API 2 strips it otherwise, and every agent call answered 401. Termix never passes its own sessions or API keys there.\n- **A Run, a sequence and a VM step go on as the person through `ctx.asUser`.** Under plugin API 2 a request's rights end 30 seconds after the answer, so a longer run kept printing but never ended (it stayed \"running\"). The work now has rights of its own for 10 minutes from the press, as long as a step's time limit; docs/security.md \"Plugin API 2\" says what is left.\n- **VM steps let HAW VM Manager 1.0.7 wait** (`haw.vms` 1.2.0): Runbooks asks HAW to wait for the state inside the one call (`waitFor`, at most 540 s) and reads the VM itself only past that, or with an older HAW. The live output no longer lists each state the VM passes through while HAW waits, and Stop takes effect when HAW answers.\n- **Settings steps on Runbooks itself still apply; on another plugin they ask to set the values by hand.** In a frame, Termix sends a plugin's core requests only for its own settings, so **Apply** on a settings step for `runbooks` works as before, and a step for another plugin shows **Set these by hand**, with **Open Plugins** and **I set them**.\n- **A runbook link opens the runbook full screen**, with **Open in Termix**, which opens the app in a new browser tab with the Runbooks tab on that runbook. A frame cannot move the browser on to the app, as the link did before. Send to terminal needs the app around the runbook. Runbooks' background frame listens to the tabs, so Termix keeps it running and the new tab opens the runbook at once.\n- The Agent tokens page reads the agent API's address from the server (`GET /address`): a frame has no address of its own.\n- The tab and rail icon is Lucide's ListChecks, which the shell draws by name.\n- An http wait item that Termix itself reaches looks the host's name up through Termix (`ctx.network.lookup`, new capability `network:probe`, one address of each family): a plugin process may not use DNS itself.\n\n### Fixed\n\n- **Secret steps found OpenBao Secrets missing under plugin API 2, or there when it was not.** Runbooks now awaits the service and asks Termix who provides it (`ctx.services.providers`): under plugin API 2 a service handle is a Promise, and it answers every method name. The same for HAW VM Manager, and the registry key Runbooks hands OpenBao Secrets is awaited.\n\n### Removed\n\n- A sequence no longer learns from the SSH server's version that a host runs Windows: plugin API 2 does not pass it. A Linux-only wait event on a Windows host fails with the host's own error instead of Runbooks' early refusal.",
+          "provenance": {
+            "url": "https://github.com/Coolroo/termix-plugin-runbooks/releases/download/v1.4.18/runbooks-1.4.18.tmxplug.sigstore.json"
+          },
+          "publishedAt": "2026-12-09T04:50:30.000Z",
+          "signatures": [
+            {
+              "keyId": "89d5fca007e3704a",
+              "sig": "dFMXTbdVzvBEG+5wYED2REiz5wsGchpTNn0oOD191G3Budi+PpvSOrH6Ot2WZAsuSBow/Su8gF4jHt/hqmIZBw=="
             }
           ]
         }
