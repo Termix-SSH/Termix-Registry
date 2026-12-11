@@ -23,7 +23,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-11T05:49:11.775Z",
+  "updatedAt": "2026-12-11T06:07:28.684Z",
   "plugins": [
     {
       "id": "acme-ssl",
@@ -1709,6 +1709,49 @@
       ],
       "gated": [
         {
+          "version": "1.4.1",
+          "api": "2",
+          "url": "https://github.com/Termix-SSH/Plugin-Automations/releases/download/v1.4.1/automations-1.4.1.tmxplug",
+          "sha256": "96a8a5ecadd6534a2953cf3ea68464d5998834e8c16df29d99eba65872778629",
+          "signature": "vj29CN51e7ofhisqsmlDAszdCskr+NOhayhb8O5l+jFJs049aiV5QdGvfexm2aQ1ApFbNTpNYvtffcsh8WLlCA==",
+          "size": 492456,
+          "capabilities": [
+            "hosts:read",
+            "credentials:use",
+            "credentials:read",
+            "ssh:connect",
+            "db:own",
+            "events:core",
+            "notify:send",
+            "network:outbound",
+            "network:serve",
+            "settings:read-core",
+            "ui:surface",
+            "users:impersonate",
+            "operations:invoke",
+            "operations:provide"
+          ],
+          "engine": {
+            "api": "^2.0.0",
+            "termix": ">=26.11.2-0"
+          },
+          "dependencies": {
+            "snippets": "^1.0.0"
+          },
+          "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-Automations/releases/tag/v1.4.1",
+          "notes": "### Fixed\n\n- Copy buttons work on servers opened over plain HTTP",
+          "provenance": {
+            "url": "https://github.com/Termix-SSH/Plugin-Automations/releases/download/v1.4.1/automations-1.4.1.tmxplug.sigstore.json"
+          },
+          "publishedAt": "2026-12-11T06:05:02.000Z",
+          "signatures": [
+            {
+              "keyId": "a7b173b2ec703171",
+              "sig": "7jqYtkXv4r2O7vf5LeqL180lvcQuimixBARseUj4AUWKo7DF7QLDTMHIyz7wgdJASDZHBv53W3k++nJyiypJAA=="
+            }
+          ]
+        },
+        {
           "version": "1.4.0",
           "api": "2",
           "url": "https://github.com/Termix-SSH/Plugin-Automations/releases/download/v1.4.0/automations-1.4.0.tmxplug",
@@ -1739,11 +1782,11 @@
             "snippets": "^1.0.0"
           },
           "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-Automations/releases/tag/v1.4.0",
-          "notes": "### Added\n\n- An alert comes in: a trigger that runs when the Alerts plugin gets an alert, picked by category, severity, title and host, so an automation can restart a service when its Uptime monitor goes down (needs Alerts 1.4.0)",
           "provenance": {
             "url": "https://github.com/Termix-SSH/Plugin-Automations/releases/download/v1.4.0/automations-1.4.0.tmxplug.sigstore.json"
           },
           "publishedAt": "2026-11-21T07:59:08.000Z",
+          "notes": "### Added\n\n- An alert comes in: a trigger that runs when the Alerts plugin gets an alert, picked by category, severity, title and host, so an automation can restart a service when its Uptime monitor goes down (needs Alerts 1.4.0)",
           "signatures": [
             {
               "keyId": "a7b173b2ec703171",
@@ -2709,6 +2752,39 @@
       "versions": [],
       "gated": [
         {
+          "version": "1.3.0",
+          "api": "2",
+          "url": "https://github.com/Termix-SSH/Plugin-Credential-Tools/releases/download/v1.3.0/credential-tools-1.3.0.tmxplug",
+          "sha256": "455b18d57f5095b37e663ec0a649b77728d158867e05020b5c7bc1abe99fcd7a",
+          "signature": "t3+oWchrWyQcQgNI9xzGb9WHjk+1LbRw0VOXqwxWicLwMswjDZJyWqnmakD7/yj9AVYxnjbfcLkoWMgvhwXmAA==",
+          "size": 67155,
+          "capabilities": [
+            "network:serve",
+            "hosts:read",
+            "credentials:use",
+            "credentials:read",
+            "ssh:connect",
+            "ui:surface",
+            "operations:provide"
+          ],
+          "engine": {
+            "api": "^2.0.0",
+            "termix": ">=26.11.2-0"
+          },
+          "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-Credential-Tools/releases/tag/v1.3.0",
+          "notes": "### Added\n\n- Generate RSA 3072 and RSA 4096 SSH keys\n\n### Fixed\n\n- Deploy key to host opens its dialog again instead of doing nothing",
+          "provenance": {
+            "url": "https://github.com/Termix-SSH/Plugin-Credential-Tools/releases/download/v1.3.0/credential-tools-1.3.0.tmxplug.sigstore.json"
+          },
+          "publishedAt": "2026-12-11T06:04:28.000Z",
+          "signatures": [
+            {
+              "keyId": "a7b173b2ec703171",
+              "sig": "woX7tNI6Dw7sLqAOzgTuLoyLxpfEiKo2oIbAOtw+Y+JU5eNQSr+y8Djv+awG1AaYnrcLHYX65aBoIWJxebnkAw=="
+            }
+          ]
+        },
+        {
           "version": "1.2.0",
           "api": "2",
           "url": "https://github.com/Termix-SSH/Plugin-Credential-Tools/releases/download/v1.2.0/credential-tools-1.2.0.tmxplug",
@@ -2729,11 +2805,11 @@
             "termix": ">=26.11.2-0"
           },
           "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-Credential-Tools/releases/tag/v1.2.0",
-          "notes": "### Changed\n\n- Runs in its own process on Termix 26.11.2 and later, with no access to the server beyond what Termix allows it\n- Form fields use the same background as the rest of Termix",
           "provenance": {
             "url": "https://github.com/Termix-SSH/Plugin-Credential-Tools/releases/download/v1.2.0/credential-tools-1.2.0.tmxplug.sigstore.json"
           },
           "publishedAt": "2026-11-18T06:28:44.000Z",
+          "notes": "### Changed\n\n- Runs in its own process on Termix 26.11.2 and later, with no access to the server beyond what Termix allows it\n- Form fields use the same background as the rest of Termix",
           "signatures": [
             {
               "keyId": "a7b173b2ec703171",
