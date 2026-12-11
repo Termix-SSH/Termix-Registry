@@ -23,7 +23,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-11T06:28:18.423Z",
+  "updatedAt": "2026-12-11T06:35:18.434Z",
   "plugins": [
     {
       "id": "acme-ssl",
@@ -3457,6 +3457,42 @@
       ],
       "gated": [
         {
+          "version": "1.5.0",
+          "api": "2",
+          "url": "https://github.com/Termix-SSH/Plugin-Docker/releases/download/v1.5.0/docker-1.5.0.tmxplug",
+          "sha256": "62bf9fd75b69c77bc735cec9ecc1e912cf9ee5ba073faaa294412ff2fcccf2ae",
+          "signature": "rwR9N+HuCY8G5W03gHS9jZKtxNCoamM5ke4CvSE+RmU0ykOlLou2vxeP235oRVikPq2HvhLvmpr3uzbgRd6lAw==",
+          "size": 1305223,
+          "capabilities": [
+            "hosts:read",
+            "credentials:use",
+            "ssh:connect",
+            "network:serve",
+            "ui:surface",
+            "events:core",
+            "kv:own",
+            "notify:send",
+            "users:impersonate",
+            "operations:provide"
+          ],
+          "engine": {
+            "api": "^2.0.0",
+            "termix": ">=26.11.2-0"
+          },
+          "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-Docker/releases/tag/v1.5.0",
+          "notes": "### Added\n\n- A CLI path per host, for hosts where docker is not on the PATH like QNAP Container Station\n- Run Docker directly, with sudo and the host's saved Sudo Password, or with passwordless sudo, per host",
+          "provenance": {
+            "url": "https://github.com/Termix-SSH/Plugin-Docker/releases/download/v1.5.0/docker-1.5.0.tmxplug.sigstore.json"
+          },
+          "publishedAt": "2026-12-11T06:33:03.000Z",
+          "signatures": [
+            {
+              "keyId": "a7b173b2ec703171",
+              "sig": "zK9TiSmPtKPT9EkS9S6lyP4sVIYQawvcNLLTtcS2TIQrSr6rfLmKLr5+35N2cs84yGxHCNSNp9SZ7l6wU2h3Cw=="
+            }
+          ]
+        },
+        {
           "version": "1.4.0",
           "api": "2",
           "url": "https://github.com/Termix-SSH/Plugin-Docker/releases/download/v1.4.0/docker-1.4.0.tmxplug",
@@ -3480,11 +3516,11 @@
             "termix": ">=26.11.2-0"
           },
           "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-Docker/releases/tag/v1.4.0",
-          "notes": "### Added\n\n- Images, Volumes and Networks views next to Containers. List, inspect and remove each, pull images, create volumes and networks, and remove everything unused in one go\n- Pull, remove and clean up actions for Operations Center, Automations and the assistant\n- Containers show under their host in layouts with a host tree, like Host Layout, and open in the Docker tab",
           "provenance": {
             "url": "https://github.com/Termix-SSH/Plugin-Docker/releases/download/v1.4.0/docker-1.4.0.tmxplug.sigstore.json"
           },
           "publishedAt": "2026-11-21T08:18:30.000Z",
+          "notes": "### Added\n\n- Images, Volumes and Networks views next to Containers. List, inspect and remove each, pull images, create volumes and networks, and remove everything unused in one go\n- Pull, remove and clean up actions for Operations Center, Automations and the assistant\n- Containers show under their host in layouts with a host tree, like Host Layout, and open in the Docker tab",
           "signatures": [
             {
               "keyId": "a7b173b2ec703171",

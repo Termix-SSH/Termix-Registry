@@ -872,6 +872,15 @@
       }
     ]
   },
+  "docker@1.5.0": {
+    "sha256": "62bf9fd75b69c77bc735cec9ecc1e912cf9ee5ba073faaa294412ff2fcccf2ae",
+    "signatures": [
+      {
+        "keyId": "a7b173b2ec703171",
+        "sig": "zK9TiSmPtKPT9EkS9S6lyP4sVIYQawvcNLLTtcS2TIQrSr6rfLmKLr5+35N2cs84yGxHCNSNp9SZ7l6wU2h3Cw=="
+      }
+    ]
+  },
   "file-manager@1.0.0": {
     "sha256": "1cafccfe86a29e2f318026ca7bc20629df94331c81209607976dafd7feac0ca4",
     "signatures": [
