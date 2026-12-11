@@ -2852,6 +2852,15 @@
       }
     ]
   },
+  "ssh-terminal@1.6.1": {
+    "sha256": "d3f3c5a5d11fa27458e7ec64f642189cb6a5a2c8c6e12fa5aec5a42e466c0fe3",
+    "signatures": [
+      {
+        "keyId": "a7b173b2ec703171",
+        "sig": "uz8wDnfoRvYcvLHoTtLIjshxas+ZlFoKG/lwkDWf0hzh9muU+QfmOSE6LrLYyj47xlKPDSJuTgm9VPTT2IUoAw=="
+      }
+    ]
+  },
   "sso@1.0.0": {
     "sha256": "d9f69f7f52b778d1b144c58e5a65006780498d6fa171b5aeb18e15b7b033ca6b",
     "signatures": [

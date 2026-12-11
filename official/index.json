@@ -23,7 +23,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-11T08:34:24.080Z",
+  "updatedAt": "2026-12-11T08:40:58.780Z",
   "plugins": [
     {
       "id": "acme-ssl",
@@ -11858,6 +11858,46 @@
       ],
       "gated": [
         {
+          "version": "1.6.1",
+          "api": "2",
+          "url": "https://github.com/Termix-SSH/Plugin-SSH-Terminal/releases/download/v1.6.1/ssh-terminal-1.6.1.tmxplug",
+          "sha256": "d3f3c5a5d11fa27458e7ec64f642189cb6a5a2c8c6e12fa5aec5a42e466c0fe3",
+          "signature": "9DVt46hFchc7jnf3MxeMj58GRbEKHlFrRzLF9MIppzXr2CPOoRL7aeCNrem3RKWhDYkP8+ppLsyC3ux66W2iCg==",
+          "size": 2983707,
+          "capabilities": [
+            "hosts:read",
+            "credentials:use",
+            "credentials:read",
+            "ssh:connect",
+            "ssh:transport",
+            "network:serve",
+            "db:own",
+            "events:core",
+            "ui:surface",
+            "desktop:local",
+            "notify:send",
+            "operations:provide",
+            "network:sockets",
+            "files:own"
+          ],
+          "engine": {
+            "api": "^2.7.0",
+            "termix": ">=26.11.2-0"
+          },
+          "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-SSH-Terminal/releases/tag/v1.6.1",
+          "notes": "### Changed\n\n- The list of existing tmux sessions is sorted by last activity, newest first, instead of by name\n\n### Fixed\n\n- A command with a lot of output, like a cat of a huge file, no longer freezes the page. The shell waits while the terminal catches up, and the tab can be closed at any time\n- Resuming a session on another device, like the web after the phone app, no longer ends it when the first device lets go\n- With Command Autocomplete on, Tab after the command name goes to the shell, so file names and arguments complete instead of showing old commands\n- Pressing Ctrl or Cmd right after a touchpad scroll no longer zooms the terminal\n- Output highlighting keeps colors the server already set, so a folder named like a keyword, such as complete, stays the folder color\n- A session recording keeps the output of a session left running after its tab closes, and is finished properly when the session ends\n- Local Terminal sits on the desktop app's rail again instead of only in All apps\n- SSH terminals honor the host's IPv4 or IPv6 setting when resolving its address",
+          "provenance": {
+            "url": "https://github.com/Termix-SSH/Plugin-SSH-Terminal/releases/download/v1.6.1/ssh-terminal-1.6.1.tmxplug.sigstore.json"
+          },
+          "publishedAt": "2026-12-11T08:38:24.000Z",
+          "signatures": [
+            {
+              "keyId": "a7b173b2ec703171",
+              "sig": "uz8wDnfoRvYcvLHoTtLIjshxas+ZlFoKG/lwkDWf0hzh9muU+QfmOSE6LrLYyj47xlKPDSJuTgm9VPTT2IUoAw=="
+            }
+          ]
+        },
+        {
           "version": "1.6.0",
           "api": "2",
           "url": "https://github.com/Termix-SSH/Plugin-SSH-Terminal/releases/download/v1.6.0/ssh-terminal-1.6.0.tmxplug",
@@ -11885,11 +11925,11 @@
             "termix": ">=26.11.2-0"
           },
           "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-SSH-Terminal/releases/tag/v1.6.0",
-          "notes": "### Added\n\n- Actions to run a command on a host and to open, type into, read and close a terminal session, for the assistant and MCP. A session opened this way shows in Open terminals with an AI badge, and you can open it in a tab to watch or take over\n\n### Changed\n\n- A PNG or JPEG over 16 megapixels (8 for a 16-bit PNG), or an interlaced PNG, is stored as it came instead of as an upright PNG, because converting it could run the terminal's backend out of memory\n- An image that would be over the 10 MB limit as a PNG, like most phone photos, is stored as it came instead of being refused, as long as the file itself is under 10 MB\n- An image file over 10 MB is refused right away instead of being converted first, even if it would fit as a PNG\n\n### Fixed\n\n- Select all inside tmux copies the whole pane history, not only the lines on screen\n- Pasting or dropping an image works again (needs Termix 26.11.3). Plugins can't load native modules any more, so a PNG or JPEG is now turned into an upright PNG in plain JavaScript, and a GIF, WebP, AVIF, HEIC/HEIF, TIFF, JPEG 2000 or JPEG XL image is stored as it came, with its own extension\n- A host set to password or key login with nothing saved now asks for it instead of failing to connect\n- SSH activity is recorded as the signed-in user, and host key answers no longer log an unknown message warning\n- A local image folder written the Windows way, with backslashes, is accepted on the desktop app\n- Nerd Font icons show right away in Chrome and Edge instead of as boxes until you zoom\n- The $ask username prompt shows above the Connecting screen instead of behind it\n- A terminal whose host went away without closing the connection, like a host behind Tailscale rebooting, shows Connection lost with Reconnect a few seconds after you type, instead of hanging for minutes\n- Broadcast input reaches terminals in other tabs and split panes again, and lists them as targets\n- Progress that redraws several lines, like docker compose pull, no longer blinks between colored and plain\n- Auto-Tmux needs Tmux Monitor 1.3.1 or newer, so an older one no longer makes it open a plain shell without a word\n- A host name the server can't resolve no longer crashes SSH Terminal until Termix turns it off",
           "provenance": {
             "url": "https://github.com/Termix-SSH/Plugin-SSH-Terminal/releases/download/v1.6.0/ssh-terminal-1.6.0.tmxplug.sigstore.json"
           },
           "publishedAt": "2026-12-01T23:35:56.000Z",
+          "notes": "### Added\n\n- Actions to run a command on a host and to open, type into, read and close a terminal session, for the assistant and MCP. A session opened this way shows in Open terminals with an AI badge, and you can open it in a tab to watch or take over\n\n### Changed\n\n- A PNG or JPEG over 16 megapixels (8 for a 16-bit PNG), or an interlaced PNG, is stored as it came instead of as an upright PNG, because converting it could run the terminal's backend out of memory\n- An image that would be over the 10 MB limit as a PNG, like most phone photos, is stored as it came instead of being refused, as long as the file itself is under 10 MB\n- An image file over 10 MB is refused right away instead of being converted first, even if it would fit as a PNG\n\n### Fixed\n\n- Select all inside tmux copies the whole pane history, not only the lines on screen\n- Pasting or dropping an image works again (needs Termix 26.11.3). Plugins can't load native modules any more, so a PNG or JPEG is now turned into an upright PNG in plain JavaScript, and a GIF, WebP, AVIF, HEIC/HEIF, TIFF, JPEG 2000 or JPEG XL image is stored as it came, with its own extension\n- A host set to password or key login with nothing saved now asks for it instead of failing to connect\n- SSH activity is recorded as the signed-in user, and host key answers no longer log an unknown message warning\n- A local image folder written the Windows way, with backslashes, is accepted on the desktop app\n- Nerd Font icons show right away in Chrome and Edge instead of as boxes until you zoom\n- The $ask username prompt shows above the Connecting screen instead of behind it\n- A terminal whose host went away without closing the connection, like a host behind Tailscale rebooting, shows Connection lost with Reconnect a few seconds after you type, instead of hanging for minutes\n- Broadcast input reaches terminals in other tabs and split panes again, and lists them as targets\n- Progress that redraws several lines, like docker compose pull, no longer blinks between colored and plain\n- Auto-Tmux needs Tmux Monitor 1.3.1 or newer, so an older one no longer makes it open a plain shell without a word\n- A host name the server can't resolve no longer crashes SSH Terminal until Termix turns it off",
           "signatures": [
             {
               "keyId": "a7b173b2ec703171",
