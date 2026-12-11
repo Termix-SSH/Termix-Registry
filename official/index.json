@@ -23,7 +23,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-11T10:40:47.698Z",
+  "updatedAt": "2026-12-11T10:46:45.530Z",
   "plugins": [
     {
       "id": "acme-ssl",
@@ -7688,6 +7688,42 @@
       "versions": [],
       "gated": [
         {
+          "version": "1.2.1",
+          "api": "2",
+          "url": "https://github.com/Termix-SSH/Plugin-Operations-Center/releases/download/v1.2.1/operations-center-1.2.1.tmxplug",
+          "sha256": "0aae1fd6066895443d68cabaa485bd973379d5b5e8d458d0f8e5fec7a3db6c01",
+          "signature": "GBGpoYYg7n15S0IWdodWJjd2MEgYuN5N9sUsTl0ywNojTpn+KTB5Y3peCEXmXQIids1sNEqK82YKYJJUKzi5CA==",
+          "size": 584058,
+          "capabilities": [
+            "db:own",
+            "hosts:read",
+            "kv:own",
+            "network:serve",
+            "notify:send",
+            "operations:approve",
+            "operations:invoke",
+            "secrets:own",
+            "ui:surface",
+            "users:impersonate"
+          ],
+          "engine": {
+            "api": "^2.7.0",
+            "termix": ">=26.12.1-0"
+          },
+          "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-Operations-Center/releases/tag/v1.2.1",
+          "notes": "### Fixed\n\n- Opening a tool from a host row shows that tool on the host page\n- Clickable host cards have space between them",
+          "provenance": {
+            "url": "https://github.com/Termix-SSH/Plugin-Operations-Center/releases/download/v1.2.1/operations-center-1.2.1.tmxplug.sigstore.json"
+          },
+          "publishedAt": "2026-12-11T10:44:27.000Z",
+          "signatures": [
+            {
+              "keyId": "a7b173b2ec703171",
+              "sig": "e28/gOMygTJxK0+MBjTtR+OQLEdifguimE9uGTXtauNHKDtPDBmtkBVOIBu5HT99bTGyDjG01GyImqJN5AMfDA=="
+            }
+          ]
+        },
+        {
           "version": "1.2.0",
           "api": "2",
           "url": "https://github.com/Termix-SSH/Plugin-Operations-Center/releases/download/v1.2.0/operations-center-1.2.0.tmxplug",
@@ -7711,11 +7747,11 @@
             "termix": ">=26.11.2-0"
           },
           "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-Operations-Center/releases/tag/v1.2.0",
-          "notes": "### Added\n\n- Connect AI page: make a key for Claude Code, Codex or Cursor, held to the hosts you pick, and copy the setup to paste. Needs Termix 26.12.0\n\n### Changed\n\n- The MCP server is off until an admin turns on Connect AI tools in settings",
           "provenance": {
             "url": "https://github.com/Termix-SSH/Plugin-Operations-Center/releases/download/v1.2.0/operations-center-1.2.0.tmxplug.sigstore.json"
           },
           "publishedAt": "2026-12-01T23:52:52.000Z",
+          "notes": "### Added\n\n- Connect AI page: make a key for Claude Code, Codex or Cursor, held to the hosts you pick, and copy the setup to paste. Needs Termix 26.12.0\n\n### Changed\n\n- The MCP server is off until an admin turns on Connect AI tools in settings",
           "signatures": [
             {
               "keyId": "a7b173b2ec703171",
@@ -11641,6 +11677,43 @@
       ],
       "gated": [
         {
+          "version": "1.4.3",
+          "api": "2",
+          "url": "https://github.com/Termix-SSH/Plugin-Snippets/releases/download/v1.4.3/snippets-1.4.3.tmxplug",
+          "sha256": "993ac02e94bf82ad08c6517fe1e6218c772d71a1edfae62f1457005264a20f95",
+          "signature": "bg7xMA25kJyAw1J7YT76SWv5FxINm7RpCMBYRds5HfHeJ/+BgTKzoddGLGrZs8zs0XcAdKR9DEN/1qNqPoZaAA==",
+          "size": 461981,
+          "capabilities": [
+            "db:own",
+            "network:serve",
+            "ssh:connect",
+            "credentials:use",
+            "credentials:read",
+            "hosts:write",
+            "ui:surface",
+            "events:core",
+            "db:core-refs",
+            "secrets:own",
+            "operations:provide"
+          ],
+          "engine": {
+            "api": "^2.0.0",
+            "termix": ">=26.11.2-0"
+          },
+          "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-Snippets/releases/tag/v1.4.3",
+          "notes": "### Fixed\n\n- Copy buttons work on servers opened over plain HTTP",
+          "provenance": {
+            "url": "https://github.com/Termix-SSH/Plugin-Snippets/releases/download/v1.4.3/snippets-1.4.3.tmxplug.sigstore.json"
+          },
+          "publishedAt": "2026-12-11T10:44:24.000Z",
+          "signatures": [
+            {
+              "keyId": "a7b173b2ec703171",
+              "sig": "CO7c4UIdWf0x3/ol6oPqg1d/akwx1mKJOdnq/buz36Rd5ehbaynE9cvuRF2Jpds/dTVw9Riv47moURXUr0tXDg=="
+            }
+          ]
+        },
+        {
           "version": "1.4.2",
           "api": "2",
           "url": "https://github.com/Termix-SSH/Plugin-Snippets/releases/download/v1.4.2/snippets-1.4.2.tmxplug",
@@ -11665,11 +11738,11 @@
             "termix": ">=26.11.2-0"
           },
           "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-Snippets/releases/tag/v1.4.2",
-          "notes": "### Fixed\n\n- Leave closed terminal tabs out of the Run in picker",
           "provenance": {
             "url": "https://github.com/Termix-SSH/Plugin-Snippets/releases/download/v1.4.2/snippets-1.4.2.tmxplug.sigstore.json"
           },
           "publishedAt": "2026-12-01T23:30:02.000Z",
+          "notes": "### Fixed\n\n- Leave closed terminal tabs out of the Run in picker",
           "signatures": [
             {
               "keyId": "a7b173b2ec703171",
@@ -15647,6 +15720,49 @@
       ],
       "gated": [
         {
+          "version": "1.4.1",
+          "api": "2",
+          "url": "https://github.com/Termix-SSH/Plugin-Wake-On-LAN/releases/download/v1.4.1/wake-on-lan-1.4.1.tmxplug",
+          "sha256": "7e88878f6fdff923e6a8f09d0686db3229e7fc806765177b404f1a0b4e1efc4b",
+          "signature": "UG2Fu3T4f4wb6NgroaA5ma42TpJO1/2y5xrKzzaIHJps5L7y6JS1mSLMlMmbmAf5pPR69biERZ3+1Zn+mlpIBw==",
+          "size": 344722,
+          "capabilities": [
+            "credentials:use",
+            "db:own",
+            "hosts:read",
+            "hosts:write",
+            "kv:own",
+            "network:broadcast",
+            "network:outbound",
+            "network:probe",
+            "network:serve",
+            "network:sockets",
+            "notify:send",
+            "operations:provide",
+            "process:spawn",
+            "secrets:own",
+            "ssh:connect",
+            "ui:surface",
+            "users:impersonate"
+          ],
+          "engine": {
+            "api": "^2.0.0",
+            "termix": ">=26.11.2-0"
+          },
+          "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-Wake-On-LAN/releases/tag/v1.4.1",
+          "notes": "### Fixed\n\n- The Power tab saves the selected list or grid view",
+          "provenance": {
+            "url": "https://github.com/Termix-SSH/Plugin-Wake-On-LAN/releases/download/v1.4.1/wake-on-lan-1.4.1.tmxplug.sigstore.json"
+          },
+          "publishedAt": "2026-12-11T10:44:24.000Z",
+          "signatures": [
+            {
+              "keyId": "a7b173b2ec703171",
+              "sig": "4T5NspKed0ewo4RFtJpTxHOu7WfBWUJc5Hlg6UNojfCLzk4teoU5fLnqVckAc2z4sybtkOeFs29q0kif9rrtAg=="
+            }
+          ]
+        },
+        {
           "version": "1.4.0",
           "api": "2",
           "url": "https://github.com/Termix-SSH/Plugin-Wake-On-LAN/releases/download/v1.4.0/wake-on-lan-1.4.0.tmxplug",
@@ -15677,11 +15793,11 @@
             "termix": ">=26.11.2-0"
           },
           "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-Wake-On-LAN/releases/tag/v1.4.0",
-          "notes": "### Added\n\n- Remove a device from Power while keeping its Termix host",
           "provenance": {
             "url": "https://github.com/Termix-SSH/Plugin-Wake-On-LAN/releases/download/v1.4.0/wake-on-lan-1.4.0.tmxplug.sigstore.json"
           },
           "publishedAt": "2026-12-01T23:34:02.000Z",
+          "notes": "### Added\n\n- Remove a device from Power while keeping its Termix host",
           "signatures": [
             {
               "keyId": "a7b173b2ec703171",

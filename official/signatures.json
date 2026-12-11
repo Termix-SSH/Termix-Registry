@@ -1835,6 +1835,15 @@
       }
     ]
   },
+  "operations-center@1.2.1": {
+    "sha256": "0aae1fd6066895443d68cabaa485bd973379d5b5e8d458d0f8e5fec7a3db6c01",
+    "signatures": [
+      {
+        "keyId": "a7b173b2ec703171",
+        "sig": "e28/gOMygTJxK0+MBjTtR+OQLEdifguimE9uGTXtauNHKDtPDBmtkBVOIBu5HT99bTGyDjG01GyImqJN5AMfDA=="
+      }
+    ]
+  },
   "opkssh@1.0.0": {
     "sha256": "91cc1575aa1ff84632e0b6a4da68df3a7df4b8e18431b9c0378d314b886ed55d",
     "signatures": [
@@ -2768,6 +2777,15 @@
       {
         "keyId": "a7b173b2ec703171",
         "sig": "BIE3X1qKMcsJ25NKAaEVI/WrSBHjph5ScqA3LSAIJO1EzOrjFH45Z2gcVheJkmtrZQtgLkesUJstRQSugU6EBA=="
+      }
+    ]
+  },
+  "snippets@1.4.3": {
+    "sha256": "993ac02e94bf82ad08c6517fe1e6218c772d71a1edfae62f1457005264a20f95",
+    "signatures": [
+      {
+        "keyId": "a7b173b2ec703171",
+        "sig": "CO7c4UIdWf0x3/ol6oPqg1d/akwx1mKJOdnq/buz36Rd5ehbaynE9cvuRF2Jpds/dTVw9Riv47moURXUr0tXDg=="
       }
     ]
   },
@@ -3713,6 +3731,15 @@
       {
         "keyId": "a7b173b2ec703171",
         "sig": "iYR5ngMsupLFpo+hq5KLQ2/XRQP3rBS3CuQB9dagV1cNJtvED3jdSyLBmXbJB7z5DZ4F8+tyJUD0Tt24k4Q1CQ=="
+      }
+    ]
+  },
+  "wake-on-lan@1.4.1": {
+    "sha256": "7e88878f6fdff923e6a8f09d0686db3229e7fc806765177b404f1a0b4e1efc4b",
+    "signatures": [
+      {
+        "keyId": "a7b173b2ec703171",
+        "sig": "4T5NspKed0ewo4RFtJpTxHOu7WfBWUJc5Hlg6UNojfCLzk4teoU5fLnqVckAc2z4sybtkOeFs29q0kif9rrtAg=="
       }
     ]
   },
