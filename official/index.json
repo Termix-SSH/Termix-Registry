@@ -23,7 +23,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-02T03:16:10.827Z",
+  "updatedAt": "2026-12-11T05:49:11.775Z",
   "plugins": [
     {
       "id": "acme-ssl",
@@ -534,6 +534,49 @@
       ],
       "gated": [
         {
+          "version": "1.4.6",
+          "api": "2",
+          "url": "https://github.com/Termix-SSH/Plugin-AI/releases/download/v1.4.6/ai-1.4.6.tmxplug",
+          "sha256": "2ea49aa090359d23444938993fa32f4591fb90dce51dfee9ec7a0a20dbc07009",
+          "signature": "vjZLcEbpi8E0frfypZweVnJdUnSzi+W6DxDGLfgan/JPC3hJSUfY14PCynOyQjBiyC8bAghHmZ193lk7cTlMDA==",
+          "size": 3761608,
+          "capabilities": [
+            "hosts:read",
+            "hosts:write",
+            "credentials:use",
+            "ssh:connect",
+            "db:own",
+            "secrets:own",
+            "network:outbound",
+            "notify:send",
+            "network:serve",
+            "ui:surface",
+            "users:impersonate",
+            "users:read",
+            "events:core",
+            "process:spawn",
+            "operations:invoke",
+            "network:sockets",
+            "files:own"
+          ],
+          "engine": {
+            "api": "^2.0.0",
+            "termix": ">=26.11.2-0"
+          },
+          "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-AI/releases/tag/v1.4.6",
+          "notes": "### Fixed\n\n- Exposure history cleanup runs when AI starts so daily restarts do not skip it",
+          "provenance": {
+            "url": "https://github.com/Termix-SSH/Plugin-AI/releases/download/v1.4.6/ai-1.4.6.tmxplug.sigstore.json"
+          },
+          "publishedAt": "2026-12-11T05:46:15.000Z",
+          "signatures": [
+            {
+              "keyId": "a7b173b2ec703171",
+              "sig": "xAizDR6VOE/mYilsxwxloH0wLXxln4r9gpt1iEVdZPqfEdv2HTz0RUxwENLsiqjtPSMUaS+8NBRgrQcM47cXCA=="
+            }
+          ]
+        },
+        {
           "version": "1.4.5",
           "api": "2",
           "url": "https://github.com/Termix-SSH/Plugin-AI/releases/download/v1.4.5/ai-1.4.5.tmxplug",
@@ -564,11 +607,11 @@
             "termix": ">=26.11.2-0"
           },
           "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-AI/releases/tag/v1.4.5",
-          "notes": "### Changed\n\n- The assistant's Termix CLI is 1.4.0\n\n### Fixed\n\n- Updated minimatch, glob and the plugin SDK for security advisories",
           "provenance": {
             "url": "https://github.com/Termix-SSH/Plugin-AI/releases/download/v1.4.5/ai-1.4.5.tmxplug.sigstore.json"
           },
           "publishedAt": "2026-12-02T03:13:37.000Z",
+          "notes": "### Changed\n\n- The assistant's Termix CLI is 1.4.0\n\n### Fixed\n\n- Updated minimatch, glob and the plugin SDK for security advisories",
           "signatures": [
             {
               "keyId": "a7b173b2ec703171",
@@ -1285,6 +1328,38 @@
       "versions": [],
       "gated": [
         {
+          "version": "1.2.1",
+          "api": "2",
+          "url": "https://github.com/Termix-SSH/Plugin-Audit-Tools/releases/download/v1.2.1/audit-tools-1.2.1.tmxplug",
+          "sha256": "dac096f28ff142e46e5cfd46524211df14c4720a73d2cdfa0338312ac963584c",
+          "signature": "4zX34ub0uo9Vj6d2juZda4FYrZCMoea9GRz9plYFcNfGAYXsjhs7Vrj0286ZUw05VGA+1Szv3Hr5rLZK/WaxAg==",
+          "size": 103565,
+          "capabilities": [
+            "audit:read",
+            "network:outbound",
+            "network:serve",
+            "kv:own",
+            "ui:surface",
+            "notify:send"
+          ],
+          "engine": {
+            "api": "^2.0.0",
+            "termix": ">=26.11.2-0"
+          },
+          "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-Audit-Tools/releases/tag/v1.2.1",
+          "notes": "### Fixed\n\n- The audit log check only loads for users with export access",
+          "provenance": {
+            "url": "https://github.com/Termix-SSH/Plugin-Audit-Tools/releases/download/v1.2.1/audit-tools-1.2.1.tmxplug.sigstore.json"
+          },
+          "publishedAt": "2026-12-11T05:46:17.000Z",
+          "signatures": [
+            {
+              "keyId": "a7b173b2ec703171",
+              "sig": "tC6BMvOSP+AHhqkESZQ6Qx/pu934+6bO9P0JrQNkwLDvu3CUX/OiiM4cyFVBfaNVDl0Mqt+uVqu+djlo3O3BDA=="
+            }
+          ]
+        },
+        {
           "version": "1.2.0",
           "api": "2",
           "url": "https://github.com/Termix-SSH/Plugin-Audit-Tools/releases/download/v1.2.0/audit-tools-1.2.0.tmxplug",
@@ -1304,11 +1379,11 @@
             "termix": ">=26.11.2-0"
           },
           "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-Audit-Tools/releases/tag/v1.2.0",
-          "notes": "### Added\n\n- Audit log check: see whether the audit log's hash chain holds, check it now, download its newest hash to keep somewhere else and paste it back later to compare\n- Forwarded entries and NDJSON and CSV exports carry each entry's chain hash, so your SIEM keeps its own copy of the head\n\n### Changed\n\n- Runs in its own process on Termix 26.11.2 and later, with no access to the server beyond what Termix allows it\n- Needs Termix 26.11.2 or newer\n- Its process stops when it has nothing to watch or run, and Termix starts it again when there is work, which saves memory on Termix 26.11.2 and later",
           "provenance": {
             "url": "https://github.com/Termix-SSH/Plugin-Audit-Tools/releases/download/v1.2.0/audit-tools-1.2.0.tmxplug.sigstore.json"
           },
           "publishedAt": "2026-11-18T07:02:12.000Z",
+          "notes": "### Added\n\n- Audit log check: see whether the audit log's hash chain holds, check it now, download its newest hash to keep somewhere else and paste it back later to compare\n- Forwarded entries and NDJSON and CSV exports carry each entry's chain hash, so your SIEM keeps its own copy of the head\n\n### Changed\n\n- Runs in its own process on Termix 26.11.2 and later, with no access to the server beyond what Termix allows it\n- Needs Termix 26.11.2 or newer\n- Its process stops when it has nothing to watch or run, and Termix starts it again when there is work, which saves memory on Termix 26.11.2 and later",
           "signatures": [
             {
               "keyId": "a7b173b2ec703171",
@@ -2028,6 +2103,37 @@
       "versions": [],
       "gated": [
         {
+          "version": "1.3.0",
+          "api": "2",
+          "url": "https://github.com/Termix-SSH/Plugin-Classic-Layout/releases/download/v1.3.0/classic-layout-1.3.0.tmxplug",
+          "sha256": "b81106744d14a28e28b4b39abd8dabfa892eef520249b24c654d77aa8725dfce",
+          "signature": "auCdZP4vxsll+4i7S6vgrGviZ7ZxFA/xsp5G8htPeJfxkAkocIMe3ZevLYT+iRIpeSzh+M6QlnXfeQO1hnlDCw==",
+          "size": 2413625,
+          "capabilities": [
+            "files:own",
+            "network:serve",
+            "settings:read-core",
+            "ui:layout",
+            "ui:surface"
+          ],
+          "engine": {
+            "api": "^2.6.0",
+            "termix": ">=26.11.2-0"
+          },
+          "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-Classic-Layout/releases/tag/v1.3.0",
+          "notes": "### Added\n\n- Tab Title Width setting: long tab titles end in an ellipsis at the chosen width and show in full on hover\n\n### Fixed\n\n- Right clicking a tab menu item closes the menu\n- Plugin apps, tabs and host actions with an icon Termix can't draw show the plugin icon instead of crashing the layout\n- Copy buttons work on servers opened over plain HTTP\n- Profile no longer asks for API keys for users who are not admins\n- Screen readers name the admin switches and the host editor's number and tag fields",
+          "provenance": {
+            "url": "https://github.com/Termix-SSH/Plugin-Classic-Layout/releases/download/v1.3.0/classic-layout-1.3.0.tmxplug.sigstore.json"
+          },
+          "publishedAt": "2026-12-11T05:46:19.000Z",
+          "signatures": [
+            {
+              "keyId": "a7b173b2ec703171",
+              "sig": "Tjfzc1EJ5chtKGaJgdODrU9MihnQwVcvGaCaNiy7LugBrWwtkQTb0MhZi5q8EdJ1FGIU0ZcTf744Fq0m5MLzBA=="
+            }
+          ]
+        },
+        {
           "version": "1.2.1",
           "api": "2",
           "url": "https://github.com/Termix-SSH/Plugin-Classic-Layout/releases/download/v1.2.1/classic-layout-1.2.1.tmxplug",
@@ -2046,11 +2152,11 @@
             "termix": ">=26.11.2-0"
           },
           "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-Classic-Layout/releases/tag/v1.2.1",
-          "notes": "### Added\n\n- Pick IPv4 or IPv6 for a host in the host editor\n- Host rows show the icon a plugin gives a host\n- Desktop app settings: a switch to keep logins of web pages after a restart, on desktop apps that support it\n\n### Changed\n\n- Group host click settings and label the desktop connection source\n- Desktop app settings: a switch to turn hardware acceleration off\n\n### Fixed\n\n- Searching a host or host defaults now finds plugin sections like Tmux Monitor by name\n- Drop a folder onto another folder to nest it, and find the drag toggle next to Sort\n- Hosts stopped pulsing as checking when host status checks are turned off\n- API keys made from your account or a user's page can now pick their access, instead of always being read only",
           "provenance": {
             "url": "https://github.com/Termix-SSH/Plugin-Classic-Layout/releases/download/v1.2.1/classic-layout-1.2.1.tmxplug.sigstore.json"
           },
           "publishedAt": "2026-12-01T23:36:30.000Z",
+          "notes": "### Added\n\n- Pick IPv4 or IPv6 for a host in the host editor\n- Host rows show the icon a plugin gives a host\n- Desktop app settings: a switch to keep logins of web pages after a restart, on desktop apps that support it\n\n### Changed\n\n- Group host click settings and label the desktop connection source\n- Desktop app settings: a switch to turn hardware acceleration off\n\n### Fixed\n\n- Searching a host or host defaults now finds plugin sections like Tmux Monitor by name\n- Drop a folder onto another folder to nest it, and find the drag toggle next to Sort\n- Hosts stopped pulsing as checking when host status checks are turned off\n- API keys made from your account or a user's page can now pick their access, instead of always being read only",
           "signatures": [
             {
               "keyId": "a7b173b2ec703171",

@@ -170,6 +170,15 @@
       }
     ]
   },
+  "ai@1.4.6": {
+    "sha256": "2ea49aa090359d23444938993fa32f4591fb90dce51dfee9ec7a0a20dbc07009",
+    "signatures": [
+      {
+        "keyId": "a7b173b2ec703171",
+        "sig": "xAizDR6VOE/mYilsxwxloH0wLXxln4r9gpt1iEVdZPqfEdv2HTz0RUxwENLsiqjtPSMUaS+8NBRgrQcM47cXCA=="
+      }
+    ]
+  },
   "alerts@1.0.0": {
     "sha256": "3fe008f9d2a32e2b7111399054a2264ea5cf5d71264cc31e85cdab3e909cc62f",
     "signatures": [
@@ -320,6 +329,15 @@
       {
         "keyId": "a7b173b2ec703171",
         "sig": "5o6ncqe2P28SqYDbjEWVbfcNic31IjB5/5vUOneJSLcvca4lu53n8K7x8c1LWjL9KnwA5v/2tvfGlxqvknwiBg=="
+      }
+    ]
+  },
+  "audit-tools@1.2.1": {
+    "sha256": "dac096f28ff142e46e5cfd46524211df14c4720a73d2cdfa0338312ac963584c",
+    "signatures": [
+      {
+        "keyId": "a7b173b2ec703171",
+        "sig": "tC6BMvOSP+AHhqkESZQ6Qx/pu934+6bO9P0JrQNkwLDvu3CUX/OiiM4cyFVBfaNVDl0Mqt+uVqu+djlo3O3BDA=="
       }
     ]
   },
@@ -527,6 +545,15 @@
       {
         "keyId": "a7b173b2ec703171",
         "sig": "KHs4xddK3UGtC2ujk9lvTEQ1UvEsDAlQ35arLbJF1a18XTrMmcBppqJ0BGC2QYVlFVln7kEHa3ZAObbeCHTyBg=="
+      }
+    ]
+  },
+  "classic-layout@1.3.0": {
+    "sha256": "b81106744d14a28e28b4b39abd8dabfa892eef520249b24c654d77aa8725dfce",
+    "signatures": [
+      {
+        "keyId": "a7b173b2ec703171",
+        "sig": "Tjfzc1EJ5chtKGaJgdODrU9MihnQwVcvGaCaNiy7LugBrWwtkQTb0MhZi5q8EdJ1FGIU0ZcTf744Fq0m5MLzBA=="
       }
     ]
   },
