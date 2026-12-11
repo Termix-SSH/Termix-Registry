@@ -23,7 +23,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-11T07:36:47.649Z",
+  "updatedAt": "2026-12-11T07:51:15.460Z",
   "plugins": [
     {
       "id": "acme-ssl",
@@ -8046,6 +8046,35 @@
       "versions": [],
       "gated": [
         {
+          "version": "1.1.0",
+          "api": "2",
+          "url": "https://github.com/Termix-SSH/Plugin-Original-Layout/releases/download/v1.1.0/original-layout-1.1.0.tmxplug",
+          "sha256": "3fbb0be5d2a3164609d08dc537b243a7bd165c703df64b8d9b7562307b6303b2",
+          "signature": "xD5piwrmZy7IzJRAfH038DGj9QUcAGAnUJ96kEiqt12+UIrd3MtwOv8KYcg5SAaRCypwoY4ZXSI9F6XlpZtqCA==",
+          "size": 2307279,
+          "capabilities": [
+            "ui:layout",
+            "ui:surface",
+            "ui:theme"
+          ],
+          "engine": {
+            "api": "^2.6.0",
+            "termix": ">=26.11.2-0"
+          },
+          "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-Original-Layout/releases/tag/v1.1.0",
+          "notes": "### Added\n\n- Tab Title Width setting: long tab titles end in an ellipsis at the chosen width and show in full on hover\n\n### Fixed\n\n- Right clicking a tab menu item closes the menu\n- Plugin apps, tabs and host actions with an icon Termix can't draw show the plugin icon instead of crashing the layout\n- Copy buttons work on servers opened over plain HTTP\n- Profile no longer asks for API keys for users who are not admins\n- Screen readers name the admin switches and the host editor's number and tag fields",
+          "provenance": {
+            "url": "https://github.com/Termix-SSH/Plugin-Original-Layout/releases/download/v1.1.0/original-layout-1.1.0.tmxplug.sigstore.json"
+          },
+          "publishedAt": "2026-12-11T07:48:44.000Z",
+          "signatures": [
+            {
+              "keyId": "a7b173b2ec703171",
+              "sig": "uQu+O8Raml4jtjtVr9y4/0ETCVdCLZvjBLEbWDFaSowNEUqjwWArxcZGymMyeJTzhAeEZs33NISrur6GWNKkDw=="
+            }
+          ]
+        },
+        {
           "version": "1.0.1",
           "api": "2",
           "url": "https://github.com/Termix-SSH/Plugin-Original-Layout/releases/download/v1.0.1/original-layout-1.0.1.tmxplug",
@@ -8062,11 +8091,11 @@
             "termix": ">=26.11.2-0"
           },
           "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-Original-Layout/releases/tag/v1.0.1",
-          "notes": "### Added\n\n- Pick IPv4 or IPv6 for a host in the host editor\n- Host rows show the icon a plugin gives a host\n- Desktop app settings: a switch to keep logins of web pages after a restart, on desktop apps that support it\n\n### Changed\n\n- Group host click settings and label the desktop connection source\n- Desktop app settings: a switch to turn hardware acceleration off\n\n### Fixed\n\n- Searching a host or host defaults now finds plugin sections like Tmux Monitor by name\n- Drop a folder onto another folder to nest it, and find the drag toggle next to Sort\n- Hosts stopped pulsing as checking when host status checks are turned off\n- API keys made from your account or a user's page can now pick their access, instead of always being read only",
           "provenance": {
             "url": "https://github.com/Termix-SSH/Plugin-Original-Layout/releases/download/v1.0.1/original-layout-1.0.1.tmxplug.sigstore.json"
           },
           "publishedAt": "2026-12-01T23:35:29.000Z",
+          "notes": "### Added\n\n- Pick IPv4 or IPv6 for a host in the host editor\n- Host rows show the icon a plugin gives a host\n- Desktop app settings: a switch to keep logins of web pages after a restart, on desktop apps that support it\n\n### Changed\n\n- Group host click settings and label the desktop connection source\n- Desktop app settings: a switch to turn hardware acceleration off\n\n### Fixed\n\n- Searching a host or host defaults now finds plugin sections like Tmux Monitor by name\n- Drop a folder onto another folder to nest it, and find the drag toggle next to Sort\n- Hosts stopped pulsing as checking when host status checks are turned off\n- API keys made from your account or a user's page can now pick their access, instead of always being read only",
           "signatures": [
             {
               "keyId": "a7b173b2ec703171",
