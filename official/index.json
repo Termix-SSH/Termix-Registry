@@ -23,7 +23,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-11T08:40:58.780Z",
+  "updatedAt": "2026-12-11T08:46:44.131Z",
   "plugins": [
     {
       "id": "acme-ssl",
@@ -9878,6 +9878,7 @@
       "category": "Access & Security",
       "repository": "https://github.com/Termix-SSH/Plugin-SCIM",
       "icon": "UserCog",
+      "video": "https://www.youtube.com/watch?v=k3doSRMrRQw",
       "features": [
         "SCIM 2.0 server for Entra ID, Okta, JumpCloud, OneLogin, Authentik and others",
         "Create, update, turn off and remove accounts from your identity provider",
@@ -9891,9 +9892,39 @@
         "permissions",
         "settings"
       ],
-      "video": "https://www.youtube.com/watch?v=k3doSRMrRQw",
       "versions": [],
       "gated": [
+        {
+          "version": "1.0.1",
+          "api": "2",
+          "url": "https://github.com/Termix-SSH/Plugin-SCIM/releases/download/v1.0.1/scim-1.0.1.tmxplug",
+          "sha256": "c0b4ba3a2682e6d218bb0c39498e0a329d46d188d0c30b3bf0831aa67bc1a4b5",
+          "signature": "13XQK2B0SC71hqfmzkMn3X51G+QQ+kmunuLgfIyZ8reXJR/E+JWdvlFK/9Zs/50LxmFWfnVGI2uwF/bkc5BeDg==",
+          "size": 195805,
+          "capabilities": [
+            "db:own",
+            "network:serve",
+            "ui:surface",
+            "users:read",
+            "users:write"
+          ],
+          "engine": {
+            "api": "^2.9.0",
+            "termix": ">=26.11.2-0"
+          },
+          "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-SCIM/releases/tag/v1.0.1",
+          "notes": "### Fixed\n\n- Copy buttons work on servers opened over plain HTTP",
+          "provenance": {
+            "url": "https://github.com/Termix-SSH/Plugin-SCIM/releases/download/v1.0.1/scim-1.0.1.tmxplug.sigstore.json"
+          },
+          "publishedAt": "2026-12-11T08:44:37.000Z",
+          "signatures": [
+            {
+              "keyId": "a7b173b2ec703171",
+              "sig": "LtihEH1QvtQIaX8go9CEZ1hSQWaYX5xR4zgNrtMSbBEcFShbIxoETa7qI3mMwOO4pzMoB/3qHzAOLIOiyrshDg=="
+            }
+          ]
+        },
         {
           "version": "1.0.0",
           "api": "2",
@@ -9913,11 +9944,11 @@
             "termix": ">=26.11.2-0"
           },
           "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-SCIM/releases/tag/v1.0.0",
-          "notes": "### Added\n\n- SCIM 2.0 server so an identity provider like Entra ID or Okta can create, update, turn off and remove Termix accounts\n- More than one identity provider, each with its own URL and token\n- Map pushed groups to Termix roles, plus default roles for every user\n- Optional mapping of a group to the admin role\n- Choose whether a deleted user is turned off or deleted\n- Optional take over of existing accounts with the same username or email, never admins\n- New accounts link to their SSO or LDAP sign in by email\n- Recent changes per connection on the settings page",
           "provenance": {
             "url": "https://github.com/Termix-SSH/Plugin-SCIM/releases/download/v1.0.0/scim-1.0.0.tmxplug.sigstore.json"
           },
           "publishedAt": "2026-11-18T07:40:40.000Z",
+          "notes": "### Added\n\n- SCIM 2.0 server so an identity provider like Entra ID or Okta can create, update, turn off and remove Termix accounts\n- More than one identity provider, each with its own URL and token\n- Map pushed groups to Termix roles, plus default roles for every user\n- Optional mapping of a group to the admin role\n- Choose whether a deleted user is turned off or deleted\n- Optional take over of existing accounts with the same username or email, never admins\n- New accounts link to their SSO or LDAP sign in by email\n- Recent changes per connection on the settings page",
           "signatures": [
             {
               "keyId": "a7b173b2ec703171",

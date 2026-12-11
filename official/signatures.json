@@ -2312,6 +2312,15 @@
       }
     ]
   },
+  "scim@1.0.1": {
+    "sha256": "c0b4ba3a2682e6d218bb0c39498e0a329d46d188d0c30b3bf0831aa67bc1a4b5",
+    "signatures": [
+      {
+        "keyId": "a7b173b2ec703171",
+        "sig": "LtihEH1QvtQIaX8go9CEZ1hSQWaYX5xR4zgNrtMSbBEcFShbIxoETa7qI3mMwOO4pzMoB/3qHzAOLIOiyrshDg=="
+      }
+    ]
+  },
   "secret-sources@1.0.0": {
     "sha256": "04e9cfca70ffafc41546ddf0f1f6411743a2e0e9835b26ad5c0b91ac11028485",
     "signatures": [
