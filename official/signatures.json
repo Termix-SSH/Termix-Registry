@@ -3149,6 +3149,15 @@
       }
     ]
   },
+  "tailscale@1.3.1": {
+    "sha256": "1465aaaede8c76ddc65c678ce0ecdc7e6c3d47e5f2ae72016b0cc7e9fc1e7548",
+    "signatures": [
+      {
+        "keyId": "a7b173b2ec703171",
+        "sig": "sqcbXyEyJk8+AUlDqATzI+QBIl8yuTP7/iqm67jvlmQHcewodUu9CPYU9Aq373068R98+p6TGDOgUmmvAO1QDQ=="
+      }
+    ]
+  },
   "telemetry@1.0.0": {
     "sha256": "b41210d638b93470891ab238e3d1180a0e0d0f0c697b1c2079156416dec05966",
     "signatures": [
@@ -3248,6 +3257,15 @@
       }
     ]
   },
+  "termix-identity@1.1.2": {
+    "sha256": "7e159a1d3a56cc00e61c0efd28e679038f0abe46fa88018580a5d56689c87827",
+    "signatures": [
+      {
+        "keyId": "a7b173b2ec703171",
+        "sig": "HDaRTHFSl5akU2eFt5WGUbH91Fw/0flcs9JvS6qDiQfpYSLHXWKb78yCu5MCkLeNg4yTaPMHKoZvPosWbptXDw=="
+      }
+    ]
+  },
   "tmux-monitor@1.0.0": {
     "sha256": "d453e0c5f1bf54160615d5df4e12eac0d97fea3c78c0aad5ebe8552e1f2de42c",
     "signatures": [
@@ -3326,6 +3344,15 @@
       {
         "keyId": "a7b173b2ec703171",
         "sig": "UD6Q1TUt2ImUEeUAxisUdF+lKO229TtfwJ900dTt7XzcIXVFUDMUtSq7DRpU+x+yg5GTMBtkVy+HXM4Vxq10Bw=="
+      }
+    ]
+  },
+  "tmux-monitor@1.3.2": {
+    "sha256": "9504d640575ec3046aeb60dc2d8cbe64b828469f6c347b29cdba135e91d214ba",
+    "signatures": [
+      {
+        "keyId": "a7b173b2ec703171",
+        "sig": "wJI4XCOMbmf2RzLX4kNtS/h085AkiTdUt+qaIBfFq+QEnzfaXcwtXBqsfWrPB40uxwO1bkUiQDPPzqyKhxMGBw=="
       }
     ]
   },

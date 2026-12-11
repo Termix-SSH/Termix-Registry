@@ -23,7 +23,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-11T08:53:30.518Z",
+  "updatedAt": "2026-12-11T09:34:33.563Z",
   "plugins": [
     {
       "id": "acme-ssl",
@@ -13302,6 +13302,42 @@
       ],
       "gated": [
         {
+          "version": "1.3.1",
+          "api": "2",
+          "url": "https://github.com/Termix-SSH/Plugin-Tailscale/releases/download/v1.3.1/tailscale-1.3.1.tmxplug",
+          "sha256": "1465aaaede8c76ddc65c678ce0ecdc7e6c3d47e5f2ae72016b0cc7e9fc1e7548",
+          "signature": "1NMMO3fSU9w+loIlcaZ9iV7juDhOIls2gMXbSMGku+UIAf62+Pbmvt+aRiGnCBlZMqMDxZkxGOR4lHX+luXwAQ==",
+          "size": 162097,
+          "capabilities": [
+            "hosts:read",
+            "network:outbound",
+            "network:serve",
+            "auth:provide",
+            "ssh:connect",
+            "credentials:use",
+            "credentials:read",
+            "ui:surface",
+            "notify:send",
+            "operations:provide"
+          ],
+          "engine": {
+            "api": "^2.0.0",
+            "termix": ">=26.11.2-0"
+          },
+          "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-Tailscale/releases/tag/v1.3.1",
+          "notes": "### Fixed\n\n- Copy buttons work on servers opened over plain HTTP\n- The devices refresh button has a screen reader label\n- The Tailscale panel only loads devices for users with device list access",
+          "provenance": {
+            "url": "https://github.com/Termix-SSH/Plugin-Tailscale/releases/download/v1.3.1/tailscale-1.3.1.tmxplug.sigstore.json"
+          },
+          "publishedAt": "2026-12-11T09:31:21.000Z",
+          "signatures": [
+            {
+              "keyId": "a7b173b2ec703171",
+              "sig": "sqcbXyEyJk8+AUlDqATzI+QBIl8yuTP7/iqm67jvlmQHcewodUu9CPYU9Aq373068R98+p6TGDOgUmmvAO1QDQ=="
+            }
+          ]
+        },
+        {
           "version": "1.3.0",
           "api": "2",
           "url": "https://github.com/Termix-SSH/Plugin-Tailscale/releases/download/v1.3.0/tailscale-1.3.0.tmxplug",
@@ -13325,11 +13361,11 @@
             "termix": ">=26.11.2-0"
           },
           "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-Tailscale/releases/tag/v1.3.0",
-          "notes": "### Changed\n\n- Runs in its own process on Termix 26.11.2 and later, with no access to the server beyond what Termix allows it\n- Terminals load its approval prompt only for hosts that use it or go through a jump host, so they open faster and use less memory\n- Form fields use the same background as the rest of Termix",
           "provenance": {
             "url": "https://github.com/Termix-SSH/Plugin-Tailscale/releases/download/v1.3.0/tailscale-1.3.0.tmxplug.sigstore.json"
           },
           "publishedAt": "2026-11-18T06:28:53.000Z",
+          "notes": "### Changed\n\n- Runs in its own process on Termix 26.11.2 and later, with no access to the server beyond what Termix allows it\n- Terminals load its approval prompt only for hosts that use it or go through a jump host, so they open faster and use less memory\n- Form fields use the same background as the rest of Termix",
           "signatures": [
             {
               "keyId": "a7b173b2ec703171",
@@ -13718,6 +13754,38 @@
       ],
       "gated": [
         {
+          "version": "1.1.2",
+          "api": "2",
+          "url": "https://github.com/Termix-SSH/Plugin-Termix-Identity/releases/download/v1.1.2/termix-identity-1.1.2.tmxplug",
+          "sha256": "7e159a1d3a56cc00e61c0efd28e679038f0abe46fa88018580a5d56689c87827",
+          "signature": "1TyaCC5X3Ke3wvuTVSApqTD95tNn9eVddUckDLQlCgGH0altLIITf9aOnUHc9FYh7gT9S0OaQOV2sWZOONKoDQ==",
+          "size": 192233,
+          "capabilities": [
+            "db:own",
+            "secrets:own",
+            "network:serve",
+            "credentials:use",
+            "credentials:write",
+            "ui:surface"
+          ],
+          "engine": {
+            "api": "^2.6.0",
+            "termix": ">=26.11.2-0"
+          },
+          "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-Termix-Identity/releases/tag/v1.1.2",
+          "notes": "### Fixed\n\n- Copy buttons work on servers opened over plain HTTP",
+          "provenance": {
+            "url": "https://github.com/Termix-SSH/Plugin-Termix-Identity/releases/download/v1.1.2/termix-identity-1.1.2.tmxplug.sigstore.json"
+          },
+          "publishedAt": "2026-12-11T09:31:53.000Z",
+          "signatures": [
+            {
+              "keyId": "a7b173b2ec703171",
+              "sig": "HDaRTHFSl5akU2eFt5WGUbH91Fw/0flcs9JvS6qDiQfpYSLHXWKb78yCu5MCkLeNg4yTaPMHKoZvPosWbptXDw=="
+            }
+          ]
+        },
+        {
           "version": "1.1.1",
           "api": "2",
           "url": "https://github.com/Termix-SSH/Plugin-Termix-Identity/releases/download/v1.1.1/termix-identity-1.1.1.tmxplug",
@@ -13737,11 +13805,11 @@
             "termix": ">=26.11.2-0"
           },
           "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-Termix-Identity/releases/tag/v1.1.1",
-          "notes": "### Changed\n\n- Runs in its own process on Termix 26.11.2 and later, with no access to the server beyond what Termix allows it\n- The ID badge on published credentials is a plain value the credential list draws, with no frame per row (needs Termix 26.11.2)\n\n### Fixed\n\n- The public CA key link works without signing in",
           "provenance": {
             "url": "https://github.com/Termix-SSH/Plugin-Termix-Identity/releases/download/v1.1.1/termix-identity-1.1.1.tmxplug.sigstore.json"
           },
           "publishedAt": "2026-11-18T06:29:15.000Z",
+          "notes": "### Changed\n\n- Runs in its own process on Termix 26.11.2 and later, with no access to the server beyond what Termix allows it\n- The ID badge on published credentials is a plain value the credential list draws, with no frame per row (needs Termix 26.11.2)\n\n### Fixed\n\n- The public CA key link works without signing in",
           "signatures": [
             {
               "keyId": "a7b173b2ec703171",
@@ -13986,6 +14054,39 @@
       ],
       "gated": [
         {
+          "version": "1.3.2",
+          "api": "2",
+          "url": "https://github.com/Termix-SSH/Plugin-Tmux-Monitor/releases/download/v1.3.2/tmux-monitor-1.3.2.tmxplug",
+          "sha256": "9504d640575ec3046aeb60dc2d8cbe64b828469f6c347b29cdba135e91d214ba",
+          "signature": "e84Jl6XwWLX+rujxdXX1Z5IPbvAuhAIYpSgvCwgjdGu2R60ntIcqbsVTkeACvBXrB9yrsHgHzAHZOJmxS10wAw==",
+          "size": 333292,
+          "capabilities": [
+            "hosts:read",
+            "credentials:use",
+            "ssh:connect",
+            "db:own",
+            "network:serve",
+            "ui:surface",
+            "operations:provide"
+          ],
+          "engine": {
+            "api": "^2.7.0",
+            "termix": ">=26.11.2-0"
+          },
+          "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-Tmux-Monitor/releases/tag/v1.3.2",
+          "notes": "### Fixed\n\n- Attach and pane preview on a Windows host with psmux send a command PowerShell understands instead of a /bin/sh line",
+          "provenance": {
+            "url": "https://github.com/Termix-SSH/Plugin-Tmux-Monitor/releases/download/v1.3.2/tmux-monitor-1.3.2.tmxplug.sigstore.json"
+          },
+          "publishedAt": "2026-12-11T09:31:53.000Z",
+          "signatures": [
+            {
+              "keyId": "a7b173b2ec703171",
+              "sig": "wJI4XCOMbmf2RzLX4kNtS/h085AkiTdUt+qaIBfFq+QEnzfaXcwtXBqsfWrPB40uxwO1bkUiQDPPzqyKhxMGBw=="
+            }
+          ]
+        },
+        {
           "version": "1.3.1",
           "api": "2",
           "url": "https://github.com/Termix-SSH/Plugin-Tmux-Monitor/releases/download/v1.3.1/tmux-monitor-1.3.1.tmxplug",
@@ -14006,11 +14107,11 @@
             "termix": ">=26.11.2-0"
           },
           "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-Tmux-Monitor/releases/tag/v1.3.1",
-          "notes": "### Fixed\n\n- Tmux sessions are offered as version 2.0.0, so SSH Terminal 1.6.0 can tell a new Tmux Monitor from an old one that made Auto-Tmux open a plain shell",
           "provenance": {
             "url": "https://github.com/Termix-SSH/Plugin-Tmux-Monitor/releases/download/v1.3.1/tmux-monitor-1.3.1.tmxplug.sigstore.json"
           },
           "publishedAt": "2026-12-01T23:30:01.000Z",
+          "notes": "### Fixed\n\n- Tmux sessions are offered as version 2.0.0, so SSH Terminal 1.6.0 can tell a new Tmux Monitor from an old one that made Auto-Tmux open a plain shell",
           "signatures": [
             {
               "keyId": "a7b173b2ec703171",
