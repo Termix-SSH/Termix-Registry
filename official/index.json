@@ -23,7 +23,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-11T06:53:50.078Z",
+  "updatedAt": "2026-12-11T07:30:43.828Z",
   "plugins": [
     {
       "id": "acme-ssl",
@@ -5351,6 +5351,43 @@
       ],
       "gated": [
         {
+          "version": "1.6.1",
+          "api": "2",
+          "url": "https://github.com/Termix-SSH/Plugin-Host-Metrics/releases/download/v1.6.1/host-metrics-1.6.1.tmxplug",
+          "sha256": "d39911ceffb941e337c32ea953ae32c6c5ea262a049f4006bf4d9b44f7c7cd3c",
+          "signature": "njMAyDzZGjuNhGhPcA8+JL6i1Q1W1yQgbDhUoYh/t4mD8SbVc8kz7b+7bVOcN+1Kx2mwmb/5/pd3u8HLo2CNBA==",
+          "size": 929810,
+          "capabilities": [
+            "hosts:read",
+            "credentials:use",
+            "credentials:read",
+            "ssh:connect",
+            "db:own",
+            "network:serve",
+            "ui:surface",
+            "events:core",
+            "users:impersonate",
+            "notify:send",
+            "operations:provide"
+          ],
+          "engine": {
+            "api": "^2.7.0",
+            "termix": ">=26.12.0-0"
+          },
+          "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-Host-Metrics/releases/tag/v1.6.1",
+          "notes": "### Fixed\n\n- Refresh uptime and hardware details when reconnecting to a host\n- Show metrics right after you trust a new host's key in the terminal, instead of retrying until it gives up",
+          "provenance": {
+            "url": "https://github.com/Termix-SSH/Plugin-Host-Metrics/releases/download/v1.6.1/host-metrics-1.6.1.tmxplug.sigstore.json"
+          },
+          "publishedAt": "2026-12-11T07:26:08.000Z",
+          "signatures": [
+            {
+              "keyId": "a7b173b2ec703171",
+              "sig": "xC3SfbTNZvH4Ir8HUTmlTmaNiamfZcw6xU/FIVXszZHEXZcTD0XaoEFO1m/v2n33U2yEnRgpB9ZLKXaskvZOCg=="
+            }
+          ]
+        },
+        {
           "version": "1.6.0",
           "api": "2",
           "url": "https://github.com/Termix-SSH/Plugin-Host-Metrics/releases/download/v1.6.0/host-metrics-1.6.0.tmxplug",
@@ -5375,11 +5412,11 @@
             "termix": ">=26.12.0-0"
           },
           "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-Host-Metrics/releases/tag/v1.6.0",
-          "notes": "### Added\n\n- Use a 24-hour clock by default in charts and recent logins, with a 12-hour option\n\n### Fixed\n\n- No longer starts every 10 minutes on an idle server just to clean up\n- Live updates on a macOS host now back off instead of polling and starting new streams forever",
           "provenance": {
             "url": "https://github.com/Termix-SSH/Plugin-Host-Metrics/releases/download/v1.6.0/host-metrics-1.6.0.tmxplug.sigstore.json"
           },
           "publishedAt": "2026-12-01T23:34:17.000Z",
+          "notes": "### Added\n\n- Use a 24-hour clock by default in charts and recent logins, with a 12-hour option\n\n### Fixed\n\n- No longer starts every 10 minutes on an idle server just to clean up\n- Live updates on a macOS host now back off instead of polling and starting new streams forever",
           "signatures": [
             {
               "keyId": "a7b173b2ec703171",
@@ -6313,6 +6350,42 @@
       "versions": [],
       "gated": [
         {
+          "version": "1.2.1",
+          "api": "2",
+          "url": "https://github.com/Termix-SSH/Plugin-Kubernetes/releases/download/v1.2.1/kubernetes-1.2.1.tmxplug",
+          "sha256": "a3db25fdb3d4d8fa0ad578ff6f030779b96831a8ff7ca5a80e17206e67ef8f92",
+          "signature": "8emASG2vehsUbbMYTovKWMPsUTeADYgcn750DVqGjV+yW4D/3+2LDoTsHSzaI4nz4io4cjhVRpLo1zgBu25XAA==",
+          "size": 1342379,
+          "capabilities": [
+            "hosts:read",
+            "credentials:use",
+            "ssh:connect",
+            "network:serve",
+            "ui:surface",
+            "events:core",
+            "kv:own",
+            "notify:send",
+            "users:impersonate",
+            "operations:provide"
+          ],
+          "engine": {
+            "api": "^2.0.0",
+            "termix": ">=26.11.2-0"
+          },
+          "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-Kubernetes/releases/tag/v1.2.1",
+          "notes": "### Fixed\n\n- Copy buttons work on servers opened over plain HTTP",
+          "provenance": {
+            "url": "https://github.com/Termix-SSH/Plugin-Kubernetes/releases/download/v1.2.1/kubernetes-1.2.1.tmxplug.sigstore.json"
+          },
+          "publishedAt": "2026-12-11T07:26:07.000Z",
+          "signatures": [
+            {
+              "keyId": "a7b173b2ec703171",
+              "sig": "9MketQ7DNhPWMq+jYNk8rKAaK5hYNtFQB9VjZ+ggMdcAuMVuzF8qJ5Co8MQn+1biISArSTCbPtzMtk8zRt95Ag=="
+            }
+          ]
+        },
+        {
           "version": "1.2.0",
           "api": "2",
           "url": "https://github.com/Termix-SSH/Plugin-Kubernetes/releases/download/v1.2.0/kubernetes-1.2.0.tmxplug",
@@ -6336,11 +6409,11 @@
             "termix": ">=26.11.2-0"
           },
           "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-Kubernetes/releases/tag/v1.2.0",
-          "notes": "### Added\n\n- Custom resources: pick any CRD in the cluster to list its objects with their status, view and edit their YAML, and delete them\n- Port forwards: forward a pod, service or deployment port to the host from its row, see which forwards run, copy their address and stop them. Forwards keep running in the background on the host",
           "provenance": {
             "url": "https://github.com/Termix-SSH/Plugin-Kubernetes/releases/download/v1.2.0/kubernetes-1.2.0.tmxplug.sigstore.json"
           },
           "publishedAt": "2026-11-21T08:20:50.000Z",
+          "notes": "### Added\n\n- Custom resources: pick any CRD in the cluster to list its objects with their status, view and edit their YAML, and delete them\n- Port forwards: forward a pod, service or deployment port to the host from its row, see which forwards run, copy their address and stop them. Forwards keep running in the background on the host",
           "signatures": [
             {
               "keyId": "a7b173b2ec703171",

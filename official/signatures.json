@@ -1331,6 +1331,15 @@
       }
     ]
   },
+  "host-metrics@1.6.1": {
+    "sha256": "d39911ceffb941e337c32ea953ae32c6c5ea262a049f4006bf4d9b44f7c7cd3c",
+    "signatures": [
+      {
+        "keyId": "a7b173b2ec703171",
+        "sig": "xC3SfbTNZvH4Ir8HUTmlTmaNiamfZcw6xU/FIVXszZHEXZcTD0XaoEFO1m/v2n33U2yEnRgpB9ZLKXaskvZOCg=="
+      }
+    ]
+  },
   "host-status@1.0.0": {
     "sha256": "1ba62577dc7373a2a2787bab7efdb89b544a30a8003b1de91ce51f372fc4f170",
     "signatures": [
@@ -1517,6 +1526,15 @@
       {
         "keyId": "a7b173b2ec703171",
         "sig": "fp70KGjSb5noZHsGPY7/0HBSsB7T3KpIKGhBKphW59EZE1OVOGS6iAtc1n38vodxLNkSNbuBKJChDZNbZhn7Bg=="
+      }
+    ]
+  },
+  "kubernetes@1.2.1": {
+    "sha256": "a3db25fdb3d4d8fa0ad578ff6f030779b96831a8ff7ca5a80e17206e67ef8f92",
+    "signatures": [
+      {
+        "keyId": "a7b173b2ec703171",
+        "sig": "9MketQ7DNhPWMq+jYNk8rKAaK5hYNtFQB9VjZ+ggMdcAuMVuzF8qJ5Co8MQn+1biISArSTCbPtzMtk8zRt95Ag=="
       }
     ]
   },
