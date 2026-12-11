@@ -3545,6 +3545,15 @@
       }
     ]
   },
+  "uptime@1.0.2": {
+    "sha256": "81916a62627e8ce187e2df3bef61671811b6ded84e068305be46f684e17c0096",
+    "signatures": [
+      {
+        "keyId": "a7b173b2ec703171",
+        "sig": "PcnGS1fXWYES6ofOBsH7IjcHCncQ2qwmJFIDc6XTpdQW84O2gUx1fY9jLsMVqyzQqRwOq8KU43OazqiCgumaCw=="
+      }
+    ]
+  },
   "user-manager@1.0.0": {
     "sha256": "12da906980d2be7468a23ad7f8ef122c721ed025d7807eda565c57704084f46a",
     "signatures": [

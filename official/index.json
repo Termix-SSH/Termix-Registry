@@ -23,7 +23,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-11T09:40:33.770Z",
+  "updatedAt": "2026-12-11T09:46:55.359Z",
   "plugins": [
     {
       "id": "acme-ssl",
@@ -14930,6 +14930,49 @@
       "versions": [],
       "gated": [
         {
+          "version": "1.0.2",
+          "api": "2",
+          "url": "https://github.com/Termix-SSH/Plugin-Uptime/releases/download/v1.0.2/uptime-1.0.2.tmxplug",
+          "sha256": "81916a62627e8ce187e2df3bef61671811b6ded84e068305be46f684e17c0096",
+          "signature": "2A1tQ/Arue9ukRYspUcx9FkfEIlZsMhvRuq2gDMWA0xXBFKatDEvgCok7hAfDJooEHr45sczUxDT76BqwndNDA==",
+          "size": 494850,
+          "capabilities": [
+            "hosts:read",
+            "hosts:write",
+            "credentials:use",
+            "ssh:connect",
+            "network:serve",
+            "network:probe",
+            "process:spawn",
+            "db:own",
+            "db:core-refs",
+            "files:own",
+            "secrets:own",
+            "notify:send",
+            "users:impersonate",
+            "events:core",
+            "ui:surface",
+            "operations:provide",
+            "network:sockets"
+          ],
+          "engine": {
+            "api": "^2.0.0",
+            "termix": ">=26.11.2-0"
+          },
+          "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-Uptime/releases/tag/v1.0.2",
+          "notes": "### Fixed\n\n- Search and view controls fit on narrow screens",
+          "provenance": {
+            "url": "https://github.com/Termix-SSH/Plugin-Uptime/releases/download/v1.0.2/uptime-1.0.2.tmxplug.sigstore.json"
+          },
+          "publishedAt": "2026-12-11T09:44:34.000Z",
+          "signatures": [
+            {
+              "keyId": "a7b173b2ec703171",
+              "sig": "PcnGS1fXWYES6ofOBsH7IjcHCncQ2qwmJFIDc6XTpdQW84O2gUx1fY9jLsMVqyzQqRwOq8KU43OazqiCgumaCw=="
+            }
+          ]
+        },
+        {
           "version": "1.0.1",
           "api": "2",
           "url": "https://github.com/Termix-SSH/Plugin-Uptime/releases/download/v1.0.1/uptime-1.0.1.tmxplug",
@@ -14960,11 +15003,11 @@
             "termix": ">=26.11.2-0"
           },
           "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-Uptime/releases/tag/v1.0.1",
-          "notes": "### Changed\n\n- Runs in its own process on Termix 26.11.2 and later, with no access to the server beyond what Termix allows it\n- Its process stops when it has nothing to watch or run, and Termix starts it again when there is work, which saves memory on Termix 26.11.2 and later\n\n### Fixed\n\n- Refuses private addresses written in IPv4-compatible (`::10.0.0.1`) or NAT64 (`64:ff9b::10.0.0.1`) form\n- Monitor editor Test button now matches the Save button size",
           "provenance": {
             "url": "https://github.com/Termix-SSH/Plugin-Uptime/releases/download/v1.0.1/uptime-1.0.1.tmxplug.sigstore.json"
           },
           "publishedAt": "2026-11-18T06:29:12.000Z",
+          "notes": "### Changed\n\n- Runs in its own process on Termix 26.11.2 and later, with no access to the server beyond what Termix allows it\n- Its process stops when it has nothing to watch or run, and Termix starts it again when there is work, which saves memory on Termix 26.11.2 and later\n\n### Fixed\n\n- Refuses private addresses written in IPv4-compatible (`::10.0.0.1`) or NAT64 (`64:ff9b::10.0.0.1`) form\n- Monitor editor Test button now matches the Save button size",
           "signatures": [
             {
               "keyId": "a7b173b2ec703171",
