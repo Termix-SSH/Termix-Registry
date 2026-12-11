@@ -23,7 +23,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-11T09:46:55.359Z",
+  "updatedAt": "2026-12-11T10:40:47.698Z",
   "plugins": [
     {
       "id": "acme-ssl",
@@ -14515,6 +14515,45 @@
       ],
       "gated": [
         {
+          "version": "1.5.1",
+          "api": "2",
+          "url": "https://github.com/Termix-SSH/Plugin-Tunnels/releases/download/v1.5.1/tunnels-1.5.1.tmxplug",
+          "sha256": "60a3f99c219f86bbacf22552c4c10197ca63fd466eead40766df01cade011445",
+          "signature": "urAy08hFEywTdsqIhbmibkTDZlv0K4ukPhoH2eAgwDiUHY+X7Csyx6sgCpUA08CrrrtN0O7SUb4QD6NF/St/AA==",
+          "size": 618211,
+          "capabilities": [
+            "hosts:read",
+            "credentials:use",
+            "ssh:connect",
+            "db:own",
+            "network:serve",
+            "ui:surface",
+            "users:impersonate",
+            "db:core-refs",
+            "desktop:local",
+            "secrets:own",
+            "notify:send",
+            "operations:provide",
+            "network:sockets"
+          ],
+          "engine": {
+            "api": "^2.0.0",
+            "termix": ">=26.11.2-0"
+          },
+          "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-Tunnels/releases/tag/v1.5.1",
+          "notes": "### Fixed\n\n- Desktop app: client tunnels save again, and the ones saved before 26.12.0 show up again",
+          "provenance": {
+            "url": "https://github.com/Termix-SSH/Plugin-Tunnels/releases/download/v1.5.1/tunnels-1.5.1.tmxplug.sigstore.json"
+          },
+          "publishedAt": "2026-12-11T10:38:13.000Z",
+          "signatures": [
+            {
+              "keyId": "a7b173b2ec703171",
+              "sig": "CG8DEiPcgGVtf/qCzLAxaWRTcmtRuHaKPQ00OjbVQi9sDk8+ycppixJ7Pi99ZPIwHPHtPIG60wsh3gfcvlAACw=="
+            }
+          ]
+        },
+        {
           "version": "1.5.0",
           "api": "2",
           "url": "https://github.com/Termix-SSH/Plugin-Tunnels/releases/download/v1.5.0/tunnels-1.5.0.tmxplug",
@@ -14541,11 +14580,11 @@
             "termix": ">=26.11.2-0"
           },
           "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-Tunnels/releases/tag/v1.5.0",
-          "notes": "### Added\n\n- X11 apps: start a graphical program on a host, like xclock or virt-manager, and its windows open on an X server the admin sets, such as VcXsrv or XQuartz next to the desktop app\n\n### Fixed\n\n- Local and dynamic tunnels keep forwarding new connections instead of stopping about 30 seconds after they start",
           "provenance": {
             "url": "https://github.com/Termix-SSH/Plugin-Tunnels/releases/download/v1.5.0/tunnels-1.5.0.tmxplug.sigstore.json"
           },
           "publishedAt": "2026-11-21T09:54:41.000Z",
+          "notes": "### Added\n\n- X11 apps: start a graphical program on a host, like xclock or virt-manager, and its windows open on an X server the admin sets, such as VcXsrv or XQuartz next to the desktop app\n\n### Fixed\n\n- Local and dynamic tunnels keep forwarding new connections instead of stopping about 30 seconds after they start",
           "signatures": [
             {
               "keyId": "a7b173b2ec703171",

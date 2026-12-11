@@ -3509,6 +3509,15 @@
       }
     ]
   },
+  "tunnels@1.5.1": {
+    "sha256": "60a3f99c219f86bbacf22552c4c10197ca63fd466eead40766df01cade011445",
+    "signatures": [
+      {
+        "keyId": "a7b173b2ec703171",
+        "sig": "CG8DEiPcgGVtf/qCzLAxaWRTcmtRuHaKPQ00OjbVQi9sDk8+ycppixJ7Pi99ZPIwHPHtPIG60wsh3gfcvlAACw=="
+      }
+    ]
+  },
   "ups-manager@1.0.0": {
     "sha256": "b50ca4eaee3c9e060e2fed630d134c43694054d238364283d49ac7ecb23e559c",
     "signatures": [
