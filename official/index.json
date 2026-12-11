@@ -23,7 +23,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-11T06:15:30.214Z",
+  "updatedAt": "2026-12-11T06:28:18.423Z",
   "plugins": [
     {
       "id": "acme-ssl",
@@ -1912,6 +1912,42 @@
       "versions": [],
       "gated": [
         {
+          "version": "1.2.1",
+          "api": "2",
+          "url": "https://github.com/Termix-SSH/Plugin-Backups/releases/download/v1.2.1/backups-1.2.1.tmxplug",
+          "sha256": "3116aac18ecbc4270e8d06e20f121453f3da96ddf1d89ab7888b99a0984deaa4",
+          "signature": "WkgzQ88EDF5oxYhouZtVOGPwMJvDjIFFuBkKd6npA8lYh+TUaScOIYV0O3nqclaC4F51lE7YeLHJ4Y5qEj2oCQ==",
+          "size": 681426,
+          "capabilities": [
+            "hosts:read",
+            "credentials:use",
+            "ssh:connect",
+            "network:serve",
+            "db:own",
+            "secrets:own",
+            "notify:send",
+            "users:impersonate",
+            "ui:surface",
+            "operations:provide"
+          ],
+          "engine": {
+            "api": "^2.0.0",
+            "termix": ">=26.11.2-0"
+          },
+          "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-Backups/releases/tag/v1.2.1",
+          "notes": "### Fixed\n\n- Copy buttons work on servers opened over plain HTTP",
+          "provenance": {
+            "url": "https://github.com/Termix-SSH/Plugin-Backups/releases/download/v1.2.1/backups-1.2.1.tmxplug.sigstore.json"
+          },
+          "publishedAt": "2026-12-11T06:26:03.000Z",
+          "signatures": [
+            {
+              "keyId": "a7b173b2ec703171",
+              "sig": "mDwKqrDT1VC3Qj2C26C31NS/2L56qpC5r+dfvDRp58Z4s3/kVMwnOqsj5p1fdt1PeXkue7CRndMSsTyWoxZBDQ=="
+            }
+          ]
+        },
+        {
           "version": "1.2.0",
           "api": "2",
           "url": "https://github.com/Termix-SSH/Plugin-Backups/releases/download/v1.2.0/backups-1.2.0.tmxplug",
@@ -1935,11 +1971,11 @@
             "termix": ">=26.11.2-0"
           },
           "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-Backups/releases/tag/v1.2.0",
-          "notes": "### Added\n\n- MongoDB, Redis and SQL Server backups, next to MySQL, PostgreSQL and SQLite. Pick a saved login from the Databases plugin or type one in\n- Browse all snapshots of a repository, also ones Termix did not make, and restore or download from them on any host you can edit\n- Mirrors: a job can copy each backup to up to 5 more repositories right after it is saved, with the same keep rules\n- Per job alert choices: alert on warnings, alert on every good backup, and which of your alert channels get the job's alerts\n- Retries: a failed backup can be tried again up to 10 times with a wait between tries, and the failure alert waits for the last try\n- Run restic on another host: Termix copies the job's files to it over SSH, so the job's host needs no restic and no access to the repository. Restores onto hosts without restic go the same way\n\n### Fixed\n\n- The plugin no longer lists the homepage widget twice in its features",
           "provenance": {
             "url": "https://github.com/Termix-SSH/Plugin-Backups/releases/download/v1.2.0/backups-1.2.0.tmxplug.sigstore.json"
           },
           "publishedAt": "2026-11-21T08:11:30.000Z",
+          "notes": "### Added\n\n- MongoDB, Redis and SQL Server backups, next to MySQL, PostgreSQL and SQLite. Pick a saved login from the Databases plugin or type one in\n- Browse all snapshots of a repository, also ones Termix did not make, and restore or download from them on any host you can edit\n- Mirrors: a job can copy each backup to up to 5 more repositories right after it is saved, with the same keep rules\n- Per job alert choices: alert on warnings, alert on every good backup, and which of your alert channels get the job's alerts\n- Retries: a failed backup can be tried again up to 10 times with a wait between tries, and the failure alert waits for the last try\n- Run restic on another host: Termix copies the job's files to it over SSH, so the job's host needs no restic and no access to the repository. Restores onto hosts without restic go the same way\n\n### Fixed\n\n- The plugin no longer lists the homepage widget twice in its features",
           "signatures": [
             {
               "keyId": "a7b173b2ec703171",
@@ -4818,6 +4854,38 @@
       ],
       "gated": [
         {
+          "version": "1.2.4",
+          "api": "2",
+          "url": "https://github.com/Termix-SSH/Plugin-Homepage/releases/download/v1.2.4/homepage-1.2.4.tmxplug",
+          "sha256": "58a326200b30aafc8bd2bea723b8cd7fa2eebb94289be3a1461143124e26221d",
+          "signature": "lebzJQDpKyuf9uQkPRO1cY0p1GHcLuMaV6e5koLCid6oSoEMVDEnYC3IrbGuaDxDQb6DJVGIz0XFPzy78bMwCA==",
+          "size": 427599,
+          "capabilities": [
+            "db:own",
+            "desktop:window",
+            "hosts:activity-provide",
+            "network:serve",
+            "network:outbound",
+            "ui:surface"
+          ],
+          "engine": {
+            "api": "^2.7.0",
+            "termix": ">=26.11.2-0"
+          },
+          "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-Homepage/releases/tag/v1.2.4",
+          "notes": "### Fixed\n\n- Copy buttons work on servers opened over plain HTTP",
+          "provenance": {
+            "url": "https://github.com/Termix-SSH/Plugin-Homepage/releases/download/v1.2.4/homepage-1.2.4.tmxplug.sigstore.json"
+          },
+          "publishedAt": "2026-12-11T06:25:59.000Z",
+          "signatures": [
+            {
+              "keyId": "a7b173b2ec703171",
+              "sig": "V7CeFuM9djVPVpMw5XWjnFEDhd5dffYM760T7XDzt7o0s1st8twUVD2VFoDTbyy9rZzrgEGp1SsElatuMsCcAw=="
+            }
+          ]
+        },
+        {
           "version": "1.2.3",
           "api": "2",
           "url": "https://github.com/Termix-SSH/Plugin-Homepage/releases/download/v1.2.3/homepage-1.2.3.tmxplug",
@@ -4837,11 +4905,11 @@
             "termix": ">=26.11.2-0"
           },
           "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-Homepage/releases/tag/v1.2.3",
-          "notes": "### Fixed\n\n- Keep the Customize controls visible above widget content",
           "provenance": {
             "url": "https://github.com/Termix-SSH/Plugin-Homepage/releases/download/v1.2.3/homepage-1.2.3.tmxplug.sigstore.json"
           },
           "publishedAt": "2026-12-01T23:29:30.000Z",
+          "notes": "### Fixed\n\n- Keep the Customize controls visible above widget content",
           "signatures": [
             {
               "keyId": "a7b173b2ec703171",

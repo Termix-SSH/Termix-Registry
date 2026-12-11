@@ -458,6 +458,15 @@
       }
     ]
   },
+  "backups@1.2.1": {
+    "sha256": "3116aac18ecbc4270e8d06e20f121453f3da96ddf1d89ab7888b99a0984deaa4",
+    "signatures": [
+      {
+        "keyId": "a7b173b2ec703171",
+        "sig": "mDwKqrDT1VC3Qj2C26C31NS/2L56qpC5r+dfvDRp58Z4s3/kVMwnOqsj5p1fdt1PeXkue7CRndMSsTyWoxZBDQ=="
+      }
+    ]
+  },
   "certificates@1.0.0": {
     "sha256": "48604eee6f616816fe31a5b4407d10845feaca85eb370e5f00591951a9b6afea",
     "signatures": [
@@ -1166,6 +1175,15 @@
       {
         "keyId": "a7b173b2ec703171",
         "sig": "EJjWQcCRa0sIuouhQXK3J/1RwCA63hJ3M7zSMzFkVUIf1aKceaaoCHLUgAndbPZF7KM6rZNXEF37sg+zhQD4AA=="
+      }
+    ]
+  },
+  "homepage@1.2.4": {
+    "sha256": "58a326200b30aafc8bd2bea723b8cd7fa2eebb94289be3a1461143124e26221d",
+    "signatures": [
+      {
+        "keyId": "a7b173b2ec703171",
+        "sig": "V7CeFuM9djVPVpMw5XWjnFEDhd5dffYM760T7XDzt7o0s1st8twUVD2VFoDTbyy9rZzrgEGp1SsElatuMsCcAw=="
       }
     ]
   },
