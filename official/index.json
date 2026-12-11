@@ -23,7 +23,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-11T06:07:28.684Z",
+  "updatedAt": "2026-12-11T06:15:30.214Z",
   "plugins": [
     {
       "id": "acme-ssl",
@@ -3844,6 +3844,46 @@
       ],
       "gated": [
         {
+          "version": "1.5.0",
+          "api": "2",
+          "url": "https://github.com/Termix-SSH/Plugin-File-Manager/releases/download/v1.5.0/file-manager-1.5.0.tmxplug",
+          "sha256": "3d2523f38a985a2f741b87f2980e281fb445e05a815c25e32b9c838a49d81171",
+          "signature": "U0kzFLN0yBoUmIAIvK+IHomp1YGKLv+iGDXOP9mMRXyJHY7MG+cufqhfZSUgYJcSoZSnNfZmxiJ2WfiFRI5lDw==",
+          "size": 8927780,
+          "capabilities": [
+            "hosts:read",
+            "credentials:use",
+            "credentials:read",
+            "ssh:connect",
+            "db:own",
+            "network:serve",
+            "ui:surface",
+            "events:core",
+            "kv:own",
+            "files:own",
+            "users:impersonate",
+            "desktop:local",
+            "operations:provide",
+            "network:sockets"
+          ],
+          "engine": {
+            "api": "^2.7.0",
+            "termix": ">=26.11.3-0"
+          },
+          "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-File-Manager/releases/tag/v1.5.0",
+          "notes": "### Added\n\n- A setting to open the file editor maximized\n\n### Changed\n\n- A new files tab opens your login's home folder when the host has no default path. A default path of / saved by older versions counts as none, so those hosts open home too\n\n### Fixed\n\n- The files panel beside a terminal follows the terminal folder and syncs to it again, and its cd button types into the terminal. Following needs Termix 26.12.1\n- Open in external editor shows again in the desktop app. Picking a different editor is only offered where the app's file dialog is available; otherwise the file opens with its default app\n- Links to folders show as folders in the list and the folder tree, open under their own path, and the tree keeps following when you go deeper. A link to a file shows the size of that file\n- Folders can be downloaded in the browser and the files panel too, as a zip (or tar.gz when the host has no zip) made on the fly, so nothing is written on the server. A host with neither says so\n- A folder that can't be listed shows why in place of the files instead of looking empty, also on the first folder after connecting\n- Copies between hosts of big files no longer fail after about half a minute with \"This plugin call has no valid actor\"\n- Saving a file you can write but don't own no longer logs a permission error each time\n- Host activity for the file manager is recorded again after connecting\n- Rename notifications show the item type\n- File operations use the paths shown by SFTP on servers with a virtual home folder",
+          "provenance": {
+            "url": "https://github.com/Termix-SSH/Plugin-File-Manager/releases/download/v1.5.0/file-manager-1.5.0.tmxplug.sigstore.json"
+          },
+          "publishedAt": "2026-12-11T06:13:06.000Z",
+          "signatures": [
+            {
+              "keyId": "a7b173b2ec703171",
+              "sig": "WR2O1M13jZ2JWjE29eHhIhIgWSGN/k6jHTn87ElNvz46+i98LG0fpSGqiESoVOxx1eCrxd8bSxR5PvHGpOlNCw=="
+            }
+          ]
+        },
+        {
           "version": "1.4.0",
           "api": "2",
           "url": "https://github.com/Termix-SSH/Plugin-File-Manager/releases/download/v1.4.0/file-manager-1.4.0.tmxplug",
@@ -3871,11 +3911,11 @@
             "termix": ">=26.11.3-0"
           },
           "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-File-Manager/releases/tag/v1.4.0",
-          "notes": "### Added\n\n- Assistant and MCP actions to read and write text files on a host\n- A Properties window with file details and folder sizes\n\n### Changed\n\n- Downloads go straight from the server to your browser, so the save dialog shows at once and big files never have to fit in memory first. Needs Termix 26.12.0\n\n### Fixed\n\n- File Manager connections were missing from recent host activity\n- Copy to host and other transfers show their progress and errors again, instead of failing without a word\n- File uploads fall back to SSH when the host's SFTP server is missing and exits with code 127\n- Desktop app: download remote folders from the File Manager context menu, including nested files and empty folders\n- Archive creation explains missing tools and permission failures on the remote host",
           "provenance": {
             "url": "https://github.com/Termix-SSH/Plugin-File-Manager/releases/download/v1.4.0/file-manager-1.4.0.tmxplug.sigstore.json"
           },
           "publishedAt": "2026-12-01T23:35:56.000Z",
+          "notes": "### Added\n\n- Assistant and MCP actions to read and write text files on a host\n- A Properties window with file details and folder sizes\n\n### Changed\n\n- Downloads go straight from the server to your browser, so the save dialog shows at once and big files never have to fit in memory first. Needs Termix 26.12.0\n\n### Fixed\n\n- File Manager connections were missing from recent host activity\n- Copy to host and other transfers show their progress and errors again, instead of failing without a word\n- File uploads fall back to SSH when the host's SFTP server is missing and exits with code 127\n- Desktop app: download remote folders from the File Manager context menu, including nested files and empty folders\n- Archive creation explains missing tools and permission failures on the remote host",
           "signatures": [
             {
               "keyId": "a7b173b2ec703171",

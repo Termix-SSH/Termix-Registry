@@ -971,6 +971,15 @@
       }
     ]
   },
+  "file-manager@1.5.0": {
+    "sha256": "3d2523f38a985a2f741b87f2980e281fb445e05a815c25e32b9c838a49d81171",
+    "signatures": [
+      {
+        "keyId": "a7b173b2ec703171",
+        "sig": "WR2O1M13jZ2JWjE29eHhIhIgWSGN/k6jHTn87ElNvz46+i98LG0fpSGqiESoVOxx1eCrxd8bSxR5PvHGpOlNCw=="
+      }
+    ]
+  },
   "firewall@1.0.0": {
     "sha256": "7199701e7d8c8dd6341121d288fc9f86e7e7bf6d1d36a56baee29d069f7119bf",
     "signatures": [
