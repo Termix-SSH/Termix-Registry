@@ -1,0 +1,9 @@
+{
+  "$schema": "../../community-submission-schema.json",
+  "id": "doorman",
+  "repository": "https://github.com/panic-Patrick/termix-plugin-doorman",
+  "maintainers": ["panic-Patrick"],
+  "versions": [
+    { "version": "1.0.0", "sha256": "3538a09e45b20a47d2310f034de0014afe73853a29412976a2e0ba865591ecf9" }
+  ]
+}
