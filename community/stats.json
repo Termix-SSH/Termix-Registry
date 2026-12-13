@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-12T18:54:52.026Z",
+  "updatedAt": "2026-12-13T18:26:09.822Z",
   "plugins": {
     "adb": {
-      "downloads": 23,
+      "downloads": 25,
       "versions": {
         "1.2.3": {
-          "downloads": 19
+          "downloads": 21
         },
         "1.2.2": {
           "downloads": 1
@@ -19,10 +19,10 @@
       }
     },
     "authenticator": {
-      "downloads": 8,
+      "downloads": 9,
       "versions": {
         "1.0.0": {
-          "downloads": 8
+          "downloads": 9
         }
       }
     },
@@ -35,10 +35,10 @@
       }
     },
     "container-files": {
-      "downloads": 408,
+      "downloads": 409,
       "versions": {
         "1.1.0": {
-          "downloads": 96
+          "downloads": 97
         },
         "1.0.5": {
           "downloads": 134
@@ -156,10 +156,10 @@
       }
     },
     "host-icons": {
-      "downloads": 512,
+      "downloads": 515,
       "versions": {
         "0.7.0": {
-          "downloads": 55
+          "downloads": 58
         },
         "0.6.0": {
           "downloads": 270
@@ -204,13 +204,13 @@
       }
     },
     "netbird": {
-      "downloads": 223,
+      "downloads": 224,
       "versions": {
         "2.0.2": {
           "downloads": 6
         },
         "2.0.1": {
-          "downloads": 65
+          "downloads": 66
         },
         "2.0.0": {
           "downloads": 11
@@ -235,10 +235,10 @@
       }
     },
     "openbao-secrets": {
-      "downloads": 60,
+      "downloads": 61,
       "versions": {
         "1.0.7": {
-          "downloads": 9
+          "downloads": 10
         },
         "1.0.6": {
           "downloads": 12
@@ -261,10 +261,10 @@
       }
     },
     "pve-power": {
-      "downloads": 438,
+      "downloads": 439,
       "versions": {
         "0.8.3": {
-          "downloads": 69
+          "downloads": 70
         },
         "0.8.2": {
           "downloads": 88
@@ -293,13 +293,13 @@
       }
     },
     "runbooks": {
-      "downloads": 174,
+      "downloads": 176,
       "versions": {
         "1.4.19": {
           "downloads": 4
         },
         "1.4.18": {
-          "downloads": 11
+          "downloads": 13
         },
         "1.4.17": {
           "downloads": 6
