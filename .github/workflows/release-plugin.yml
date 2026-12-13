@@ -1,5 +1,10 @@
 name: Release Plugin
 
+# Official plugins are frozen since Termix 27.1.0 ("No longer maintained").
+# This only ships security fixes for the 26.12 line, for three months after
+# 27.1.0, so there are no betas. Each one is checked against the newest
+# v26.12 core tag.
+#
 # Releases official plugins. Run by hand from main with one plugin id or a
 # comma list. Each plugin releases from its only dev-X.Y.Z branch (or the
 # branch you name when releasing one plugin).
@@ -20,13 +25,12 @@ on:
         required: true
         type: string
       channel:
-        description: "Stable release or beta"
+        description: "Frozen plugins only get stable fixes"
         required: true
         default: stable
         type: choice
         options:
           - stable
-          - beta
       mode:
         description: "release or dry-run"
         required: true

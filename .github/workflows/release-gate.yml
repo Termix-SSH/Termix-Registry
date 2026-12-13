@@ -204,7 +204,7 @@ jobs:
 
       # A plugin API 1 release (a fix for cores before 26.11.2) runs against the
       # last core that still loads API 1 plugins, since newer cores refuse them.
-      - name: Newest core dev branch
+      - name: Core release to check against
         id: core
         if: ${{ inputs.kind == 'plugin' }}
         env:
@@ -216,10 +216,20 @@ jobs:
             echo "ref=$API1_CORE" >> "$GITHUB_OUTPUT"
             exit 0
           fi
-          # The 27 redesign is not a target for old plugins yet.
-          ref=$(git ls-remote --heads https://github.com/Termix-SSH/Termix 'refs/heads/dev-*' \
-            | sed 's|.*refs/heads/||' | awk -F'[-.]' '$2 + 0 < 27' | sort -V | tail -1)
-          echo "ref=${ref:-main}" >> "$GITHUB_OUTPUT"
+          # Official plugins are frozen on the 26.12 line, so they are checked
+          # against its newest release. Community plugins use the newest
+          # stable core release.
+          pattern='^v[0-9]+\.[0-9]+\.[0-9]+$'
+          case "$GITHUB_REPOSITORY" in
+            Termix-SSH/Plugin-*) pattern='^v26\.12\.[0-9]+$' ;;
+          esac
+          ref=$(git ls-remote --tags --refs https://github.com/Termix-SSH/Termix 'refs/tags/v*' \
+            | sed 's|.*refs/tags/||' | grep -E "$pattern" | sort -V | tail -1)
+          if [ -z "$ref" ]; then
+            echo "::error::no core release tag found"
+            exit 1
+          fi
+          echo "ref=$ref" >> "$GITHUB_OUTPUT"
 
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         if: ${{ inputs.kind == 'plugin' }}
@@ -391,7 +401,14 @@ jobs:
 
   # One result for callers to need.
   passed:
-    needs: [workflow-lint, supply-chain, ghsa-tests, authz, hostile, code-scanning, lab]
+    needs:
+      - workflow-lint
+      - supply-chain
+      - ghsa-tests
+      - authz
+      - hostile
+      - code-scanning
+      - lab
     if: ${{ always() }}
     runs-on: blacksmith-2vcpu-ubuntu-2404
     permissions: {}
