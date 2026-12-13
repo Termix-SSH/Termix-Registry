@@ -22,26 +22,22 @@
 
 This is the plugin registry for [Termix](https://github.com/Termix-SSH/Termix), self-hosted, plugin-based server management. It has two lists:
 
-- `official/index.json`: the official Termix plugins. Each is built from its own `Plugin-<Name>` repo and released and signed by this repo. Termix reads it to show the plugins you can install from the Plugins tab.
-- `community/index.json`: plugins made by anyone and reviewed by a person before they are listed. Admins turn it on in Termix under Plugins, Registries.
+- `community/index.json`: plugins made by anyone and checked by a person before they are listed. Admins turn it on in Termix on the Plugins page.
+- `official/index.json`: the old official plugins. Since Termix 27.1.0 the main features are built into Termix and the rest of the official plugins are no longer maintained. They stay listed and installable, and anyone can take one over as a community plugin.
 
-Want to build your own plugin? Start from the [plugin template](https://github.com/Termix-SSH/Termix-Plugin-Template). You can also host your own registry and add it to Termix by its URL. See [host your own registry](https://docs.termix.site/develop/registries#host-your-own-registry).
-
-<br />
-
-## Submit a plugin
-
-The community registry is open for submissions. Release your plugin with the template's Release workflow, then open a pull request that adds `community/plugins/<id>.json`. See [CONTRIBUTING.md](CONTRIBUTING.md) for the steps and what reviewers check.
+Want to build a plugin? Start from the [plugin template](https://github.com/Termix-SSH/Termix-Plugin-Template). You can also host your own registry and add it to Termix by its URL. See [host your own registry](https://docs.termix.site/develop/registries#host-your-own-registry).
 
 <br />
 
-## Releasing official plugins
+## Submit or take over a plugin
 
-Maintainers run the Release Plugin workflow here with one plugin id or a comma list. Each plugin is built from its only `dev-X.Y.Z` branch with no secrets, then a person approves the `release` environment and the run signs it, merges the branch into `main`, tags and releases it. The signing key and the CI App key live only in this repo's environments, so plugin repos hold no secrets.
+Release your plugin with the template's Release workflow, then open a pull request that adds `community/plugins/<id>.json`. To take over an old official plugin, fork it, keep its id and add `"adopts": "<id>"`. [CONTRIBUTING.md](CONTRIBUTING.md) has the steps, what reviewers check and what Termix promises plugin authors.
 
-Before anything is signed, the release gate (`release-gate.yml`) runs on the same commit: zizmor on the workflows, osv-scanner on the lockfile, every `GHSA-*.test.*` regression test (none may be skipped), the authorization matrix, and a check for new high or critical CodeQL alerts. If one fails, nothing is published. Core's Release uses the same gate.
+<br />
 
-Once published, the release is built again from its tag on a separate machine with no keys. The index lists it only when that rebuild gives the same file, byte for byte.
+## Old official plugins
+
+The official plugins are frozen. Security fixes for the 26.12 line still ship for three months after Termix 27.1.0, through the Release Plugin workflow here, and nothing else does. `official/lifecycle.json` says which ones are built into Termix and holds short notices, like a known problem. `official/adoptions.json` holds the signed hand offs to community developers.
 
 <br />
 

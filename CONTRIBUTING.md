@@ -1,25 +1,26 @@
 # Submitting a plugin
 
-This repo holds two plugin lists:
-
-- `official/`: the plugins made by the Termix team. Not open to submissions.
-- `community/`: plugins made by anyone, reviewed by a person before they are listed.
-
-Admins turn on the community registry in Termix under Plugins, Registries. Your plugin then shows in Browse with a Community badge.
+Anyone can list a plugin in the community registry. A person checks every version before it is listed. Admins turn on community plugins in Termix on the Plugins page, and your plugin then shows in Browse with a Community badge.
 
 The full guide is at [docs.termix.site/develop/community-registry](https://docs.termix.site/develop/community-registry).
+
+## What Termix promises you
+
+- Plugin screens run on a frozen plugin kit that ships inside Termix. Core can change its own look and code without breaking your screens.
+- `stable-api.json` in the SDK lists everything a plugin can rely on. Termix checks it on every change.
+- Nothing on that list is removed or changed without at least 6 months notice in that file, with the date and what to use instead. A security fix is the only exception.
 
 ## Before you submit
 
 - Your plugin is in a public GitHub repo with an open source license.
 - It was made from the [plugin template](https://github.com/Termix-SSH/Termix-Plugin-Template), or uses the same `.github/workflows/release.yml`.
 - `npm test`, `npm run typecheck`, `npm run validate` and `npm run build` pass.
-- The id in `manifest.json` is not used by an official plugin or another submission.
+- The id in `manifest.json` is not used by another plugin, unless you are taking an old official one over (see below).
 - `manifest.json` has a clear `name`, `description` and `author`, `repository` set to your repo, and a `docs` link or a README that explains how to use it.
 
 ## Submit
 
-1. Run the Release workflow in your plugin repo (stable or beta). It builds the `.tmxplug`, publishes it as a GitHub release and records where it was built (GitHub build provenance). No secrets are needed.
+1. Run the Release workflow in your plugin repo. It builds the `.tmxplug`, publishes it as a GitHub release and records where it was built. No secrets are needed.
 2. Open the workflow run. Its summary shows the version and the `sha256` of the file.
 3. Fork this repo and add `community/plugins/<id>.json`:
 
@@ -36,13 +37,27 @@ The full guide is at [docs.termix.site/develop/community-registry](https://docs.
    `maintainers` are the GitHub usernames allowed to send updates. You must be one of them.
 
 4. Open a pull request. The Check submission job downloads your release, checks the `sha256`, the manifest and the build provenance, and writes a summary for the reviewer.
-5. A maintainer reviews the source at your release tag. Once it is merged, your plugin is listed in `community/index.json` within a few minutes.
+5. A maintainer reviews the source at your release tag. Once it is merged, your plugin is listed within a few minutes.
 
 ## Updates
 
-Every version is reviewed. Release the new version, then open a PR that adds it to the top of `versions`. Only a listed maintainer can open it. The reviewer sees what changed since your last listed version, and any new capabilities.
+Release the new version, then open a PR that adds it to the top of `versions`. Only a listed maintainer can open it. The reviewer sees what changed since your last listed version and any new capabilities. A listed version can't be swapped for another file, so a fix always ships as a new version.
 
-A version that was listed can't be swapped for another file. Releases are immutable, so a fix always ships as a new version.
+## Taking over an old official plugin
+
+The official plugins are no longer maintained. You can take one over and keep its users:
+
+1. Fork its repo (`Termix-SSH/Plugin-<Name>`) and keep the id in `manifest.json`.
+2. Copy the template's `.github/workflows/release.yml` into your fork and release from it.
+3. Submit `community/plugins/<id>.json` as above, with the same id and `"adopts": "<id>"`. The first maintainer in the list is the one Termix shows.
+4. The check refuses it when the plugin is built into Termix now, someone already took it over, or `adopts` does not match the id. The reviewer also sees what changed since the last official release and any new capabilities.
+5. After the merge, a Termix maintainer approves the hand off and the official key signs it. Termix then shows "New maintainer: you" on that plugin with a Switch button. Nothing moves by itself: each admin decides.
+
+When an admin switches, Termix installs your version and keeps the plugin's tables, settings, stored data and permissions. Updates then come from you. Keep these rules:
+
+- Never edit or remove a migration the official plugin shipped. Add new ones after them.
+- Admins can switch back to the official copy only while your version has no migrations it lacks.
+- Your plugin is a community plugin, so it can't write tables that belong to core.
 
 ## What reviewers check
 
@@ -54,13 +69,13 @@ A version that was listed can't be swapped for another file. Releases are immuta
 - Secrets and credentials are only used for what the plugin is for, and never sent anywhere else.
 - The name and icon don't pretend to be an official plugin.
 
-Before a maintainer looks, the Termix bot runs an AI security review of each new version. It checks the release file hash, reads the full source at the release commit and the built bundle, compares the capabilities and network domains the code uses with what the manifest says, and posts a `Community plugin review` comment and check on the PR. A high-risk result fails the check. The AI review helps the maintainer, it does not replace the human review.
+Before a maintainer looks, the Termix bot runs an AI security review of each new version and posts a `Community plugin review` comment and check on the PR. A high-risk result fails the check. It helps the maintainer and does not replace the human review.
 
-A plugin can be removed from the registry if it breaks these rules later, stops working, or its repo goes away.
+A plugin can be removed or revoked if it breaks these rules later, stops working, or its repo goes away.
 
 ## Removing your plugin
 
-Open a PR that deletes `community/plugins/<id>.json`.
+Open a PR that deletes `community/plugins/<id>.json`. If you took over an official plugin, its hand off goes away too, and admins can switch back.
 
 ## Questions
 
