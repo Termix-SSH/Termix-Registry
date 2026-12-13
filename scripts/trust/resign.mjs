@@ -1,5 +1,5 @@
-// Gives every release a registry lists a chain signature from the tier's
-// online key, signed over the sha256 the index already holds (nothing is
+// Gives every release a registry lists (and every official hand off in
+// official/adoptions.json) a chain signature from the tier's online key, signed over the sha256 the index already holds (nothing is
 // downloaded). Servers then move their installed plugins over on their own.
 // Run after a new online key is certified, or to fill in older releases.
 //
@@ -19,6 +19,8 @@ import {
   storeSignature,
 } from "./index-chain.mjs";
 import { chainSign } from "./lib.mjs";
+import { signAdoptions } from "./adopt.mjs";
+import { loadAdoptions, saveAdoptions } from "../lifecycle.mjs";
 
 const ENV = {
   official: "TERMIX_PLUGIN_ONLINE_KEY",
@@ -63,6 +65,12 @@ export function resign(tier, privateKey, dir = path.join(root, tier)) {
     }
   });
   saveChainStore(dir, store);
+  // Hand offs to community developers carry the same official signature.
+  if (tier === "official") {
+    const adoptions = loadAdoptions(dir);
+    added += signAdoptions(adoptions, privateKey, certs);
+    saveAdoptions(dir, adoptions);
+  }
   return added;
 }
 

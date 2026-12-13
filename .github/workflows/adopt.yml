@@ -1,0 +1,104 @@
+name: Adopt plugin
+
+# Signs the hand off when a merged community submission takes over an old
+# official plugin ("adopts": "<id>"), and drops hand offs whose submission
+# is gone. The signing job needs the release environment, so a person
+# approves every new hand off. Sync then puts it on the official entry.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "community/plugins/**"
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: registry-sync
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+    outputs:
+      needed: ${{ steps.check.outputs.needed }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          persist-credentials: false
+
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version-file: ".nvmrc"
+
+      - run: npm ci --ignore-scripts
+
+      - name: Anything to sign
+        id: check
+        run: |
+          set +e
+          node scripts/trust/adopt.mjs --check
+          code=$?
+          set -e
+          if [ "$code" = 2 ]; then
+            echo "needed=true" >> "$GITHUB_OUTPUT"
+          elif [ "$code" != 0 ]; then
+            exit "$code"
+          fi
+
+  sign:
+    needs: check
+    if: needs.check.outputs.needed == 'true'
+    runs-on: ubuntu-24.04
+    environment: release
+    permissions:
+      contents: read
+      actions: write
+    steps:
+      - name: App token
+        id: app
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        with:
+          client-id: ${{ vars.CI_APP_CLIENT_ID }}
+          private-key: ${{ secrets.CI_APP_PRIVATE_KEY }}
+          owner: Termix-SSH
+          repositories: Termix-Registry
+          permission-contents: write
+
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          token: ${{ steps.app.outputs.token }}
+          persist-credentials: true
+
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version-file: ".nvmrc"
+
+      # No cache and no install scripts in a job that holds a signing key.
+      - run: npm ci --ignore-scripts
+
+      - name: Sign
+        env:
+          TERMIX_PLUGIN_ONLINE_KEY: ${{ secrets.TERMIX_PLUGIN_ONLINE_KEY }}
+        run: node scripts/trust/adopt.mjs
+
+      - name: Commit
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add official/adoptions.json
+          git commit -m "chore: sign plugin hand offs"
+          git pull --rebase origin main
+          git push
+          gh workflow run sync.yml --repo "$GITHUB_REPOSITORY" --ref main

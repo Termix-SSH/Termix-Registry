@@ -29,6 +29,7 @@ import {
   root,
   sha256,
 } from "./lib.mjs";
+import { adoptionProblem, loadAdoptions, loadLifecycle } from "./lifecycle.mjs";
 
 const REGISTRY_DIR = "community";
 const SIGNER_WORKFLOW =
@@ -153,9 +154,10 @@ function verifyProvenance(repo, buffer, name) {
   }
 }
 
-function officialIds() {
+/** The official index entry with this id, read from the base branch. */
+function officialEntry(id) {
   const index = parse(readAt(null, "official/index.json"));
-  return new Set((index?.plugins ?? []).map((plugin) => plugin.id));
+  return (index?.plugins ?? []).find((plugin) => plugin.id === id);
 }
 
 async function checkFile(file, problems, lines, rebuilds = []) {
@@ -194,7 +196,22 @@ async function checkFile(file, problems, lines, rebuilds = []) {
   if (base && base.repository !== head.repository) {
     lines.push("> [!WARNING]", "> This PR changes the repository.", "");
   }
-  if (officialIds().has(head.id)) fail(`${head.id} is an official plugin id`);
+  const official = officialEntry(head.id);
+  const takeover = adoptionProblem({
+    head,
+    base,
+    official,
+    lifecycle: loadLifecycle(),
+    adoptions: loadAdoptions(),
+  });
+  if (takeover) fail(takeover);
+  if (head.adopts && official) {
+    lines.push(
+      "> [!IMPORTANT]",
+      `> Takes over the official plugin ${head.id} from ${official.repository}. After merging, approve the Adopt plugin run so the official key signs the hand off.`,
+      "",
+    );
+  }
   for (const other of readSubmissions(path.join(root, REGISTRY_DIR))) {
     if (other.submission.id === head.id && path.basename(other.file) !== name) {
       fail(`${head.id} is already submitted in ${path.basename(other.file)}`);
@@ -221,6 +238,10 @@ async function checkFile(file, problems, lines, rebuilds = []) {
   const fresh = head.versions.filter((pin) => !basePins.has(pin.version));
   const previousPin = base?.versions?.[0] ?? null;
   let previousManifest = null;
+  if (!previousPin && head.adopts && official?.versions?.[0]) {
+    // A takeover is compared with the last official release.
+    previousManifest = { capabilities: official.versions[0].capabilities };
+  }
   if (previousPin && fresh.length > 0) {
     try {
       previousManifest = (await readVersion(repo, head.id, previousPin))
@@ -283,9 +304,12 @@ async function checkFile(file, problems, lines, rebuilds = []) {
       );
     }
 
+    const officialRepo = official ? githubRepo(official.repository) : null;
     const compare = previousPin
       ? `https://github.com/${repo}/compare/v${previousPin.version}...v${pin.version}`
-      : `https://github.com/${repo}/tree/v${pin.version}`;
+      : head.adopts && officialRepo && official.versions?.[0]
+        ? `https://github.com/${officialRepo}/compare/v${official.versions[0].version}...${repo.replace("/", ":")}:v${pin.version}`
+        : `https://github.com/${repo}/tree/v${pin.version}`;
     const capabilities = manifest.capabilities ?? [];
     const before = new Set(previousManifest?.capabilities ?? []);
     const shownCapabilities = capabilities.map((capability) =>
@@ -301,7 +325,7 @@ async function checkFile(file, problems, lines, rebuilds = []) {
       `- Description: ${manifest.description}`,
       `- Release: ${found.release.html_url}`,
       `- Tag commit: https://github.com/${repo}/commit/${found.commit}`,
-      `- ${previousPin ? `Changes since ${previousPin.version}` : "Source"}: ${compare}`,
+      `- ${previousPin ? `Changes since ${previousPin.version}` : head.adopts ? "Changes since the last official release" : "Source"}: ${compare}`,
       provenance.ok
         ? `- Built by: ${provenance.run ?? "the Termix release workflow"}${
             provenance.commit ? ` from ${provenance.commit}` : ""

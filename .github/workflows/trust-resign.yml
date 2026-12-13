@@ -74,6 +74,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add "$TIER/signatures.json"
+          if [ -f "$TIER/adoptions.json" ]; then git add "$TIER/adoptions.json"; fi
           git commit -m "chore: sign $TIER releases with the current key"
           git pull --rebase origin main
           git push

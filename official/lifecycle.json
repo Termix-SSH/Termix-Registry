@@ -1,0 +1,30 @@
+{
+  "builtIn": {
+    "27.1.0": [
+      "alerts",
+      "classic-layout",
+      "classic-themes",
+      "docker",
+      "file-manager",
+      "homepage",
+      "host-layout",
+      "host-metrics",
+      "host-status",
+      "import-export",
+      "original-layout",
+      "remote-desktop",
+      "simple-layout",
+      "snippets",
+      "ssh-terminal",
+      "sso",
+      "sync",
+      "telemetry",
+      "terminal-layout",
+      "totp",
+      "tunnels",
+      "wall-display",
+      "webauthn"
+    ]
+  },
+  "notices": {}
+}

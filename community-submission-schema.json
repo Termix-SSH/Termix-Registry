@@ -13,6 +13,12 @@
       "pattern": "^[a-z0-9][a-z0-9-]*$",
       "maxLength": 64
     },
+    "adopts": {
+      "description": "Takes over the official plugin with this id. Must be the same as id. The official plugin must be no longer maintained and not taken over yet.",
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$",
+      "maxLength": 64
+    },
     "repository": {
       "description": "The public GitHub repo the plugin is built and released from.",
       "type": "string",

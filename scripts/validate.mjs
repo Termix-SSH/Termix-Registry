@@ -10,7 +10,10 @@
  * - reviewed registries (a plugins/ folder): every submission matches
  *   community-submission-schema.json, and every listed version is one a
  *   submission pins
- * - no plugin id is in two registries
+ * - no plugin id is in two registries, except an official plugin a
+ *   community developer took over (adoptedBy names that registry and repo)
+ * - official entries carry the status, notice and signed hand off
+ *   scripts/lifecycle.mjs gives them
  * - publicKey, when set, is the key in keys/<registry>.pub
  *
  * - certs, when set, are the root signed certificates in trust/<registry>/
@@ -39,6 +42,13 @@ import {
   root,
 } from "./lib.mjs";
 import { indexCerts, releaseSigned } from "./trust/index-chain.mjs";
+import {
+  adoptedInto,
+  adoptingSubmissions,
+  applyLifecycle,
+  loadAdoptions,
+  loadLifecycle,
+} from "./lifecycle.mjs";
 
 const offline = process.argv.includes("--offline");
 
@@ -169,8 +179,24 @@ async function main() {
       owners.set(plugin.id, [...list, path.relative(root, file)]);
     }
   }
-  const takenElsewhere = (id, rel) =>
-    (owners.get(id) ?? []).find((other) => other !== rel);
+  // Official entries a community developer took over, by id.
+  const adopted = new Map();
+  for (const file of indexes) {
+    const index = JSON.parse(fs.readFileSync(file, "utf8"));
+    if (index.registry !== "official") continue;
+    for (const plugin of index.plugins ?? []) {
+      if (plugin.adoptedBy) adopted.set(plugin.id, plugin);
+    }
+  }
+  const registryOf = (rel) => rel.split(path.sep)[0];
+  const takenElsewhere = (id, rel, repository) =>
+    (owners.get(id) ?? []).find((other) => {
+      if (other === rel) return false;
+      const pair = [registryOf(rel), registryOf(other)];
+      if (!pair.includes("official")) return true;
+      const into = pair.find((name) => name !== "official");
+      return !adoptedInto(adopted.get(id), into, repository);
+    });
 
   for (const file of indexes) {
     const rel = path.relative(root, file);
@@ -188,7 +214,7 @@ async function main() {
       checkSubmissions(dir, index, problems);
     }
     for (const { file: sub, submission } of readSubmissions(dir)) {
-      const other = takenElsewhere(submission.id, rel);
+      const other = takenElsewhere(submission.id, rel, submission.repository);
       if (other) {
         problems.push(
           `${path.relative(root, sub)}: ${submission.id} is taken in ${other}`,
@@ -197,6 +223,14 @@ async function main() {
     }
     const keys = keysFor(allKeys, index.registry);
     const certs = indexCerts(index.registry);
+    const lifecycle = fs.existsSync(path.join(dir, "lifecycle.json"))
+      ? {
+          lifecycle: loadLifecycle(dir),
+          adoptions: loadAdoptions(dir),
+          submissions: adoptingSubmissions(),
+          certs,
+        }
+      : null;
     if (JSON.stringify(index.certs ?? []) !== JSON.stringify(certs)) {
       problems.push(
         `${rel}: certs are not the valid ones in trust/${index.registry}/`,
@@ -213,8 +247,24 @@ async function main() {
       if (ids.has(plugin.id))
         problems.push(`${rel}: ${plugin.id} is listed twice`);
       ids.add(plugin.id);
-      const other = takenElsewhere(plugin.id, rel);
+      const other = takenElsewhere(
+        plugin.id,
+        rel,
+        index.registry === "official"
+          ? plugin.adoptedBy?.repo
+          : plugin.repository,
+      );
       if (other) problems.push(`${rel}: ${plugin.id} is also in ${other}`);
+      if (lifecycle && index.registry === "official") {
+        const want = applyLifecycle(plugin, lifecycle);
+        for (const key of ["status", "builtInSince", "notice", "adoptedBy"]) {
+          if (JSON.stringify(want[key]) !== JSON.stringify(plugin[key])) {
+            problems.push(
+              `${rel}: ${plugin.id} ${key} is not what official/lifecycle.json and adoptions.json give, run npm run sync`,
+            );
+          }
+        }
+      }
 
       const prereleases = plugin.prereleases ?? [];
       const gated = plugin.gated ?? [];

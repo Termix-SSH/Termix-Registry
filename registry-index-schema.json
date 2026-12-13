@@ -93,6 +93,52 @@
           "format": "uri",
           "pattern": "^https://"
         },
+        "status": {
+          "description": "Official plugins only. built-in: Termix has it in core since builtInSince. unmaintained: frozen, still installable. Termix 26.12 and older ignore it.",
+          "enum": ["built-in", "unmaintained"]
+        },
+        "builtInSince": {
+          "description": "The Termix version that has this plugin built in.",
+          "type": "string",
+          "pattern": "^\\d+\\.\\d+\\.\\d+$"
+        },
+        "notice": {
+          "description": "A short message Termix shows on the plugin, like a known security problem.",
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        },
+        "adoptedBy": {
+          "description": "A community developer took this plugin over. Signed by the official online key over the claim (scripts/lifecycle.mjs adoptionDigest).",
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["registry", "repo", "developer", "signatures"],
+          "properties": {
+            "registry": { "const": "community" },
+            "repo": {
+              "type": "string",
+              "pattern": "^https://github\\.com/[A-Za-z0-9-]+/[A-Za-z0-9._-]+$"
+            },
+            "developer": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9](?:[A-Za-z0-9-]{0,38})$"
+            },
+            "signatures": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 4,
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": ["keyId", "sig"],
+                "properties": {
+                  "keyId": { "type": "string" },
+                  "sig": { "type": "string" }
+                }
+              }
+            }
+          }
+        },
         "versions": {
           "description": "Stable releases, newest first.",
           "type": "array",

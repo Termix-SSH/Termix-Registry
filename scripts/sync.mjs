@@ -33,6 +33,9 @@
  * Official plugins take their demo video link from the manifest on their
  * default branch, so a new video shows up without a release.
  *
+ * Official entries also get a status (built-in or unmaintained), a notice
+ * and a signed adoptedBy hand off, from scripts/lifecycle.mjs.
+ *
  * Chain signatures live in <registry>/signatures.json and are copied next to
  * each release, with the registry's certificates at the top of the index.
  *
@@ -77,6 +80,12 @@ import {
 } from "./trust/index-chain.mjs";
 import { LEGACY_UNTIL, chainSign } from "./trust/lib.mjs";
 import { isReproduced } from "./release/reproduce-check.mjs";
+import {
+  adoptingSubmissions,
+  applyLifecycle,
+  loadAdoptions,
+  loadLifecycle,
+} from "./lifecycle.mjs";
 
 const full = process.argv.includes("--full");
 
@@ -623,7 +632,18 @@ async function syncRegistry(dir, allKeys, problems) {
         store,
         problems,
       );
-  const plugins = found.map((plugin) => attachChain(plugin, store, certs));
+  let plugins = found.map((plugin) => attachChain(plugin, store, certs));
+  // Official entries say whether they are built in, no longer maintained or
+  // taken over by a community developer.
+  if (fs.existsSync(path.join(dir, "sources.json"))) {
+    const lifecycle = {
+      lifecycle: loadLifecycle(dir),
+      adoptions: loadAdoptions(dir),
+      submissions: adoptingSubmissions(),
+      certs,
+    };
+    plugins = plugins.map((plugin) => applyLifecycle(plugin, lifecycle));
+  }
   if (saveChainStore(dir, store)) {
     console.log(
       `${path.relative(root, path.join(dir, "signatures.json"))}: updated`,
