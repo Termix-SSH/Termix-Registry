@@ -10,3 +10,4 @@ community/index.json
 official/signatures.json
 community/signatures.json
 official/reproduced
+tests/compat/core-*.ts
