@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-13T18:26:09.822Z",
+  "updatedAt": "2026-12-14T19:59:46.437Z",
   "plugins": {
     "adb": {
-      "downloads": 25,
+      "downloads": 28,
       "versions": {
         "1.2.3": {
-          "downloads": 21
+          "downloads": 24
         },
         "1.2.2": {
           "downloads": 1
@@ -19,26 +19,26 @@
       }
     },
     "authenticator": {
-      "downloads": 9,
+      "downloads": 10,
       "versions": {
         "1.0.0": {
-          "downloads": 9
+          "downloads": 10
         }
       }
     },
     "command-editor": {
-      "downloads": 109,
+      "downloads": 111,
       "versions": {
         "1.0.0": {
-          "downloads": 109
+          "downloads": 111
         }
       }
     },
     "container-files": {
-      "downloads": 409,
+      "downloads": 416,
       "versions": {
         "1.1.0": {
-          "downloads": 97
+          "downloads": 104
         },
         "1.0.5": {
           "downloads": 134
@@ -119,10 +119,10 @@
       }
     },
     "herdr": {
-      "downloads": 154,
+      "downloads": 155,
       "versions": {
         "1.4.0": {
-          "downloads": 77
+          "downloads": 78
         },
         "1.1.0": {
           "downloads": 2
@@ -156,10 +156,10 @@
       }
     },
     "host-icons": {
-      "downloads": 515,
+      "downloads": 521,
       "versions": {
         "0.7.0": {
-          "downloads": 58
+          "downloads": 64
         },
         "0.6.0": {
           "downloads": 270
@@ -204,13 +204,13 @@
       }
     },
     "netbird": {
-      "downloads": 224,
+      "downloads": 225,
       "versions": {
         "2.0.2": {
           "downloads": 6
         },
         "2.0.1": {
-          "downloads": 66
+          "downloads": 67
         },
         "2.0.0": {
           "downloads": 11
@@ -261,10 +261,10 @@
       }
     },
     "pve-power": {
-      "downloads": 439,
+      "downloads": 440,
       "versions": {
         "0.8.3": {
-          "downloads": 70
+          "downloads": 71
         },
         "0.8.2": {
           "downloads": 88
