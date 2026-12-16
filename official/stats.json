@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-15T23:48:19.088Z",
+  "updatedAt": "2026-12-16T14:51:12.351Z",
   "plugins": {
     "acme-ssl": {
-      "downloads": 18821,
+      "downloads": 18918,
       "versions": {
         "1.2.1": {
-          "downloads": 4939
+          "downloads": 5035
         },
         "1.2.0": {
-          "downloads": 1723
+          "downloads": 1724
         },
         "1.1.0": {
           "downloads": 7193
@@ -25,16 +25,16 @@
       }
     },
     "ai": {
-      "downloads": 21467,
+      "downloads": 21581,
       "versions": {
         "1.4.6": {
-          "downloads": 832
+          "downloads": 943
         },
         "1.4.5": {
           "downloads": 1613
         },
         "1.4.4": {
-          "downloads": 2557
+          "downloads": 2558
         },
         "1.4.3": {
           "downloads": 15
@@ -49,7 +49,7 @@
           "downloads": 1977
         },
         "1.3.1": {
-          "downloads": 1689
+          "downloads": 1690
         },
         "1.3.0": {
           "downloads": 6540
@@ -67,18 +67,18 @@
           "downloads": 1168
         },
         "1.0.0": {
-          "downloads": 2524
+          "downloads": 2525
         }
       }
     },
     "alerts": {
-      "downloads": 18219,
+      "downloads": 18325,
       "versions": {
         "1.4.1": {
-          "downloads": 3313
+          "downloads": 3408
         },
         "1.4.0": {
-          "downloads": 2867
+          "downloads": 2877
         },
         "1.3.1": {
           "downloads": 1288
@@ -87,7 +87,7 @@
           "downloads": 2232
         },
         "1.2.0": {
-          "downloads": 2265
+          "downloads": 2266
         },
         "1.1.0": {
           "downloads": 1239
@@ -104,10 +104,10 @@
       }
     },
     "ansible": {
-      "downloads": 3315,
+      "downloads": 3369,
       "versions": {
         "1.1.1": {
-          "downloads": 1102
+          "downloads": 1156
         },
         "1.1.0": {
           "downloads": 1442
@@ -118,10 +118,10 @@
       }
     },
     "audit-tools": {
-      "downloads": 10754,
+      "downloads": 10823,
       "versions": {
         "1.2.1": {
-          "downloads": 563
+          "downloads": 632
         },
         "1.2.0": {
           "downloads": 3371
@@ -135,10 +135,10 @@
       }
     },
     "automations": {
-      "downloads": 20725,
+      "downloads": 20843,
       "versions": {
         "1.4.1": {
-          "downloads": 876
+          "downloads": 994
         },
         "1.4.0": {
           "downloads": 4114
@@ -170,13 +170,13 @@
       }
     },
     "backups": {
-      "downloads": 3460,
+      "downloads": 3517,
       "versions": {
         "1.2.1": {
-          "downloads": 264
+          "downloads": 320
         },
         "1.2.0": {
-          "downloads": 1881
+          "downloads": 1882
         },
         "1.1.0": {
           "downloads": 509
@@ -187,10 +187,10 @@
       }
     },
     "certificates": {
-      "downloads": 3229,
+      "downloads": 3282,
       "versions": {
         "1.1.0": {
-          "downloads": 2478
+          "downloads": 2531
         },
         "1.0.0": {
           "downloads": 751
@@ -198,16 +198,16 @@
       }
     },
     "classic-layout": {
-      "downloads": 14474,
+      "downloads": 14599,
       "versions": {
         "1.3.0": {
-          "downloads": 1269
+          "downloads": 1382
         },
         "1.2.1": {
-          "downloads": 2485
+          "downloads": 2486
         },
         "1.2.0": {
-          "downloads": 2872
+          "downloads": 2882
         },
         "1.1.3": {
           "downloads": 1287
@@ -219,7 +219,7 @@
           "downloads": 1430
         },
         "1.1.0": {
-          "downloads": 971
+          "downloads": 972
         },
         "1.0.2": {
           "downloads": 1201
@@ -233,27 +233,27 @@
       }
     },
     "classic-themes": {
-      "downloads": 12989,
+      "downloads": 13098,
       "versions": {
         "1.2.0": {
-          "downloads": 5800
+          "downloads": 5906
         },
         "1.1.0": {
-          "downloads": 1278
+          "downloads": 1279
         },
         "1.0.1": {
-          "downloads": 2603
+          "downloads": 2604
         },
         "1.0.0": {
-          "downloads": 3308
+          "downloads": 3309
         }
       }
     },
     "cloud-providers": {
-      "downloads": 3657,
+      "downloads": 3708,
       "versions": {
         "1.3.0": {
-          "downloads": 2563
+          "downloads": 2614
         },
         "1.2.0": {
           "downloads": 806
@@ -267,27 +267,27 @@
       }
     },
     "credential-tools": {
-      "downloads": 12806,
+      "downloads": 12931,
       "versions": {
         "1.3.0": {
-          "downloads": 1196
+          "downloads": 1310
         },
         "1.2.0": {
-          "downloads": 5976
+          "downloads": 5986
         },
         "1.1.0": {
           "downloads": 2227
         },
         "1.0.0": {
-          "downloads": 3407
+          "downloads": 3408
         }
       }
     },
     "cron": {
-      "downloads": 3471,
+      "downloads": 3527,
       "versions": {
         "1.1.0": {
-          "downloads": 2664
+          "downloads": 2720
         },
         "1.0.0": {
           "downloads": 807
@@ -295,10 +295,10 @@
       }
     },
     "databases": {
-      "downloads": 4406,
+      "downloads": 4463,
       "versions": {
         "1.4.0": {
-          "downloads": 2345
+          "downloads": 2402
         },
         "1.3.0": {
           "downloads": 567
@@ -318,10 +318,10 @@
       }
     },
     "dns": {
-      "downloads": 3323,
+      "downloads": 3378,
       "versions": {
         "1.1.0": {
-          "downloads": 2529
+          "downloads": 2584
         },
         "1.0.0": {
           "downloads": 794
@@ -329,13 +329,13 @@
       }
     },
     "docker": {
-      "downloads": 18412,
+      "downloads": 18534,
       "versions": {
         "1.5.0": {
-          "downloads": 1189
+          "downloads": 1301
         },
         "1.4.0": {
-          "downloads": 5059
+          "downloads": 5068
         },
         "1.3.1": {
           "downloads": 1289
@@ -347,7 +347,7 @@
           "downloads": 1233
         },
         "1.2.2": {
-          "downloads": 823
+          "downloads": 824
         },
         "1.2.1": {
           "downloads": 1197
@@ -370,16 +370,16 @@
       }
     },
     "file-manager": {
-      "downloads": 18412,
+      "downloads": 18535,
       "versions": {
         "1.5.0": {
-          "downloads": 1206
+          "downloads": 1318
         },
         "1.4.0": {
           "downloads": 2487
         },
         "1.3.0": {
-          "downloads": 2568
+          "downloads": 2578
         },
         "1.2.2": {
           "downloads": 1322
@@ -394,7 +394,7 @@
           "downloads": 1419
         },
         "1.1.2": {
-          "downloads": 959
+          "downloads": 960
         },
         "1.1.1": {
           "downloads": 1163
@@ -417,10 +417,10 @@
       }
     },
     "firewall": {
-      "downloads": 3543,
+      "downloads": 3601,
       "versions": {
         "1.2.0": {
-          "downloads": 2202
+          "downloads": 2260
         },
         "1.1.0": {
           "downloads": 528
@@ -431,10 +431,10 @@
       }
     },
     "fleets": {
-      "downloads": 20522,
+      "downloads": 20627,
       "versions": {
         "1.3.1": {
-          "downloads": 2718
+          "downloads": 2821
         },
         "1.3.0": {
           "downloads": 2163
@@ -446,7 +446,7 @@
           "downloads": 1881
         },
         "1.1.0": {
-          "downloads": 2286
+          "downloads": 2287
         },
         "1.0.2": {
           "downloads": 6916
@@ -455,29 +455,29 @@
           "downloads": 1148
         },
         "1.0.0": {
-          "downloads": 2518
+          "downloads": 2519
         }
       }
     },
     "git": {
-      "downloads": 3379,
+      "downloads": 3434,
       "versions": {
         "1.1.0": {
-          "downloads": 2583
+          "downloads": 2637
         },
         "1.0.0": {
-          "downloads": 796
+          "downloads": 797
         }
       }
     },
     "homepage": {
-      "downloads": 21835,
+      "downloads": 21958,
       "versions": {
         "1.2.4": {
-          "downloads": 924
+          "downloads": 1042
         },
         "1.2.3": {
-          "downloads": 2083
+          "downloads": 2086
         },
         "1.2.2": {
           "downloads": 2371
@@ -489,7 +489,7 @@
           "downloads": 2210
         },
         "1.1.0": {
-          "downloads": 8823
+          "downloads": 8824
         },
         "1.0.2": {
           "downloads": 800
@@ -498,35 +498,35 @@
           "downloads": 1181
         },
         "1.0.0": {
-          "downloads": 2500
+          "downloads": 2501
         }
       }
     },
     "host-layout": {
-      "downloads": 5995,
+      "downloads": 6114,
       "versions": {
         "1.0.2": {
-          "downloads": 1123
+          "downloads": 1232
         },
         "1.0.1": {
           "downloads": 2337
         },
         "1.0.0": {
-          "downloads": 2535
+          "downloads": 2545
         }
       }
     },
     "host-metrics": {
-      "downloads": 18326,
+      "downloads": 18448,
       "versions": {
         "1.6.1": {
-          "downloads": 1150
+          "downloads": 1261
         },
         "1.6.0": {
           "downloads": 2141
         },
         "1.5.0": {
-          "downloads": 2935
+          "downloads": 2946
         },
         "1.4.1": {
           "downloads": 1293
@@ -561,13 +561,13 @@
       }
     },
     "host-status": {
-      "downloads": 12871,
+      "downloads": 12977,
       "versions": {
         "1.2.1": {
-          "downloads": 3274
+          "downloads": 3370
         },
         "1.2.0": {
-          "downloads": 3893
+          "downloads": 3903
         },
         "1.1.0": {
           "downloads": 2231
@@ -578,10 +578,10 @@
       }
     },
     "hosts-config": {
-      "downloads": 10643,
+      "downloads": 10708,
       "versions": {
         "1.2.1": {
-          "downloads": 1844
+          "downloads": 1909
         },
         "1.2.0": {
           "downloads": 2183
@@ -595,33 +595,33 @@
       }
     },
     "import-export": {
-      "downloads": 13144,
+      "downloads": 13273,
       "versions": {
         "1.3.1": {
-          "downloads": 1181
+          "downloads": 1294
         },
         "1.3.0": {
-          "downloads": 4807
+          "downloads": 4817
         },
         "1.2.0": {
-          "downloads": 1330
+          "downloads": 1334
         },
         "1.1.0": {
           "downloads": 2190
         },
         "1.0.1": {
-          "downloads": 2130
+          "downloads": 2131
         },
         "1.0.0": {
-          "downloads": 1506
+          "downloads": 1507
         }
       }
     },
     "ip-kvm": {
-      "downloads": 3210,
+      "downloads": 3263,
       "versions": {
         "1.1.0": {
-          "downloads": 2456
+          "downloads": 2509
         },
         "1.0.0": {
           "downloads": 754
@@ -629,13 +629,13 @@
       }
     },
     "kubernetes": {
-      "downloads": 3689,
+      "downloads": 3744,
       "versions": {
         "1.2.1": {
-          "downloads": 256
+          "downloads": 310
         },
         "1.2.0": {
-          "downloads": 1853
+          "downloads": 1854
         },
         "1.1.1": {
           "downloads": 503
@@ -652,10 +652,10 @@
       }
     },
     "ldap": {
-      "downloads": 17950,
+      "downloads": 18040,
       "versions": {
         "1.1.0": {
-          "downloads": 4501
+          "downloads": 4591
         },
         "1.0.3": {
           "downloads": 2027
@@ -672,10 +672,10 @@
       }
     },
     "log-search": {
-      "downloads": 3552,
+      "downloads": 3608,
       "versions": {
         "1.3.1": {
-          "downloads": 298
+          "downloads": 353
         },
         "1.3.0": {
           "downloads": 1551
@@ -684,7 +684,7 @@
           "downloads": 12
         },
         "1.2.0": {
-          "downloads": 379
+          "downloads": 380
         },
         "1.1.0": {
           "downloads": 526
@@ -695,10 +695,10 @@
       }
     },
     "login-security": {
-      "downloads": 7704,
+      "downloads": 7731,
       "versions": {
         "1.2.0": {
-          "downloads": 1711
+          "downloads": 1738
         },
         "1.1.0": {
           "downloads": 592
@@ -709,10 +709,10 @@
       }
     },
     "network-devices": {
-      "downloads": 3490,
+      "downloads": 3548,
       "versions": {
         "1.2.0": {
-          "downloads": 2152
+          "downloads": 2210
         },
         "1.1.0": {
           "downloads": 510
@@ -723,10 +723,10 @@
       }
     },
     "network-topology": {
-      "downloads": 20943,
+      "downloads": 21068,
       "versions": {
         "1.2.0": {
-          "downloads": 920
+          "downloads": 1043
         },
         "1.1.1": {
           "downloads": 4982
@@ -735,21 +735,21 @@
           "downloads": 2028
         },
         "1.0.2": {
-          "downloads": 9337
+          "downloads": 9338
         },
         "1.0.1": {
           "downloads": 1166
         },
         "1.0.0": {
-          "downloads": 2510
+          "downloads": 2511
         }
       }
     },
     "notes": {
-      "downloads": 3501,
+      "downloads": 3559,
       "versions": {
         "1.1.1": {
-          "downloads": 284
+          "downloads": 342
         },
         "1.1.0": {
           "downloads": 2408
@@ -760,10 +760,10 @@
       }
     },
     "object-storage": {
-      "downloads": 3258,
+      "downloads": 3312,
       "versions": {
         "1.2.0": {
-          "downloads": 2016
+          "downloads": 2070
         },
         "1.1.0": {
           "downloads": 489
@@ -774,16 +774,16 @@
       }
     },
     "operations-center": {
-      "downloads": 9568,
+      "downloads": 9676,
       "versions": {
         "1.2.1": {
-          "downloads": 837
+          "downloads": 935
         },
         "1.2.0": {
           "downloads": 2465
         },
         "1.1.1": {
-          "downloads": 2826
+          "downloads": 2836
         },
         "1.1.0": {
           "downloads": 1277
@@ -794,13 +794,13 @@
       }
     },
     "opkssh": {
-      "downloads": 18897,
+      "downloads": 18986,
       "versions": {
         "1.0.4": {
-          "downloads": 4719
+          "downloads": 4806
         },
         "1.0.3": {
-          "downloads": 2147
+          "downloads": 2148
         },
         "1.0.2": {
           "downloads": 8417
@@ -809,29 +809,29 @@
           "downloads": 1121
         },
         "1.0.0": {
-          "downloads": 2493
+          "downloads": 2494
         }
       }
     },
     "original-layout": {
-      "downloads": 6018,
+      "downloads": 6134,
       "versions": {
         "1.1.0": {
-          "downloads": 1104
+          "downloads": 1211
         },
         "1.0.1": {
           "downloads": 2338
         },
         "1.0.0": {
-          "downloads": 2576
+          "downloads": 2585
         }
       }
     },
     "out-of-band": {
-      "downloads": 3144,
+      "downloads": 3196,
       "versions": {
         "1.1.0": {
-          "downloads": 2413
+          "downloads": 2465
         },
         "1.0.0": {
           "downloads": 731
@@ -839,10 +839,10 @@
       }
     },
     "package-manager": {
-      "downloads": 3678,
+      "downloads": 3735,
       "versions": {
         "1.2.0": {
-          "downloads": 2279
+          "downloads": 2336
         },
         "1.1.0": {
           "downloads": 560
@@ -853,21 +853,21 @@
       }
     },
     "privileged-access": {
-      "downloads": 3117,
+      "downloads": 3172,
       "versions": {
         "1.0.1": {
-          "downloads": 2390
+          "downloads": 2444
         },
         "1.0.0": {
-          "downloads": 727
+          "downloads": 728
         }
       }
     },
     "process-manager": {
-      "downloads": 3444,
+      "downloads": 3504,
       "versions": {
         "1.1.0": {
-          "downloads": 2653
+          "downloads": 2713
         },
         "1.0.0": {
           "downloads": 791
@@ -875,13 +875,13 @@
       }
     },
     "proxmox": {
-      "downloads": 22722,
+      "downloads": 22847,
       "versions": {
         "1.5.0": {
-          "downloads": 759
+          "downloads": 875
         },
         "1.4.1": {
-          "downloads": 2545
+          "downloads": 2552
         },
         "1.4.0": {
           "downloads": 2480
@@ -893,7 +893,7 @@
           "downloads": 2114
         },
         "1.2.1": {
-          "downloads": 1852
+          "downloads": 1853
         },
         "1.2.0": {
           "downloads": 974
@@ -908,27 +908,27 @@
           "downloads": 1180
         },
         "1.0.0": {
-          "downloads": 2471
+          "downloads": 2472
         }
       }
     },
     "remote-desktop": {
-      "downloads": 19931,
+      "downloads": 20054,
       "versions": {
         "1.4.5": {
-          "downloads": 1253
+          "downloads": 1364
         },
         "1.4.4": {
           "downloads": 2561
         },
         "1.4.3": {
-          "downloads": 2928
+          "downloads": 2937
         },
         "1.4.2": {
           "downloads": 1330
         },
         "1.4.1": {
-          "downloads": 809
+          "downloads": 811
         },
         "1.4.0": {
           "downloads": 2194
@@ -937,7 +937,7 @@
           "downloads": 1492
         },
         "1.3.0": {
-          "downloads": 979
+          "downloads": 980
         },
         "1.2.1": {
           "downloads": 1197
@@ -960,10 +960,10 @@
       }
     },
     "reverse-proxy": {
-      "downloads": 3755,
+      "downloads": 3810,
       "versions": {
         "1.2.2": {
-          "downloads": 244
+          "downloads": 299
         },
         "1.2.1": {
           "downloads": 2316
@@ -983,10 +983,10 @@
       }
     },
     "samba": {
-      "downloads": 3842,
+      "downloads": 3898,
       "versions": {
         "1.2.0": {
-          "downloads": 2157
+          "downloads": 2213
         },
         "1.1.0": {
           "downloads": 530
@@ -1000,10 +1000,10 @@
       }
     },
     "scim": {
-      "downloads": 2332,
+      "downloads": 2381,
       "versions": {
         "1.0.1": {
-          "downloads": 192
+          "downloads": 241
         },
         "1.0.0": {
           "downloads": 2140
@@ -1011,16 +1011,16 @@
       }
     },
     "secret-sources": {
-      "downloads": 20032,
+      "downloads": 20127,
       "versions": {
         "1.2.0": {
-          "downloads": 4200
+          "downloads": 4293
         },
         "1.1.3": {
           "downloads": 925
         },
         "1.1.2": {
-          "downloads": 2256
+          "downloads": 2257
         },
         "1.1.1": {
           "downloads": 1361
@@ -1035,15 +1035,15 @@
           "downloads": 1123
         },
         "1.0.0": {
-          "downloads": 2516
+          "downloads": 2517
         }
       }
     },
     "security-center": {
-      "downloads": 3396,
+      "downloads": 3452,
       "versions": {
         "1.1.0": {
-          "downloads": 2602
+          "downloads": 2658
         },
         "1.0.0": {
           "downloads": 794
@@ -1051,13 +1051,13 @@
       }
     },
     "serial": {
-      "downloads": 16416,
+      "downloads": 16521,
       "versions": {
         "1.1.0": {
-          "downloads": 6709
+          "downloads": 6813
         },
         "1.0.2": {
-          "downloads": 6091
+          "downloads": 6092
         },
         "1.0.1": {
           "downloads": 1122
@@ -1068,10 +1068,10 @@
       }
     },
     "service-manager": {
-      "downloads": 4540,
+      "downloads": 4597,
       "versions": {
         "1.1.3": {
-          "downloads": 2974
+          "downloads": 3031
         },
         "1.1.2": {
           "downloads": 956
@@ -1088,16 +1088,16 @@
       }
     },
     "session-recording": {
-      "downloads": 19780,
+      "downloads": 19887,
       "versions": {
         "1.2.1": {
-          "downloads": 5192
+          "downloads": 5297
         },
         "1.2.0": {
           "downloads": 1870
         },
         "1.1.1": {
-          "downloads": 1581
+          "downloads": 1582
         },
         "1.1.0": {
           "downloads": 6381
@@ -1109,15 +1109,15 @@
           "downloads": 1132
         },
         "1.0.0": {
-          "downloads": 2500
+          "downloads": 2501
         }
       }
     },
     "session-sharing": {
-      "downloads": 19857,
+      "downloads": 19970,
       "versions": {
         "1.2.3": {
-          "downloads": 788
+          "downloads": 899
         },
         "1.2.2": {
           "downloads": 3880
@@ -1129,7 +1129,7 @@
           "downloads": 1850
         },
         "1.1.0": {
-          "downloads": 7716
+          "downloads": 7717
         },
         "1.0.2": {
           "downloads": 1150
@@ -1138,21 +1138,21 @@
           "downloads": 1130
         },
         "1.0.0": {
-          "downloads": 2473
+          "downloads": 2474
         }
       }
     },
     "simple-layout": {
-      "downloads": 8700,
+      "downloads": 8816,
       "versions": {
         "1.2.2": {
-          "downloads": 1098
+          "downloads": 1205
         },
         "1.2.1": {
           "downloads": 2339
         },
         "1.2.0": {
-          "downloads": 2613
+          "downloads": 2622
         },
         "1.1.0": {
           "downloads": 689
@@ -1169,16 +1169,16 @@
       }
     },
     "snippets": {
-      "downloads": 18065,
+      "downloads": 18188,
       "versions": {
         "1.4.3": {
-          "downloads": 1156
+          "downloads": 1269
         },
         "1.4.2": {
           "downloads": 2486
         },
         "1.4.1": {
-          "downloads": 2844
+          "downloads": 2853
         },
         "1.4.0": {
           "downloads": 1277
@@ -1187,7 +1187,7 @@
           "downloads": 2166
         },
         "1.2.0": {
-          "downloads": 2018
+          "downloads": 2019
         },
         "1.1.0": {
           "downloads": 1226
@@ -1204,16 +1204,16 @@
       }
     },
     "ssh-terminal": {
-      "downloads": 18569,
+      "downloads": 18695,
       "versions": {
         "1.6.1": {
-          "downloads": 1223
+          "downloads": 1339
         },
         "1.6.0": {
           "downloads": 2555
         },
         "1.5.0": {
-          "downloads": 2879
+          "downloads": 2888
         },
         "1.4.1": {
           "downloads": 1321
@@ -1225,7 +1225,7 @@
           "downloads": 1242
         },
         "1.2.0": {
-          "downloads": 887
+          "downloads": 888
         },
         "1.1.1": {
           "downloads": 1168
@@ -1248,10 +1248,10 @@
       }
     },
     "sso": {
-      "downloads": 17631,
+      "downloads": 17735,
       "versions": {
         "1.3.0": {
-          "downloads": 5730
+          "downloads": 5833
         },
         "1.2.0": {
           "downloads": 1300
@@ -1263,7 +1263,7 @@
           "downloads": 1411
         },
         "1.0.4": {
-          "downloads": 2032
+          "downloads": 2033
         },
         "1.0.3": {
           "downloads": 1187
@@ -1280,30 +1280,30 @@
       }
     },
     "step-ca": {
-      "downloads": 18749,
+      "downloads": 18839,
       "versions": {
         "1.1.0": {
-          "downloads": 4697
+          "downloads": 4785
         },
         "1.0.3": {
           "downloads": 1951
         },
         "1.0.2": {
-          "downloads": 8510
+          "downloads": 8511
         },
         "1.0.1": {
           "downloads": 1111
         },
         "1.0.0": {
-          "downloads": 2480
+          "downloads": 2481
         }
       }
     },
     "storage-health": {
-      "downloads": 3560,
+      "downloads": 3617,
       "versions": {
         "1.1.0": {
-          "downloads": 2728
+          "downloads": 2785
         },
         "1.0.0": {
           "downloads": 832
@@ -1311,13 +1311,13 @@
       }
     },
     "sync": {
-      "downloads": 14137,
+      "downloads": 14246,
       "versions": {
         "1.3.2": {
-          "downloads": 3339
+          "downloads": 3438
         },
         "1.3.1": {
-          "downloads": 2904
+          "downloads": 2913
         },
         "1.3.0": {
           "downloads": 1325
@@ -1326,7 +1326,7 @@
           "downloads": 2244
         },
         "1.1.0": {
-          "downloads": 2460
+          "downloads": 2461
         },
         "1.0.1": {
           "downloads": 1315
@@ -1337,19 +1337,19 @@
       }
     },
     "tailscale": {
-      "downloads": 19660,
+      "downloads": 19773,
       "versions": {
         "1.3.1": {
-          "downloads": 753
+          "downloads": 863
         },
         "1.3.0": {
-          "downloads": 4620
+          "downloads": 4621
         },
         "1.2.0": {
           "downloads": 1839
         },
         "1.1.0": {
-          "downloads": 7681
+          "downloads": 7682
         },
         "1.0.2": {
           "downloads": 1134
@@ -1358,15 +1358,15 @@
           "downloads": 1133
         },
         "1.0.0": {
-          "downloads": 2500
+          "downloads": 2501
         }
       }
     },
     "telemetry": {
-      "downloads": 16358,
+      "downloads": 16461,
       "versions": {
         "1.1.0": {
-          "downloads": 6615
+          "downloads": 6718
         },
         "1.0.2": {
           "downloads": 6062
@@ -1380,47 +1380,47 @@
       }
     },
     "terminal-layout": {
-      "downloads": 5927,
+      "downloads": 6045,
       "versions": {
         "1.0.2": {
-          "downloads": 1073
+          "downloads": 1182
         },
         "1.0.1": {
           "downloads": 2324
         },
         "1.0.0": {
-          "downloads": 2530
+          "downloads": 2539
         }
       }
     },
     "termix-identity": {
-      "downloads": 23392,
+      "downloads": 23538,
       "versions": {
         "1.1.2": {
-          "downloads": 997
+          "downloads": 1137
         },
         "1.1.1": {
-          "downloads": 8015
+          "downloads": 8019
         },
         "1.1.0": {
           "downloads": 2021
         },
         "1.0.2": {
-          "downloads": 8729
+          "downloads": 8730
         },
         "1.0.1": {
           "downloads": 1123
         },
         "1.0.0": {
-          "downloads": 2507
+          "downloads": 2508
         }
       }
     },
     "tmux-monitor": {
-      "downloads": 21583,
+      "downloads": 21709,
       "versions": {
         "1.3.2": {
-          "downloads": 907
+          "downloads": 1031
         },
         "1.3.1": {
           "downloads": 2294
@@ -1432,7 +1432,7 @@
           "downloads": 1991
         },
         "1.1.0": {
-          "downloads": 8224
+          "downloads": 8225
         },
         "1.0.4": {
           "downloads": 622
@@ -1447,21 +1447,21 @@
           "downloads": 219
         },
         "1.0.0": {
-          "downloads": 2521
+          "downloads": 2522
         }
       }
     },
     "totp": {
-      "downloads": 14058,
+      "downloads": 14124,
       "versions": {
         "1.1.0": {
-          "downloads": 4782
+          "downloads": 4846
         },
         "1.0.2": {
-          "downloads": 5591
+          "downloads": 5592
         },
         "1.0.1": {
-          "downloads": 1187
+          "downloads": 1188
         },
         "1.0.0": {
           "downloads": 2498
@@ -1469,13 +1469,13 @@
       }
     },
     "tunnels": {
-      "downloads": 19251,
+      "downloads": 19378,
       "versions": {
         "1.5.1": {
-          "downloads": 1169
+          "downloads": 1286
         },
         "1.5.0": {
-          "downloads": 4996
+          "downloads": 5005
         },
         "1.4.0": {
           "downloads": 1273
@@ -1487,7 +1487,7 @@
           "downloads": 1188
         },
         "1.2.2": {
-          "downloads": 1979
+          "downloads": 1980
         },
         "1.2.1": {
           "downloads": 1116
@@ -1513,21 +1513,21 @@
       }
     },
     "ups-manager": {
-      "downloads": 3176,
+      "downloads": 3230,
       "versions": {
         "1.0.1": {
-          "downloads": 2431
+          "downloads": 2484
         },
         "1.0.0": {
-          "downloads": 745
+          "downloads": 746
         }
       }
     },
     "uptime": {
-      "downloads": 3577,
+      "downloads": 3628,
       "versions": {
         "1.0.2": {
-          "downloads": 293
+          "downloads": 344
         },
         "1.0.1": {
           "downloads": 2448
@@ -1538,10 +1538,10 @@
       }
     },
     "user-manager": {
-      "downloads": 3370,
+      "downloads": 3427,
       "versions": {
         "1.1.0": {
-          "downloads": 2582
+          "downloads": 2639
         },
         "1.0.0": {
           "downloads": 788
@@ -1549,30 +1549,30 @@
       }
     },
     "vault": {
-      "downloads": 22253,
+      "downloads": 22375,
       "versions": {
         "1.2.0": {
-          "downloads": 8348
+          "downloads": 8468
         },
         "1.1.0": {
           "downloads": 1923
         },
         "1.0.2": {
-          "downloads": 8321
+          "downloads": 8322
         },
         "1.0.1": {
           "downloads": 1154
         },
         "1.0.0": {
-          "downloads": 2507
+          "downloads": 2508
         }
       }
     },
     "virtual-machines": {
-      "downloads": 3243,
+      "downloads": 3297,
       "versions": {
         "1.2.0": {
-          "downloads": 1998
+          "downloads": 2052
         },
         "1.1.0": {
           "downloads": 489
@@ -1583,10 +1583,10 @@
       }
     },
     "wake-on-lan": {
-      "downloads": 20429,
+      "downloads": 20539,
       "versions": {
         "1.4.1": {
-          "downloads": 810
+          "downloads": 918
         },
         "1.4.0": {
           "downloads": 1942
@@ -1598,7 +1598,7 @@
           "downloads": 1943
         },
         "1.1.0": {
-          "downloads": 8041
+          "downloads": 8042
         },
         "1.0.2": {
           "downloads": 1150
@@ -1607,40 +1607,40 @@
           "downloads": 1140
         },
         "1.0.0": {
-          "downloads": 2513
+          "downloads": 2514
         }
       }
     },
     "wall-display": {
-      "downloads": 5393,
+      "downloads": 5495,
       "versions": {
         "1.0.0": {
-          "downloads": 5393
+          "downloads": 5495
         }
       }
     },
     "warpgate": {
-      "downloads": 21816,
+      "downloads": 21938,
       "versions": {
         "1.1.0": {
-          "downloads": 8305
+          "downloads": 8425
         },
         "1.0.2": {
-          "downloads": 9894
+          "downloads": 9895
         },
         "1.0.1": {
           "downloads": 1110
         },
         "1.0.0": {
-          "downloads": 2507
+          "downloads": 2508
         }
       }
     },
     "web-endpoint": {
-      "downloads": 21645,
+      "downloads": 21757,
       "versions": {
         "1.3.1": {
-          "downloads": 2586
+          "downloads": 2687
         },
         "1.3.0": {
           "downloads": 2292
@@ -1652,10 +1652,10 @@
           "downloads": 2036
         },
         "1.1.0": {
-          "downloads": 8214
+          "downloads": 8215
         },
         "1.0.3": {
-          "downloads": 1302
+          "downloads": 1311
         },
         "1.0.2": {
           "downloads": 676
@@ -1664,15 +1664,15 @@
           "downloads": 1170
         },
         "1.0.0": {
-          "downloads": 2492
+          "downloads": 2493
         }
       }
     },
     "web-servers": {
-      "downloads": 3338,
+      "downloads": 3393,
       "versions": {
         "1.1.0": {
-          "downloads": 2546
+          "downloads": 2601
         },
         "1.0.0": {
           "downloads": 792
@@ -1680,16 +1680,16 @@
       }
     },
     "webauthn": {
-      "downloads": 17274,
+      "downloads": 17377,
       "versions": {
         "1.4.0": {
-          "downloads": 6628
+          "downloads": 6730
         },
         "1.3.0": {
           "downloads": 2536
         },
         "1.2.0": {
-          "downloads": 2064
+          "downloads": 2065
         },
         "1.1.0": {
           "downloads": 1664
@@ -1706,13 +1706,13 @@
       }
     },
     "wireguard": {
-      "downloads": 3228,
+      "downloads": 3281,
       "versions": {
         "1.1.1": {
-          "downloads": 229
+          "downloads": 281
         },
         "1.1.0": {
-          "downloads": 2245
+          "downloads": 2246
         },
         "1.0.0": {
           "downloads": 754
@@ -1720,16 +1720,16 @@
       }
     },
     "workspaces": {
-      "downloads": 16896,
+      "downloads": 17001,
       "versions": {
         "1.2.0": {
-          "downloads": 6679
+          "downloads": 6783
         },
         "1.1.1": {
           "downloads": 2167
         },
         "1.1.0": {
-          "downloads": 3185
+          "downloads": 3186
         },
         "1.0.2": {
           "downloads": 1187
