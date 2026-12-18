@@ -194,7 +194,10 @@ async function lab(opts) {
 
   let release;
   try {
-    release = labReleaseVerdict(await releaseChain(token, opts.repo, opts.sha));
+    release = labReleaseVerdict(
+      await releaseChain(token, opts.repo, opts.sha),
+      process.env.LAB_CHANNEL,
+    );
   } catch (err) {
     release = {
       block: true,

@@ -167,7 +167,7 @@ function newest(checkRuns, name) {
  * decides; commits without one may only be Release bookkeeping. Anything but
  * a green check blocks.
  */
-export function labReleaseVerdict(chain) {
+export function labReleaseVerdict(chain, channel = "") {
   for (const [i, commit] of chain.entries()) {
     const check = newest(commit.checkRuns, "Lab release");
     if (check) {
@@ -175,6 +175,16 @@ export function labReleaseVerdict(chain) {
         i === 0
           ? "this commit"
           : `${commit.sha.slice(0, 7)} (${i} Release bookkeeping commit${i > 1 ? "s" : ""} below the released one)`;
+      const level = channel.toLowerCase();
+      if (
+        level &&
+        check.conclusion === "success" &&
+        check.output?.title !== `Lab release (${level}): success`
+      )
+        return {
+          block: true,
+          message: `Request a ${level} Lab run for ${where}.`,
+        };
       if (check.conclusion === "success")
         return {
           block: false,
@@ -191,7 +201,7 @@ export function labReleaseVerdict(chain) {
   return {
     block: true,
     message:
-      "No Lab release check on this commit. Request a release candidate first (Lab run workflow, kind release) and wait for it, or give lab-override a reason.",
+      "No Lab release check on this commit. Request a release candidate first (Lab run workflow, kind beta or stable) and wait for it, or give lab-override a reason.",
   };
 }
 

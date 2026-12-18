@@ -254,3 +254,15 @@ test("override reason stays on one line and holds no workflow command", () => {
   assert.equal(overrideReason("lab down\n::error::x"), "lab down : error: x");
   assert.equal(overrideReason("x".repeat(400)).length, 300);
 });
+
+test("the Lab check must match the release channel", () => {
+  const check = {
+    name: "Lab release",
+    status: "completed",
+    conclusion: "success",
+    output: { title: "Lab release (beta): success" },
+  };
+  const chain = [{ sha: "abc", message: "fix", checkRuns: [check] }];
+  assert.equal(labReleaseVerdict(chain, "Beta").block, false);
+  assert.equal(labReleaseVerdict(chain, "Stable").block, true);
+});

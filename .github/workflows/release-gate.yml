@@ -396,6 +396,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           REPO: ${{ inputs.repo }}
           SHA: ${{ inputs.sha }}
+          LAB_CHANNEL: ${{ inputs.kind == 'core' && github.event.inputs.channel || '' }}
           LAB_OVERRIDE: ${{ inputs.lab-override }}
         run: node registry/scripts/release-gate/gate.mjs lab --repo "$REPO" --sha "$SHA"
 
