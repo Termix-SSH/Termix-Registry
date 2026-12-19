@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T10:01:32.966Z",
+  "updatedAt": "2026-12-19T09:37:58.718Z",
   "plugins": {
     "adb": {
       "downloads": 34,
@@ -156,10 +156,10 @@
       }
     },
     "host-icons": {
-      "downloads": 537,
+      "downloads": 538,
       "versions": {
         "0.7.0": {
-          "downloads": 79
+          "downloads": 80
         },
         "0.6.0": {
           "downloads": 270
@@ -193,10 +193,10 @@
       }
     },
     "mac-manager": {
-      "downloads": 32,
+      "downloads": 33,
       "versions": {
         "1.1.0": {
-          "downloads": 18
+          "downloads": 19
         },
         "1.0.0": {
           "downloads": 14
@@ -393,10 +393,10 @@
       }
     },
     "termix-vscode": {
-      "downloads": 176,
+      "downloads": 177,
       "versions": {
         "1.1.1": {
-          "downloads": 173
+          "downloads": 174
         },
         "1.1.0": {
           "downloads": 3
