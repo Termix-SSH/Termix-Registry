@@ -107,6 +107,24 @@
       }
     ]
   },
+  "doorman@1.0.0": {
+    "sha256": "3538a09e45b20a47d2310f034de0014afe73853a29412976a2e0ba865591ecf9",
+    "signatures": [
+      {
+        "keyId": "89d5fca007e3704a",
+        "sig": "2Uu4wueieDpfk1Yvy1UeWUyItrSGmTgo9j5l3M1C0yI/jq7jmMGFnD+d+DHhPaZ6XqhOHqA6oMCTKm0Ni7JFBw=="
+      }
+    ]
+  },
+  "gliff@1.0.0": {
+    "sha256": "addadd2470f7b0ea93da189946bbe2edec4293ee7eb161554595616e79a6ec18",
+    "signatures": [
+      {
+        "keyId": "89d5fca007e3704a",
+        "sig": "m10xEPIc/NBxF2bXKNrr0NLgYlUBzkNMMkPWqFVDwsKggU/i3E4evJnQPzhj52a08/P0k5GFXZSnstX5ncSRCQ=="
+      }
+    ]
+  },
   "herdr@1.0.0": {
     "sha256": "68a43323b11b155d964a93447cbfe2cc63b58e14dd5a1d7dcdd0fafb76f9dbf6",
     "signatures": [
@@ -347,6 +365,15 @@
       {
         "keyId": "89d5fca007e3704a",
         "sig": "IkuH8hVCMO21BdxSYluHcgjyBJEQdSmx+8Etl20WddAA9FZs4WeYowre2Cw1Tfzb7mXCDpHEI7u/JjnU2YRODA=="
+      }
+    ]
+  },
+  "pve-power@0.8.4": {
+    "sha256": "0dd4926755113a0de2f2bcbd4ee29eef667df11eabca3562962f4ab9a053ed8c",
+    "signatures": [
+      {
+        "keyId": "89d5fca007e3704a",
+        "sig": "bqowq0dJe1S48NPy4J/Jse+yqyHHrGBLZ9YCvA6OzmKVmrGw2tWNPuleyppNgBZ9vOch7T1FlSyKEQEMe4UsBg=="
       }
     ]
   },

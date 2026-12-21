@@ -23,7 +23,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-11T03:43:23.445Z",
+  "updatedAt": "2026-12-21T06:51:29.301Z",
   "plugins": [
     {
       "id": "adb",
@@ -543,6 +543,139 @@
             {
               "keyId": "89d5fca007e3704a",
               "sig": "r96sicY4lW2uw7VQO8AoOF2nh98hjctarnBIUR5fSY4COYN3IoJYT66ufXLh/GgspFG6kv1lCPmRZSJvfeuOAQ=="
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "doorman",
+      "name": "Doorman",
+      "description": "Who knocks on your servers: failed logins, scans and honeypots on a live globe, open ports and updates per host, and one click blocking.",
+      "author": "NurPanic",
+      "category": "Access & Security",
+      "repository": "https://github.com/panic-Patrick/termix-plugin-doorman",
+      "icon": "DoorClosed",
+      "features": [
+        "A turning globe or a flat world map, with countries colored deeper the more attempts came from them and arcs to your servers",
+        "Live mode: every attempt about a second after the host logged it, with a ticker, a soft ping and a presentation view",
+        "A list of every attacker without a map: country, network operator, attempts, what it tried, which hosts and whether it is blocked",
+        "A page for every address with its history, a note and tags, look up links and the allow list one click away",
+        "Hide known scanners like Censys and Shadowserver, and see which addresses went after several of your services",
+        "Campaigns: groups of addresses that try the same user names or paths, blocked in one go, and busy networks blocked as a whole",
+        "A heat map, the busiest network operators, a time lapse in a loop, records, milestones and a year view",
+        "Your own look: Matrix, Amber, Arctic or Inferno colors, and arcs as comets, beams, packets or sparks",
+        "A dashboard card, a badge with the day's attempts on each watched host in the host list and Show attacks in its menu",
+        "Set up in one step right after installing, and works on any Linux server: finds what to read by itself, on the host and in Docker",
+        "SSH, web scans, mail and web app logins, firewall drops, endlessh tarpits, Cowrie honeypots and your own sources",
+        "An SSH hardening check per host with the ports open to the internet, Docker ports past the firewall, waiting updates and who is logged in",
+        "An urgent alert when someone logs in right after failing to, and alerts on new accounts, SSH keys, sudo members and root accounts",
+        "Alerts on targeted attacks, newly open risky ports, floods, attacked accounts and logins from new countries",
+        "Block an address or a network with one click, for a set time or for good, through ufw or iptables, Docker ports included",
+        "Countries: block whole countries, or let only some reach SSH, with nftables, nothing to install, Termix always allowed",
+        "Blocks and country rules are set again by themselves after a restart, and never hit Termix, you or the host",
+        "Automatic blocking of addresses that try too often or try root, and fail2ban and CrowdSec bans lifted with one click",
+        "Quiet times, a weekly report, and exports as CSV and as plain blocklists",
+        "IP to country, network operator and scanner lookups happen offline, nothing leaves your server"
+      ],
+      "docs": "https://github.com/panic-Patrick/termix-plugin-doorman/tree/main/docs",
+      "contributes": [
+        "dashboardCards",
+        "operations",
+        "permissions",
+        "settings",
+        "tabs"
+      ],
+      "versions": [],
+      "gated": [
+        {
+          "version": "1.0.0",
+          "api": "2",
+          "url": "https://github.com/panic-Patrick/termix-plugin-doorman/releases/download/v1.0.0/doorman-1.0.0.tmxplug",
+          "sha256": "3538a09e45b20a47d2310f034de0014afe73853a29412976a2e0ba865591ecf9",
+          "signature": "iyBF1nta+NNDjHWBgABH80PkzDrWH0djWcRR2Ln4Jgp8eJRV/+72Uab4jPmpztigofemXgIXwB7zl/ZCEiIFAw==",
+          "size": 5660250,
+          "capabilities": [
+            "hosts:read",
+            "ssh:connect",
+            "credentials:use",
+            "db:own",
+            "kv:own",
+            "files:own",
+            "network:serve",
+            "notify:send",
+            "users:impersonate",
+            "ui:surface",
+            "operations:provide"
+          ],
+          "engine": {
+            "api": "^2.0.0",
+            "termix": ">=26.11.2-0"
+          },
+          "releaseNotesUrl": "https://github.com/panic-Patrick/termix-plugin-doorman/releases/tag/v1.0.0",
+          "notes": "### Added\n\n- A turning globe or a flat world map, with countries colored deeper the more attempts came from them and arcs to your servers\n- Live mode: every attempt about a second after the host logged it, with a ticker, a soft ping per attempt and a presentation view for a second screen\n- A time lapse of the whole time range, with a slider, ½× to 4× and a loop\n- Look: the Termix theme or the globe's own Matrix, Amber, Arctic and Inferno colors, and arcs as comets, beams, packets or sparks\n- Next to the globe: the attempts over time, a weekday by hour heat map, top countries, network operators, user names, paths, ports and addresses, successful SSH logins, records, milestones and a year view with a square per day\n- Reads SSH from the journal, auth.log, secure or messages\n- Reads web scans in nginx, Apache and Caddy logs and in Traefik, nginx, Caddy, Apache and OpenResty containers\n- Reads failed logins on Postfix, Dovecot and Exim, and on Vaultwarden, Gitea, Forgejo, Home Assistant, Jellyfin, Nextcloud and Proxmox VE\n- Reads packets the firewall dropped and logged\n- Reads endlessh tarpits, with the time bots wasted there, and Cowrie honeypots, with the user names, passwords and commands attackers try\n- Reads your own sources: a container, a log file or a systemd unit, with a pattern\n- Finds what to read by itself on any Linux server, on the host and in Docker; log files are read from where the last round stopped\n- A list of every attacker without a map: country, network operator, attempts, what it tried, which hosts and whether it is blocked, searchable and sortable by every column\n- Targeted, in the list: addresses that tried more than one service of your hosts\n- Networks and campaigns: busy networks, and groups of addresses that try the same user names or paths, blocked in one go\n- Honeypot: what attackers guess and type in Cowrie\n- Security, per host: the SSH settings, the ports open to the internet with Docker ports past ufw or firewalld, waiting updates, who is logged in right now, who may get in and what changed, with Check now\n- A page for every address with its history, the services it tried, the commands it typed, a note and tags, look up links and the allow list one click away\n- Hide scanners: known research scanners like Censys and Shadowserver, recognized offline, left out everywhere at one click\n- Exports as CSV and as plain blocklists\n- Block an address or a network for a set time or for good, with ufw or iptables, Docker ports included\n- Automatic blocking of addresses that try too often or try root; tarpit and honeypot visitors don't count\n- Countries: block whole countries on a host, or let only some reach SSH, with nftables or ipset, installed after asking when neither is there\n- Blocks and country rules are set again after a restart; Termix, your own address, the host and the allow list are never blocked\n- fail2ban and CrowdSec bans in the list, lifted with one click\n- Alerts on a login right after failed attempts, new accounts, SSH keys, sudo members and root accounts, targeted attacks, newly open risky ports, floods, logins from a new country and attacks on real accounts\n- Quiet times, milestones and a weekly report\n- Set up in one step right after installing, for all hosts at once\n- A dashboard card, a badge with the day's attempts on each watched host and Show attacks in the host menu\n- Actions for Automations, the CLI and the phone app\n- IP to country, network operator and scanner lookups happen offline; the plugin makes no network calls of its own",
+          "provenance": {
+            "url": "https://github.com/panic-Patrick/termix-plugin-doorman/releases/download/v1.0.0/doorman-1.0.0.tmxplug.sigstore.json"
+          },
+          "publishedAt": "2026-12-12T14:22:28.000Z",
+          "signatures": [
+            {
+              "keyId": "89d5fca007e3704a",
+              "sig": "2Uu4wueieDpfk1Yvy1UeWUyItrSGmTgo9j5l3M1C0yI/jq7jmMGFnD+d+DHhPaZ6XqhOHqA6oMCTKm0Ni7JFBw=="
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gliff",
+      "name": "gliff",
+      "description": "gliff (Hyprland remote desktop over SSH) sessions in the Termix browser UI: H.264 video, keyboard and mouse, streamed through Termix's own SSH connection.",
+      "author": "Matthew Elgert",
+      "category": "Terminal",
+      "repository": "https://github.com/mdelgert/termix-gliff-plugin",
+      "icon": "Monitor",
+      "features": [
+        "Open a host's Hyprland desktop in a Termix tab: H.264 video decoded in the browser (WebCodecs), keyboard, mouse, wheel and cursor",
+        "Runs gliff-server over Termix's own SSH connection, so jump hosts, host key checks and stored logins work as set up",
+        "Check host: finds gliff-server on a host before you connect",
+        "Reconnects on its own after drops, with a stats overlay and opt-in text clipboard"
+      ],
+      "docs": "https://github.com/mdelgert/termix-gliff-plugin/tree/main/docs",
+      "contributes": [
+        "permissions",
+        "tabs"
+      ],
+      "versions": [],
+      "gated": [
+        {
+          "version": "1.0.0",
+          "api": "2",
+          "url": "https://github.com/mdelgert/termix-gliff-plugin/releases/download/v1.0.0/gliff-1.0.0.tmxplug",
+          "sha256": "addadd2470f7b0ea93da189946bbe2edec4293ee7eb161554595616e79a6ec18",
+          "signature": "0RfnqUxsXbv5qU8wH3qVxfsUcczMHQgsOkz0jSFivly3wCP8j7pvKtuvjpJ7jNBrtfSnBEOYBui7AV5y3HRhAQ==",
+          "size": 131770,
+          "capabilities": [
+            "ui:surface",
+            "network:serve",
+            "hosts:read",
+            "ssh:connect",
+            "credentials:use"
+          ],
+          "engine": {
+            "api": "^2.0.0",
+            "termix": ">=26.11.2-0"
+          },
+          "releaseNotesUrl": "https://github.com/mdelgert/termix-gliff-plugin/releases/tag/v1.0.0",
+          "notes": "First stable release. Tested end to end on a Termix server (Docker) against a live Omarchy Hyprland desktop:\nCheck host, Connect, live H.264 video decoded with WebCodecs, and keyboard and mouse input. The 0.x versions\nwere never published, so everything listed under Added is new to anyone installing from a release.\n\n### Added\n\n- A gliff tab, opened from a host (Open in gliff, or its context menu) or from the sidebar with a host picker\n- Check host: finds `gliff-server` on the host over Termix's SSH connection and shows its path and version\n- Connect: runs `gliff-server --stdio` on the host through Termix's own SSH connection (stored login, jump\n  hosts and host key checks as set up) and streams the desktop into the tab: H.264 decoded in the browser\n  with WebCodecs, keyboard, mouse, wheel and the remote cursor (Shift+Escape releases the keyboard)\n- Automatic reconnect with backoff, stream statistics, and an opt-in text clipboard\n- At most 4 sessions per user; sessions end when your login ends or locks\n\n### Changed\n\n- The plugin is no longer marked work in progress; the manifest and docs describe it as ready to use\n- Docs list what is tested and what is not yet (CPU encoding, jump hosts, an untrusted host key, non-US\n  keyboard layouts, 4:4:4 colour)",
+          "provenance": {
+            "url": "https://github.com/mdelgert/termix-gliff-plugin/releases/download/v1.0.0/gliff-1.0.0.tmxplug.sigstore.json"
+          },
+          "publishedAt": "2026-12-20T23:25:18.000Z",
+          "signatures": [
+            {
+              "keyId": "89d5fca007e3704a",
+              "sig": "m10xEPIc/NBxF2bXKNrr0NLgYlUBzkNMMkPWqFVDwsKggU/i3E4evJnQPzhj52a08/P0k5GFXZSnstX5ncSRCQ=="
             }
           ]
         }
@@ -1478,6 +1611,40 @@
         }
       ],
       "gated": [
+        {
+          "version": "0.8.4",
+          "api": "2",
+          "url": "https://github.com/jeakob/termix-plugin-pve-power/releases/download/v0.8.4/pve-power-0.8.4.tmxplug",
+          "sha256": "0dd4926755113a0de2f2bcbd4ee29eef667df11eabca3562962f4ab9a053ed8c",
+          "signature": "Jc3DWUTY058LODM7WZ1wUxgX3GLo5zUWRGqViIl6MRG6vVroYABuWRy8J+qQ0C0zep1eZ/wN/j9/1uTm8W+FCQ==",
+          "size": 55426,
+          "capabilities": [
+            "files:own",
+            "kv:own",
+            "network:serve",
+            "hosts:read",
+            "ssh:connect",
+            "credentials:use",
+            "users:impersonate",
+            "ui:surface"
+          ],
+          "engine": {
+            "api": "^2.1",
+            "termix": ">=26.11.1"
+          },
+          "releaseNotesUrl": "https://github.com/jeakob/termix-plugin-pve-power/releases/tag/v0.8.4",
+          "notes": "### Fixed\n\n- The power buttons are back on your linked hosts after upgrading Termix. If the plugin couldn't read the guests it had saved, it started empty and no host showed the buttons.\n- The host buttons and the Proxmox Power entry in the sidebar show their proper icons again instead of a puzzle piece. Termix 26.11 only recognises the standard Lucide icons.\n\n### Changed\n\n- Your saved guests are now kept in Termix's own database instead of a `vm.json` file, so a Termix upgrade can no longer leave the plugin unable to read them.\n- Updating asks you to approve one new permission, `kv:own`, for that.\n- On first start the plugin copies your guests from `vm.json` into the database. The file stays where it is as a backup. If the file can't be read, you still get the warning from 0.8.3 and the plugin tries it again on the next start, until you add a guest.\n- If buttons are missing after the update, refresh the page. If that doesn't help, reinstall the plugin and add your guests again.",
+          "provenance": {
+            "url": "https://github.com/jeakob/termix-plugin-pve-power/releases/download/v0.8.4/pve-power-0.8.4.tmxplug.sigstore.json"
+          },
+          "publishedAt": "2026-12-15T11:24:30.000Z",
+          "signatures": [
+            {
+              "keyId": "89d5fca007e3704a",
+              "sig": "bqowq0dJe1S48NPy4J/Jse+yqyHHrGBLZ9YCvA6OzmKVmrGw2tWNPuleyppNgBZ9vOch7T1FlSyKEQEMe4UsBg=="
+            }
+          ]
+        },
         {
           "version": "0.8.3",
           "api": "2",
