@@ -1,0 +1,12 @@
+{
+  "$schema": "../../community-submission-schema.json",
+  "id": "gliff",
+  "repository": "https://github.com/mdelgert/termix-gliff-plugin",
+  "maintainers": ["mdelgert"],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "sha256": "addadd2470f7b0ea93da189946bbe2edec4293ee7eb161554595616e79a6ec18"
+    }
+  ]
+}
