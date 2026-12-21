@@ -5,6 +5,10 @@
   "maintainers": ["jeakob"],
   "versions": [
     {
+      "version": "0.8.4",
+      "sha256": "0dd4926755113a0de2f2bcbd4ee29eef667df11eabca3562962f4ab9a053ed8c"
+    },
+    {
       "version": "0.8.3",
       "sha256": "535c0fea6c4f1533ca101660ba601bf42409695aa510a7f61ed62c56498d50ea"
     },
