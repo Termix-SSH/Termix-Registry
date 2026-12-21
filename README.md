@@ -31,7 +31,7 @@ You can also host your own registry and add it to Termix by its URL. See [host y
 
 <br />
 
-## Submit a plugin
+## Submitting Plugins
 
 1. Build your plugin from the [plugin template](https://github.com/Termix-SSH/Termix-Plugin-Template). The [plugin docs](https://docs.termix.site/develop) cover everything.
 2. Release it with the template's Release workflow.
@@ -41,13 +41,13 @@ To take over an old official plugin, fork it, keep its id and add `"adopts": "<i
 
 <br />
 
-## Old official plugins
+## Official Plugins
 
 The old official plugins are frozen. They still get security fixes for the 26.12 line for three months after Termix 27.1.0, and nothing else. `official/lifecycle.json` says which ones are built into Termix now and has short notices, like a known problem. `official/adoptions.json` has the signed hand offs to community devs.
 
 <br />
 
-## Signing keys
+## Signing Keys
 
 Termix only trusts offline root keys, two per registry, kept in `trust/<registry>/root.pub`. They sign the yearly certificates of the online keys the workflows use (`trust/<registry>/certs.json`) and the revocation lists (`trust/<registry>/revocations.json`). The [signing keys](https://docs.termix.site/security/signing-keys) page explains how it works, the yearly renewal and what happens if a key leaks. The `trust:new-key`, `trust:revoke`, `trust:sign` and `trust:check` npm scripts do the actual work.
 
