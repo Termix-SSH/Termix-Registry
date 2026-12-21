@@ -11,3 +11,5 @@ official/signatures.json
 community/signatures.json
 official/reproduced
 tests/compat/core-*.ts
+scripts/themes/core
+themes/index.json

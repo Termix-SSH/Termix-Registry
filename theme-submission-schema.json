@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Termix community theme",
+  "type": "object",
+  "required": ["format", "name", "author", "base", "tokens"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "format": { "const": 1 },
+    "name": { "type": "string", "minLength": 1, "maxLength": 60 },
+    "author": { "type": "string", "minLength": 1, "maxLength": 60 },
+    "base": { "enum": ["dark", "light"] },
+    "tokens": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "anyOf": [{ "type": "string" }, { "type": "number" }]
+      }
+    }
+  }
+}

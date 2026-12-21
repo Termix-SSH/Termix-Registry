@@ -1,0 +1,43 @@
+{
+  "themes": [
+    {
+      "id": "evergreen",
+      "name": "Evergreen",
+      "author": "Termix",
+      "base": "dark",
+      "preview": {
+        "background": "#17211c",
+        "panel": "#1f2b25",
+        "text": "#e3ece5",
+        "accent": "#5fbf8a"
+      },
+      "sha256": "87bb8ab04b390c00c4a117eab835138de8a6fcc0943b37069864f69b50e3621d"
+    },
+    {
+      "id": "paper",
+      "name": "Paper",
+      "author": "Termix",
+      "base": "light",
+      "preview": {
+        "background": "#fbf7ee",
+        "panel": "#f2ecdf",
+        "text": "#2b2620",
+        "accent": "#a2521e"
+      },
+      "sha256": "2345ff3f069f4b23ac577a26b167af6d252929618ecaee17b3bd62184a86838d"
+    },
+    {
+      "id": "plum",
+      "name": "Plum",
+      "author": "Termix",
+      "base": "dark",
+      "preview": {
+        "background": "#1f1a29",
+        "panel": "#2a2337",
+        "text": "#e9e4f2",
+        "accent": "#b58cf2"
+      },
+      "sha256": "eeac8348732a7750ce3e44629fc1554be43019a748e924c6b7e4b663495b57c1"
+    }
+  ]
+}

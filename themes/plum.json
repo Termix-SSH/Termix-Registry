@@ -1,0 +1,29 @@
+{
+  "$schema": "../theme-submission-schema.json",
+  "format": 1,
+  "name": "Plum",
+  "author": "Termix",
+  "base": "dark",
+  "tokens": {
+    "content": "#1f1a29",
+    "frame": "#2a2337",
+    "field": "#17131f",
+    "group": "#2f283d",
+    "hover": "#3a324b",
+    "line": "#4a4060",
+    "fg": "#e9e4f2",
+    "fg-dim": "#b4aac6",
+    "selected": "#47366b",
+    "selected-fg": "#ffffff",
+    "primary": "#4d416a",
+    "primary-fg": "#ffffff",
+    "accent": "#b58cf2",
+    "accent-fg": "#1a1024",
+    "link": "#c3a5f7",
+    "ok": "#8ccf9b",
+    "warn": "#ecc473",
+    "error": "#f5979f",
+    "focus": "#b58cf2",
+    "scrollbar": "#5a4f72"
+  }
+}

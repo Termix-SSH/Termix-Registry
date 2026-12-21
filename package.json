@@ -8,6 +8,8 @@
     "sync": "node scripts/sync.mjs",
     "check:submission": "node scripts/check-submission.mjs",
     "stats": "node scripts/stats.mjs",
+    "themes": "node scripts/themes.mjs",
+    "check:themes": "node scripts/themes.mjs --check",
     "test": "node --test \"translate/*.test.mjs\" \"tests/**/*.test.mjs\"",
     "format": "prettier --write .",
     "format:check": "prettier --check .",

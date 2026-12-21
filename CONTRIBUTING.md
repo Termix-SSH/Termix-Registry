@@ -77,6 +77,36 @@ A plugin can be removed or revoked if it breaks these rules later, stops working
 
 Open a PR that deletes `community/plugins/<id>.json`. If you took over an official plugin, its hand off goes away too, and admins can switch back.
 
+## Submitting a theme
+
+A community theme is one JSON file with a name, an author, a base (`dark` or `light`) and only the tokens it changes. It holds no code.
+
+1. In Termix, open Settings, Look, choose Make your own theme from this one, and export it from the editor.
+2. Fork this repo and add the file as `themes/<id>.json`. The id is lowercase letters, digits and dashes. Set `author` to your name or GitHub username:
+
+   ```json
+   {
+     "$schema": "../theme-submission-schema.json",
+     "format": 1,
+     "name": "My theme",
+     "author": "you",
+     "base": "dark",
+     "tokens": { "content": "#17211c", "accent": "#5fbf8a" }
+   }
+   ```
+
+3. Run `npm ci` and `npm run themes`. It checks every theme and updates `themes/index.json`.
+4. Commit both files and open a pull request.
+
+A theme is checked for these:
+
+- 32 KB at most
+- Only token names Termix has, each with a value of its kind and inside its limits
+- All text at least 4.5 to 1 against what it sits on. Colors that carry text or sit under it can't be see through
+- `field` differs from `content` and `frame`
+
+A theme shows in Termix once it is merged. To remove one, open a pull request that deletes the file and run `npm run themes` again.
+
 ## Questions
 
 Ask in the [Discord](https://discord.gg/jVQGdvHDrf) or open an issue in this repo.

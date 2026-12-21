@@ -1,0 +1,29 @@
+{
+  "$schema": "../theme-submission-schema.json",
+  "format": 1,
+  "name": "Evergreen",
+  "author": "Termix",
+  "base": "dark",
+  "tokens": {
+    "content": "#17211c",
+    "frame": "#1f2b25",
+    "field": "#101813",
+    "group": "#243129",
+    "hover": "#2c3b32",
+    "line": "#3b4c42",
+    "fg": "#e3ece5",
+    "fg-dim": "#a9bbae",
+    "selected": "#2b4a39",
+    "selected-fg": "#ffffff",
+    "primary": "#37493f",
+    "primary-fg": "#ffffff",
+    "accent": "#5fbf8a",
+    "accent-fg": "#0d1a12",
+    "link": "#83d2a8",
+    "ok": "#8fce84",
+    "warn": "#e6c46c",
+    "error": "#f29b90",
+    "focus": "#5fbf8a",
+    "scrollbar": "#4b5f52"
+  }
+}

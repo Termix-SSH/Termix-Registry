@@ -22,9 +22,10 @@
 
 This is the plugin registry for [Termix](https://github.com/Termix-SSH/Termix). Plugins are made by community members, and every version gets checked by a person before it shows up. Admins turn on the community registry from the Plugins page in Termix and can install anything listed here.
 
-There are two lists in here:
+There are three lists in here:
 
 - `community/index.json`: the community plugins
+- `themes/index.json`: color themes people can pick in Termix under Settings, Look
 - `official/index.json`: the old official plugins from before Termix 27.1.0. Most of what they did is built into Termix now. They are no longer maintained, but they stay installable and anyone can take one over
 
 You can also host your own registry and add it to Termix by its URL. See [host your own registry](https://docs.termix.site/develop/registries#host-your-own-registry).
@@ -38,6 +39,12 @@ You can also host your own registry and add it to Termix by its URL. See [host y
 3. Open a pull request here that adds `community/plugins/<id>.json`.
 
 To take over an old official plugin, fork it, keep its id and add `"adopts": "<id>"`. [CONTRIBUTING.md](CONTRIBUTING.md) has the full steps, what reviewers check and what Termix promises plugin authors.
+
+<br />
+
+## Submitting Themes
+
+A theme is one JSON file with colors and sizes, no code. Export your own theme from Termix, add it as `themes/<id>.json`, run `npm run themes` and open a pull request. [CONTRIBUTING.md](CONTRIBUTING.md#submitting-a-theme) has the rules.
 
 <br />
 

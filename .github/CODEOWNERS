@@ -1,5 +1,6 @@
 # These paths need a review from LukeGus.
 /community/ @LukeGus
+/themes/ @LukeGus
 /.github/ @LukeGus
 /keys/ @LukeGus
 /scripts/ @LukeGus

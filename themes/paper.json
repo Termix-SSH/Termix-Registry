@@ -1,0 +1,29 @@
+{
+  "$schema": "../theme-submission-schema.json",
+  "format": 1,
+  "name": "Paper",
+  "author": "Termix",
+  "base": "light",
+  "tokens": {
+    "content": "#fbf7ee",
+    "frame": "#f2ecdf",
+    "field": "#ece5d5",
+    "group": "#eae3d2",
+    "hover": "#e4dcc8",
+    "line": "#d3c8b0",
+    "fg": "#2b2620",
+    "fg-dim": "#5e5446",
+    "selected": "#ecd9b4",
+    "selected-fg": "#1e1a15",
+    "primary": "#ded4bd",
+    "primary-fg": "#2b2620",
+    "accent": "#a2521e",
+    "accent-fg": "#ffffff",
+    "link": "#8a4314",
+    "ok": "#3c6420",
+    "warn": "#7a5200",
+    "error": "#a42c22",
+    "focus": "#a2521e",
+    "scrollbar": "#c4b79c"
+  }
+}
