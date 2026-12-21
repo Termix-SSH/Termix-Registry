@@ -18,11 +18,13 @@
       "ssh-terminal",
       "sso",
       "sync",
+      "tailscale",
       "telemetry",
       "terminal-layout",
       "totp",
       "tunnels",
       "wall-display",
+      "warpgate",
       "webauthn"
     ]
   },
