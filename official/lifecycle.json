@@ -2,6 +2,7 @@
   "builtIn": {
     "27.1.0": [
       "alerts",
+      "audit-tools",
       "classic-layout",
       "classic-themes",
       "docker",
