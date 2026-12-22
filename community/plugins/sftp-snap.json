@@ -1,0 +1,12 @@
+{
+  "$schema": "../../community-submission-schema.json",
+  "id": "sftp-snap",
+  "repository": "https://github.com/mdelgert/termix-sftp-snap-plugin",
+  "maintainers": ["mdelgert"],
+  "versions": [
+    {
+      "version": "1.0.1",
+      "sha256": "6ee5bb5859bbf862aefd64b5c0ff722ff7eaca895385208742486d1870cc43b6"
+    }
+  ]
+}
