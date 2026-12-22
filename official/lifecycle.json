@@ -12,6 +12,7 @@
       "host-status",
       "import-export",
       "ldap",
+      "login-security",
       "opkssh",
       "original-layout",
       "remote-desktop",
