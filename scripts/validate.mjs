@@ -72,7 +72,9 @@ function findIndexes() {
     .readdirSync(root, { withFileTypes: true })
     .filter((entry) => entry.isDirectory() && !entry.name.startsWith("."))
     .filter(
-      (entry) => !["node_modules", "keys", "scripts"].includes(entry.name),
+      // themes has its own index and its own check (npm run check:themes).
+      (entry) =>
+        !["node_modules", "keys", "scripts", "themes"].includes(entry.name),
     )
     .map((entry) => path.join(root, entry.name, "index.json"))
     .filter((file) => fs.existsSync(file));
