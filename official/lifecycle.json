@@ -36,6 +36,7 @@
       "totp",
       "tunnels",
       "vault",
+      "wake-on-lan",
       "wall-display",
       "warpgate",
       "web-endpoint",

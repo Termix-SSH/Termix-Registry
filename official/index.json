@@ -15715,7 +15715,8 @@
         "tabs",
         "uses"
       ],
-      "status": "unmaintained",
+      "status": "built-in",
+      "builtInSince": "27.1.0",
       "versions": [
         {
           "version": "1.1.0",
