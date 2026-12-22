@@ -22,6 +22,7 @@
       "secret-sources",
       "serial",
       "session-recording",
+      "session-sharing",
       "simple-layout",
       "snippets",
       "ssh-terminal",
