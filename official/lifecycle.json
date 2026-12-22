@@ -32,6 +32,7 @@
       "vault",
       "wall-display",
       "warpgate",
+      "web-endpoint",
       "webauthn"
     ]
   },
