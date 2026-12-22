@@ -8695,7 +8695,8 @@
         "tabs",
         "uses"
       ],
-      "status": "unmaintained",
+      "status": "built-in",
+      "builtInSince": "27.1.0",
       "versions": [
         {
           "version": "1.2.1",
@@ -10806,7 +10807,8 @@
         "tabs",
         "uses"
       ],
-      "status": "unmaintained",
+      "status": "built-in",
+      "builtInSince": "27.1.0",
       "versions": [
         {
           "version": "1.1.1",
