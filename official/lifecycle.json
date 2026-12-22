@@ -1,6 +1,7 @@
 {
   "builtIn": {
     "27.1.0": [
+      "acme-ssl",
       "alerts",
       "audit-tools",
       "classic-layout",
