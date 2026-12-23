@@ -49,6 +49,13 @@ runs:
         fi
         node "$TOOLS/node_modules/lockfile-lint/bin/lockfile-lint.js" "${args[@]}"
 
+    - name: Check ignored vulnerabilities are explained
+      shell: bash
+      working-directory: ${{ inputs.directory }}
+      env:
+        TOOLS: ${{ github.action_path }}
+      run: node "$TOOLS/vex-check.mjs" .
+
     - name: Scan for known vulnerabilities
       if: ${{ inputs.osv == 'true' }}
       shell: bash
