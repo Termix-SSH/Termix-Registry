@@ -105,12 +105,77 @@ export function lockOnlyName(title) {
   return String(title).match(/\bbump (\S+)(?: from| in |$)/)?.[1] ?? null;
 }
 
+const ACTION = /uses:\s*([\w./-]+)@[0-9a-f]{40}\s*#\s*v?([\d.]+)/;
+const IMAGE =
+  /^FROM\s+(?:--platform=\S+\s+)?([^\s:@]+):([^\s@]+)@sha256:[0-9a-f]{64}/;
+
+/** Orders versions and image tags by their numbers; 0 when they have none. */
+const order = (a, b) => a.localeCompare(b, "en", { numeric: true });
+
+/**
+ * Moves pinned actions and base images to the ones a diff adds, for when its
+ * patch does not apply because dev pins something else. Never to an older
+ * version. Returns null when the diff changes anything besides pins.
+ */
+export function applyPins(text, diff) {
+  let out = text;
+  for (const line of String(diff).split("\n")) {
+    if (!/^\+(?!\+\+ )/.test(line)) continue;
+    const added = line.slice(1);
+    const action = ACTION.exec(added);
+    const image = IMAGE.exec(added);
+    if (action) {
+      const [pin, name, version] = action;
+      out = out.replace(new RegExp(ACTION, "g"), (old, n, v) =>
+        n === name && order(v, version) < 0 ? pin : old,
+      );
+    } else if (image) {
+      const [, name, tag] = image;
+      const ref = added.match(/\S+@sha256:[0-9a-f]{64}/)[0];
+      out = out.replace(
+        /^(FROM\s+(?:--platform=\S+\s+)?)(\S+)/gm,
+        (old, from, was) => {
+          const [wasName, wasTag] = was.split("@")[0].split(":");
+          return wasName === name && wasTag && order(wasTag, tag) <= 0
+            ? from + ref
+            : old;
+        },
+      );
+    } else {
+      return null;
+    }
+  }
+  return out;
+}
+
+/** The body without the folded release notes, which quote other projects. */
+function withoutDetails(body) {
+  let text = String(body ?? "");
+  let last;
+  do {
+    last = text;
+    text = text.replace(/<details>(?:(?!<details>)[\s\S])*?<\/details>/g, "");
+  } while (text !== last);
+  return text;
+}
+
+/** True when any update in a Dependabot PR changes a major version. */
+export function isMajor(pr) {
+  const re =
+    /^(?:chore(?:\([^)]*\))?: )?(?:bumps?|updates) .*? from v?(\d+)[^\s]* to v?(\d+)/gim;
+  const text = `${pr.title}\n${withoutDetails(pr.body)}`;
+  return [...text.matchAll(re)].some((m) => m[1] !== m[2]);
+}
+
 /**
  * Decides what to do with one Dependabot PR.
  * `mirror` is the mirror PR for the current dev branch, if any.
+ * A major update is never merged here: a person merges it (or its copy).
  */
 export function decide({ pr, dev, mirror }) {
+  const major = isMajor(pr);
   if (!dev) {
+    if (major) return { kind: "wait" };
     if (pr.mergeable === "MERGEABLE" && checksGreen(pr.checks))
       return { kind: "merge-dependabot" };
     return { kind: "wait" };
@@ -122,7 +187,7 @@ export function decide({ pr, dev, mirror }) {
   const note = readNote(mirror.body);
   if (!note || note.sha !== pr.headSha) return { kind: "rebuild" };
   if (mirror.mergeable === "CONFLICTING") return { kind: "rebuild" };
-  if (mirror.mergeable === "MERGEABLE" && checksGreen(mirror.checks))
+  if (!major && mirror.mergeable === "MERGEABLE" && checksGreen(mirror.checks))
     return { kind: "merge-mirror" };
   return { kind: "wait" };
 }

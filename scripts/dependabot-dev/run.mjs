@@ -16,6 +16,7 @@ import { spawnSync } from "node:child_process";
 import fs from "node:fs";
 import path from "node:path";
 import {
+  applyPins,
   applySpecs,
   decide,
   lockOnlyName,
@@ -182,12 +183,20 @@ function build(pr, dev, branch) {
         "--",
         f,
       ]).stdout;
+      const file = path.join(dir, f);
+      const before = fs.existsSync(file) ? fs.readFileSync(file, "utf8") : null;
       const r = sh("git", ["apply", "-3", "--index"], {
         input: patch,
         ok: true,
       });
-      if (r.status !== 0)
+      if (r.status === 0) continue;
+      // dev often pins another digest or version than main, so move the pins
+      const next = applyPins(before ?? "", patch);
+      if (next === null)
         throw new Error(`${f} does not apply on ${dev}: ${r.stderr}`);
+      if (before === null) continue;
+      git("checkout", "-q", "HEAD", "--", f);
+      fs.writeFileSync(file, next);
     }
   }
   for (const d of lockDirs) {

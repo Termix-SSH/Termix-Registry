@@ -1,9 +1,11 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import {
+  applyPins,
   applySpecs,
   checksGreen,
   decide,
+  isMajor,
   lockOnlyName,
   mirrorBranch,
   mirrorNote,
@@ -162,4 +164,70 @@ test("prunable keeps open, recent and other branches", () => {
       "deps/dev-1.2.0/dependabot/npm_and_yarn/zod-4.1.0",
     ],
   );
+});
+
+const sha = (c) => c.repeat(40);
+const digest = (c) => `sha256:${c.repeat(64)}`;
+
+test("pins move onto a dev branch that pins something else", () => {
+  const dev = [
+    `        uses: github/codeql-action/upload-sarif@${sha("c")} # v4.39.6`,
+    `        uses: actions/checkout@${sha("d")} # v7.0.1`,
+    `FROM --platform=$BUILDPLATFORM node:26-slim@${digest("c")} AS deps`,
+    `FROM debian:trixie-slim@${digest("d")}`,
+  ].join("\n");
+  const diff = [
+    "+++ b/x",
+    `-        uses: github/codeql-action/upload-sarif@${sha("a")} # v4.39.5`,
+    `+        uses: github/codeql-action/upload-sarif@${sha("b")} # v4.39.7`,
+    `+FROM node:26-slim@${digest("e")}`,
+  ].join("\n");
+  const out = applyPins(dev, diff);
+  assert.ok(out.includes(`upload-sarif@${sha("b")} # v4.39.7`));
+  assert.ok(out.includes(`node:26-slim@${digest("e")} AS deps`));
+  assert.ok(out.includes(`actions/checkout@${sha("d")}`));
+  assert.ok(out.includes(`debian:trixie-slim@${digest("d")}`));
+});
+
+test("pins never move back, and other changes are refused", () => {
+  const dev = `uses: a/b@${sha("c")} # v5.0.0\nFROM node:28-slim@${digest("c")}`;
+  const diff = `+uses: a/b@${sha("b")} # v4.9.0\n+FROM node:26-slim@${digest("e")}`;
+  assert.equal(applyPins(dev, diff), dev);
+  assert.equal(applyPins(dev, "+        run: echo hi"), null);
+});
+
+test("majors are never merged by the job", () => {
+  const major = (title, body = "") => isMajor({ title, body });
+  assert.ok(major("chore: bump tar from 7.5.22 to 8.0.5"));
+  assert.ok(major("chore: bump node from 24-slim to 26-slim in /docker"));
+  assert.ok(
+    major(
+      "chore: bump the actions group with 2 updates",
+      "Updates `actions/checkout` from 6.0.1 to 7.0.1",
+    ),
+  );
+  assert.ok(!major("chore: bump tar from 7.5.22 to 7.6.0"));
+  assert.ok(!major("chore: bump node from `e6bedef` to `a74d637` in /docker"));
+  assert.ok(
+    !major(
+      "chore: bump a from 1.0.0 to 1.1.0",
+      "<details><summary>x</summary>\n<details>\n</details>\nBumps b from 1 to 2\n</details>",
+    ),
+  );
+
+  const pr = {
+    title: "chore: bump tar from 7.5.22 to 8.0.5",
+    mergeable: "MERGEABLE",
+    checks: [{ status: "COMPLETED", conclusion: "SUCCESS" }],
+    headSha: "aaa",
+  };
+  assert.equal(decide({ pr, dev: null }).kind, "wait");
+  assert.equal(decide({ pr, dev: "dev-1.0.0", mirror: null }).kind, "build");
+  const mirror = {
+    state: "OPEN",
+    mergeable: "MERGEABLE",
+    body: mirrorNote(1, "aaa"),
+    checks: pr.checks,
+  };
+  assert.equal(decide({ pr, dev: "dev-1.0.0", mirror }).kind, "wait");
 });
