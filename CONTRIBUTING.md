@@ -107,6 +107,16 @@ A theme is checked for these:
 
 A theme shows in Termix once it is merged. To remove one, open a pull request that deletes the file and run `npm run themes` again.
 
+## Tests and license
+
+This part is about changing the Registry's own code, not about submitting a plugin. `npm test`, `npm run validate`,
+`npm run check:themes` and `npm run trust:check` run on every pull request to the main branch. A change to a script or a
+shared action adds or updates a test in `tests/`.
+
+By contributing you agree that your work is licensed under Apache 2.0 and that you have the right to give it, as
+[GitHub's terms](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#6-contributions-under-repository-license)
+say.
+
 ## Questions
 
 Ask in the [Discord](https://discord.gg/jVQGdvHDrf) or open an issue in this repo.
