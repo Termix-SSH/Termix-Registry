@@ -395,6 +395,15 @@
       }
     ]
   },
+  "sftp-snap@1.0.1": {
+    "sha256": "6ee5bb5859bbf862aefd64b5c0ff722ff7eaca895385208742486d1870cc43b6",
+    "signatures": [
+      {
+        "keyId": "89d5fca007e3704a",
+        "sig": "J4DxFUQ1apK+/JO0eYpH1VdKn4hr27E9AuVm6j7yn7huDTCcOxoBTsn05Pic2K2lZpSnBKeFCv4HMn/7diVpDQ=="
+      }
+    ]
+  },
   "termix-vscode@1.1.1": {
     "sha256": "7c755e8bb0d1c8f50eb1ad91b80ee2589dce2e3b1f24d98883a4fa448ef747ad",
     "signatures": [

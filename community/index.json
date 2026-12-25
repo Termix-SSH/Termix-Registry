@@ -23,7 +23,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-21T06:51:29.301Z",
+  "updatedAt": "2026-12-25T03:34:03.839Z",
   "plugins": [
     {
       "id": "adb",
@@ -1879,6 +1879,70 @@
             {
               "keyId": "89d5fca007e3704a",
               "sig": "SFA5b3rKDe1wbBZA2k8qlSi9C70YFU3ZjSutN9GZ/tN7BwHmKS+3ap0SMgW2B5amqoBFjSqVmHaUC+GYInrnDw=="
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sftp-snap",
+      "name": "SFTP Snap",
+      "description": "Native restic backups from your hosts to an SFTP target: test, init, back up on a schedule, browse snapshots and restore, with restic's real errors shown.",
+      "author": "Matthew Elgert",
+      "category": "Files & Transfer",
+      "repository": "https://github.com/mdelgert/termix-sftp-snap-plugin",
+      "icon": "HardDriveUpload",
+      "features": [
+        "SFTP only: restic's native sftp: backend, custom ports and IPv6 included",
+        "Log in to the target with a pasted key or the source host's own ssh setup; pick the target from your saved Termix hosts",
+        "Repository password and keys kept in Termix's encrypted secrets, never on a command line",
+        "Test connection (restic cat config) and Init repo (restic init) buttons",
+        "Backup jobs with paths, excludes, daily/weekly/custom cron schedules and keep-last/daily/weekly/monthly retention",
+        "Run backup now; long runs are detached on the host and polled, with run history and logs",
+        "Browse snapshots one folder at a time (never a recursive listing) and restore all or chosen paths",
+        "restic's real exit code and stderr shown on every failure, with a hint",
+        "Operations for Automations and Operations Center: run backup, list snapshots, restore"
+      ],
+      "docs": "https://github.com/mdelgert/termix-sftp-snap-plugin/tree/main/docs",
+      "contributes": [
+        "operations",
+        "permissions",
+        "tabs"
+      ],
+      "versions": [],
+      "gated": [
+        {
+          "version": "1.0.1",
+          "api": "2",
+          "url": "https://github.com/mdelgert/termix-sftp-snap-plugin/releases/download/v1.0.1/sftp-snap-1.0.1.tmxplug",
+          "sha256": "6ee5bb5859bbf862aefd64b5c0ff722ff7eaca895385208742486d1870cc43b6",
+          "signature": "C+Bl38EkEK69zi9fnPtKt9IJdJxSXaZ1+1yq0QZJNAX7crCKh7jr7hU4a7lZYMqc/iiN3wSLkm8ZdtAfq2xpBA==",
+          "size": 149550,
+          "capabilities": [
+            "ui:surface",
+            "network:serve",
+            "hosts:read",
+            "ssh:connect",
+            "credentials:use",
+            "kv:own",
+            "secrets:own",
+            "users:impersonate",
+            "operations:provide"
+          ],
+          "engine": {
+            "api": "^2.0.0",
+            "termix": ">=26.11.2-0"
+          },
+          "releaseNotesUrl": "https://github.com/mdelgert/termix-sftp-snap-plugin/releases/tag/v1.0.1",
+          "notes": "### Changed\n\n- The SSH key field's placeholder now reads \"Paste your OpenSSH private key here\" instead of showing a key header.\n- Test fixtures no longer contain anything that looks like a real private key or a system credential file path, so automated secret scanners don't flag the source. No behaviour changes.",
+          "provenance": {
+            "url": "https://github.com/mdelgert/termix-sftp-snap-plugin/releases/download/v1.0.1/sftp-snap-1.0.1.tmxplug.sigstore.json"
+          },
+          "publishedAt": "2026-12-22T01:26:21.000Z",
+          "signatures": [
+            {
+              "keyId": "89d5fca007e3704a",
+              "sig": "J4DxFUQ1apK+/JO0eYpH1VdKn4hr27E9AuVm6j7yn7huDTCcOxoBTsn05Pic2K2lZpSnBKeFCv4HMn/7diVpDQ=="
             }
           ]
         }
