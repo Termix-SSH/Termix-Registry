@@ -5,6 +5,10 @@
   "maintainers": ["mdelgert"],
   "versions": [
     {
+      "version": "1.2.5",
+      "sha256": "0bcb8187dff2c73b8f7d81a23b86224ffa5aea81b4accb2f10bc6a1480906fa2"
+    },
+    {
       "version": "1.0.0",
       "sha256": "addadd2470f7b0ea93da189946bbe2edec4293ee7eb161554595616e79a6ec18"
     }
