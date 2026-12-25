@@ -23,7 +23,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-11T12:16:14.656Z",
+  "updatedAt": "2026-12-25T23:18:19.925Z",
   "plugins": [
     {
       "id": "acme-ssl",
@@ -534,6 +534,49 @@
       ],
       "gated": [
         {
+          "version": "1.4.7",
+          "api": "2",
+          "url": "https://github.com/Termix-SSH/Plugin-AI/releases/download/v1.4.7/ai-1.4.7.tmxplug",
+          "sha256": "f334d202782c92bea7abfa3004a4b19c9d99659aa71cb7cdf9c60076e492e99d",
+          "signature": "6EdOAlvUGn7u3mtnXC62yU2mcDE7iVLDn1ga8phuuO8jhTvsLMxa9lGwUENX17pPhYAD/edu4nwjoFQWGZSgDQ==",
+          "size": 3812922,
+          "capabilities": [
+            "hosts:read",
+            "hosts:write",
+            "credentials:use",
+            "ssh:connect",
+            "db:own",
+            "secrets:own",
+            "network:outbound",
+            "notify:send",
+            "network:serve",
+            "ui:surface",
+            "users:impersonate",
+            "users:read",
+            "events:core",
+            "process:spawn",
+            "operations:invoke",
+            "network:sockets",
+            "files:own"
+          ],
+          "engine": {
+            "api": "^2.0.0",
+            "termix": ">=26.11.2-0"
+          },
+          "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-AI/releases/tag/v1.4.7",
+          "notes": "### Added\n\n- Pick the provider right in the AI panel beside a terminal. Your choice is remembered\n\n### Fixed\n\n- OpenAI compatible servers work when the address leaves out /v1. Before, the models showed up but every message failed with a 404",
+          "provenance": {
+            "url": "https://github.com/Termix-SSH/Plugin-AI/releases/download/v1.4.7/ai-1.4.7.tmxplug.sigstore.json"
+          },
+          "publishedAt": "2026-12-25T23:15:53.000Z",
+          "signatures": [
+            {
+              "keyId": "a7b173b2ec703171",
+              "sig": "tNOWvRzjstZHAAzU5wDxzIC6cV5FAWe1ZLXDi4nlQdjt3VVMW5xy63gsCeDTQYJnRiyGMR+eK/j9xyAC9UQaCw=="
+            }
+          ]
+        },
+        {
           "version": "1.4.6",
           "api": "2",
           "url": "https://github.com/Termix-SSH/Plugin-AI/releases/download/v1.4.6/ai-1.4.6.tmxplug",
@@ -564,11 +607,11 @@
             "termix": ">=26.11.2-0"
           },
           "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-AI/releases/tag/v1.4.6",
-          "notes": "### Fixed\n\n- Exposure history cleanup runs when AI starts so daily restarts do not skip it",
           "provenance": {
             "url": "https://github.com/Termix-SSH/Plugin-AI/releases/download/v1.4.6/ai-1.4.6.tmxplug.sigstore.json"
           },
           "publishedAt": "2026-12-11T05:46:15.000Z",
+          "notes": "### Fixed\n\n- Exposure history cleanup runs when AI starts so daily restarts do not skip it",
           "signatures": [
             {
               "keyId": "a7b173b2ec703171",
@@ -6227,6 +6270,7 @@
         "Termix connects to the KVM, so it works for KVMs your browser cannot reach",
         "Power on, shut down, hard power off and reset through the KVM",
         "Mount ISO images as a USB drive or CD (PiKVM, NanoKVM)",
+        "PiKVM GPIO menu: switch the ports of a multiport KVM switch and use relays and LEDs",
         "Ctrl+Alt+Del and other shortcuts, paste text and screenshots",
         "Wake-on-LAN, alerts when a KVM goes offline, and the ip-kvm.power service",
         "Link a KVM to a Termix host"
@@ -6242,6 +6286,43 @@
       ],
       "versions": [],
       "gated": [
+        {
+          "version": "1.2.0",
+          "api": "2",
+          "url": "https://github.com/Termix-SSH/Plugin-IP-KVM/releases/download/v1.2.0/ip-kvm-1.2.0.tmxplug",
+          "sha256": "82130617bf974ee7c475bd1678f75738b6d12b00f7c327d35f213a5e43b25443",
+          "signature": "nIWFD+8o8HEqWu5hrkRAhfQYX2M2Vw/hL5BgHCGpbvMgI5SQzZasQVUUruD6sCAJHEbTUVMsiCSVPwcTawEbAQ==",
+          "size": 317051,
+          "capabilities": [
+            "db:own",
+            "events:core",
+            "hosts:read",
+            "network:sockets",
+            "network:outbound",
+            "network:serve",
+            "notify:send",
+            "operations:provide",
+            "secrets:own",
+            "ui:surface",
+            "users:impersonate"
+          ],
+          "engine": {
+            "api": "^2.0.0",
+            "termix": ">=26.11.2-0"
+          },
+          "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-IP-KVM/releases/tag/v1.2.0",
+          "notes": "### Added\n\n- GPIO tab and a GPIO menu in the screen toolbar for PiKVM and GL.iNet Comet, laid out like the GPIO menu in PiKVM's own web UI. Switch the ports of a multiport KVM switch (4, 8 or more ports) with the active port lit, press buttons, flip relays and watch LEDs. The menu is named after the title set on the KVM, like KVM Switcher\n- GPIO permission, given to admins, to see and use the GPIO menu\n\n### Fixed\n\n- NanoKVM logs in again on firmware with user accounts, which failed with \"The KVM refused the login\"\n- Typing and clicking on a PiKVM screen reach the machine again. The connection that carries keys and the mouse opened before the video started, and Termix missed that it had, so key presses waited forever while Paste text still worked",
+          "provenance": {
+            "url": "https://github.com/Termix-SSH/Plugin-IP-KVM/releases/download/v1.2.0/ip-kvm-1.2.0.tmxplug.sigstore.json"
+          },
+          "publishedAt": "2026-12-25T23:15:47.000Z",
+          "signatures": [
+            {
+              "keyId": "a7b173b2ec703171",
+              "sig": "Pvl9ObRB8TW22qzP6Q9YB09db7kFmzLEQeo+J7xDxNfehzAcYWeuDLl7/of015JDp/GibHpcQgOH+BKeK5tQDg=="
+            }
+          ]
+        },
         {
           "version": "1.1.0",
           "api": "2",
@@ -6267,11 +6348,11 @@
             "termix": ">=26.11.2-0"
           },
           "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-IP-KVM/releases/tag/v1.1.0",
-          "notes": "### Changed\n\n- Runs in its own process on Termix 26.11.2 and later, with no access to the server beyond what Termix allows it\n- Its process stops when it has nothing to watch or run, and Termix starts it again when there is work, which saves memory on Termix 26.11.2 and later\n- Its page part no longer keeps running in the background just to refresh the device list, which saves memory in the browser\n\n### Fixed\n\n- JetKVM screen shows again on firmware 0.5.9 and later, which only takes the connection over a WebSocket. The Info tab shows its version again\n- Refuses private addresses written in IPv4-compatible (`::10.0.0.1`) or NAT64 (`64:ff9b::10.0.0.1`) form",
           "provenance": {
             "url": "https://github.com/Termix-SSH/Plugin-IP-KVM/releases/download/v1.1.0/ip-kvm-1.1.0.tmxplug.sigstore.json"
           },
           "publishedAt": "2026-11-18T06:29:17.000Z",
+          "notes": "### Changed\n\n- Runs in its own process on Termix 26.11.2 and later, with no access to the server beyond what Termix allows it\n- Its process stops when it has nothing to watch or run, and Termix starts it again when there is work, which saves memory on Termix 26.11.2 and later\n- Its page part no longer keeps running in the background just to refresh the device list, which saves memory in the browser\n\n### Fixed\n\n- JetKVM screen shows again on firmware 0.5.9 and later, which only takes the connection over a WebSocket. The Info tab shows its version again\n- Refuses private addresses written in IPv4-compatible (`::10.0.0.1`) or NAT64 (`64:ff9b::10.0.0.1`) form",
           "signatures": [
             {
               "keyId": "a7b173b2ec703171",
@@ -15042,6 +15123,49 @@
       "versions": [],
       "gated": [
         {
+          "version": "1.0.3",
+          "api": "2",
+          "url": "https://github.com/Termix-SSH/Plugin-Uptime/releases/download/v1.0.3/uptime-1.0.3.tmxplug",
+          "sha256": "3fecda269a3d129bb5923fadba24bb3587764fa6db902bd2e5539ba25041fcbb",
+          "signature": "OjEnPtNzZyGlKlR1ANPd2jRCDNKbnUGBbpigB8lM+2AWgttQqV4tdAbqG04XTQCA7zLpoFuqR/XoDQiBZwYdBw==",
+          "size": 494936,
+          "capabilities": [
+            "hosts:read",
+            "hosts:write",
+            "credentials:use",
+            "ssh:connect",
+            "network:serve",
+            "network:probe",
+            "process:spawn",
+            "db:own",
+            "db:core-refs",
+            "files:own",
+            "secrets:own",
+            "notify:send",
+            "users:impersonate",
+            "events:core",
+            "ui:surface",
+            "operations:provide",
+            "network:sockets"
+          ],
+          "engine": {
+            "api": "^2.0.0",
+            "termix": ">=26.11.2-0"
+          },
+          "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-Uptime/releases/tag/v1.0.3",
+          "notes": "### Fixed\n\n- Every new outage sends its down alert, also when the alert of an earlier outage is still unread",
+          "provenance": {
+            "url": "https://github.com/Termix-SSH/Plugin-Uptime/releases/download/v1.0.3/uptime-1.0.3.tmxplug.sigstore.json"
+          },
+          "publishedAt": "2026-12-25T23:15:44.000Z",
+          "signatures": [
+            {
+              "keyId": "a7b173b2ec703171",
+              "sig": "tAAKiU5IMqPUqWyNfBx70Oj+zyw8du5BXif8kWKPASEG3NaaMYVlLwiHKDTN4oIkEtKeo0hdiCAaYy2rUSzVBA=="
+            }
+          ]
+        },
+        {
           "version": "1.0.2",
           "api": "2",
           "url": "https://github.com/Termix-SSH/Plugin-Uptime/releases/download/v1.0.2/uptime-1.0.2.tmxplug",
@@ -15072,11 +15196,11 @@
             "termix": ">=26.11.2-0"
           },
           "releaseNotesUrl": "https://github.com/Termix-SSH/Plugin-Uptime/releases/tag/v1.0.2",
-          "notes": "### Fixed\n\n- Search and view controls fit on narrow screens",
           "provenance": {
             "url": "https://github.com/Termix-SSH/Plugin-Uptime/releases/download/v1.0.2/uptime-1.0.2.tmxplug.sigstore.json"
           },
           "publishedAt": "2026-12-11T09:44:34.000Z",
+          "notes": "### Fixed\n\n- Search and view controls fit on narrow screens",
           "signatures": [
             {
               "keyId": "a7b173b2ec703171",
