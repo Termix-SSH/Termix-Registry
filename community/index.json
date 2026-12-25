@@ -23,7 +23,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-25T03:34:03.839Z",
+  "updatedAt": "2026-12-25T03:40:00.787Z",
   "plugins": [
     {
       "id": "adb",
@@ -644,10 +644,42 @@
       "docs": "https://github.com/mdelgert/termix-gliff-plugin/tree/main/docs",
       "contributes": [
         "permissions",
+        "settings",
         "tabs"
       ],
       "versions": [],
       "gated": [
+        {
+          "version": "1.2.5",
+          "api": "2",
+          "url": "https://github.com/mdelgert/termix-gliff-plugin/releases/download/v1.2.5/gliff-1.2.5.tmxplug",
+          "sha256": "0bcb8187dff2c73b8f7d81a23b86224ffa5aea81b4accb2f10bc6a1480906fa2",
+          "signature": "39wrzGPN635enMeNKrooC9R3/Dp7oaWSVBxRkgdeaVNs1+ZbP5fdUp+W6YMSwrNh1bS9xVgT2MGmiQEOgeV8Cw==",
+          "size": 177698,
+          "capabilities": [
+            "ui:surface",
+            "network:serve",
+            "hosts:read",
+            "ssh:connect",
+            "credentials:use"
+          ],
+          "engine": {
+            "api": "^2.0.0",
+            "termix": ">=26.11.2-0"
+          },
+          "releaseNotesUrl": "https://github.com/mdelgert/termix-gliff-plugin/releases/tag/v1.2.5",
+          "notes": "No new capabilities.\n\n### Added\n\n- **Double-click the Super button to lock Super on.** It stays down across any number of keys (hop workspaces\n  1, 2, 3 or close several windows) until you click the button again; a lock icon and a solid, outlined button\n  show it. A single click is still one-shot Super. A lock is also released on disconnect, when the stream ends\n  or drops, when the browser window loses focus, on Shift+Escape or when you click outside the desktop. A\n  double click presses Super once (the second click turns the first click's one-shot into the lock), and a\n  double click on a locked button just releases it",
+          "provenance": {
+            "url": "https://github.com/mdelgert/termix-gliff-plugin/releases/download/v1.2.5/gliff-1.2.5.tmxplug.sigstore.json"
+          },
+          "publishedAt": "2026-12-21T08:05:25.000Z",
+          "signatures": [
+            {
+              "keyId": "89d5fca007e3704a",
+              "sig": "cZFQvVYE9b3ozw7zGnzyvJtK4gNsDp/Gx2sLDiC5eX7JZAzKeGDtKrBzRKI3hlaS8T85Vlk1sSl9Rm13hVbYBg=="
+            }
+          ]
+        },
         {
           "version": "1.0.0",
           "api": "2",

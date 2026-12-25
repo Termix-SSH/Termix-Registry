@@ -125,6 +125,15 @@
       }
     ]
   },
+  "gliff@1.2.5": {
+    "sha256": "0bcb8187dff2c73b8f7d81a23b86224ffa5aea81b4accb2f10bc6a1480906fa2",
+    "signatures": [
+      {
+        "keyId": "89d5fca007e3704a",
+        "sig": "cZFQvVYE9b3ozw7zGnzyvJtK4gNsDp/Gx2sLDiC5eX7JZAzKeGDtKrBzRKI3hlaS8T85Vlk1sSl9Rm13hVbYBg=="
+      }
+    ]
+  },
   "herdr@1.0.0": {
     "sha256": "68a43323b11b155d964a93447cbfe2cc63b58e14dd5a1d7dcdd0fafb76f9dbf6",
     "signatures": [
