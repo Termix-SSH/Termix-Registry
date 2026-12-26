@@ -5,6 +5,10 @@
   "maintainers": ["vcaligiuri"],
   "versions": [
     {
+      "version": "1.0.1",
+      "sha256": "d446fa676795d0e0820a30e0dbe39539a580a6bf4fca8e3a4e91029412ede0d3"
+    },
+    {
       "version": "1.0.0",
       "sha256": "6f08987b6dbb828aeac41d5b0b5f16addcd94cefd0bde9a2e723ad059f1b961a"
     }
