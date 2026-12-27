@@ -45,6 +45,8 @@ const { values: args } = parseArgs({
     // The server holds about 14 requests at once and shares them with the
     // bot. More than that makes it drop and redo work.
     concurrency: { type: "string", default: "8" },
+    // "docs" for long form text, see buildPrompt.
+    style: { type: "string", default: "ui" },
     retranslate: { type: "boolean", default: false },
     plan: { type: "boolean", default: false },
   },
@@ -54,6 +56,11 @@ if (!args.source || !args.out) {
   console.error(
     "usage: translate.mjs --source en.json --out translated/ [--languages file] [--only de,fr] [--retranslate] [--plan]",
   );
+  process.exit(1);
+}
+
+if (!["ui", "docs"].includes(args.style)) {
+  console.error('--style must be "ui" or "docs"');
   process.exit(1);
 }
 
@@ -80,12 +87,11 @@ function writeSummary() {
 
 const builtIn = readJson(path.join(here, "languages.json"));
 let languages = args.languages ? readJson(args.languages) : builtIn;
-const describe = (list) =>
-  list
-    .map((l) => `${l.code}:${l.file}`)
-    .sort()
-    .join(",");
-if (args.languages && describe(languages) !== describe(builtIn)) {
+// A shorter list is fine, a language the built-in list lacks is not.
+const known = new Set(builtIn.map((l) => `${l.code}:${l.file}`));
+const unknown = languages.filter((l) => !known.has(`${l.code}:${l.file}`));
+const missing = args.style === "ui" && languages.length < builtIn.length;
+if (unknown.length || missing) {
   warn(
     `${args.languages} differs from the translator's languages.json. Keep them in sync.`,
   );
@@ -166,7 +172,7 @@ async function translateChunk(job, chunk) {
     messages: [
       {
         role: "system",
-        content: buildPrompt(job.language, job.cats, glossary),
+        content: buildPrompt(job.language, job.cats, glossary, args.style),
       },
       { role: "user", content: JSON.stringify(input, null, 1) },
     ],

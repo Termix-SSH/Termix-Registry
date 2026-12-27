@@ -16,6 +16,10 @@ inputs:
     description: Translate every string again, not only new or changed ones
     required: false
     default: "false"
+  style:
+    description: ui for app strings, docs for the text of a docs site
+    required: false
+    default: ui
   api-key:
     description: TERMIX_LLM_API_KEY. Without it the step warns and does nothing.
     required: false
@@ -32,8 +36,9 @@ runs:
         OUT: ${{ inputs.out }}
         LANGUAGES: ${{ inputs.languages }}
         RETRANSLATE: ${{ inputs.retranslate }}
+        STYLE: ${{ inputs.style }}
       run: |
-        args=(--source "$SOURCE" --out "$OUT")
+        args=(--source "$SOURCE" --out "$OUT" --style "$STYLE")
         [ -n "$LANGUAGES" ] && args+=(--languages "$LANGUAGES")
         [ "$RETRANSLATE" = "true" ] && args+=(--retranslate)
         node "$GITHUB_ACTION_PATH/translate.mjs" "${args[@]}"
