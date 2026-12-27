@@ -215,7 +215,9 @@ export function buildPrompt(language, cats, glossary, style = "ui") {
           "- Write short, natural UI text the way a native app in this language would. Use the usual words for common actions like Save, Cancel and Settings.",
         ]),
     "- Be consistent: translate the same English term the same way everywhere.",
-    "- Use a friendly, neutral tone. Address the user the way modern apps in this language do.",
+    docs && glossary.address?.[language.code]
+      ? `- Use a friendly, neutral tone. How to address the reader, everywhere: ${glossary.address[language.code]}.`
+      : "- Use a friendly, neutral tone. Address the user the way modern apps in this language do.",
     `- Never translate these names: ${glossary.keep.join(", ")}.`,
     "",
     "Meaning of common terms:",

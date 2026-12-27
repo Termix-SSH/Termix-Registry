@@ -68,5 +68,19 @@
     "folder: a group of hosts in the sidebar",
     "terminal: the SSH terminal window",
     "split view: showing several tabs side by side"
-  ]
+  ],
+  "address": {
+    "de": "formal: Sie, Ihr. Never du",
+    "fr": "formal: vous, votre. Never tu",
+    "es-ES": "informal: tú, tu. Never usted",
+    "it": "informal: tu, tuo. Never Lei",
+    "pt-BR": "você, seu",
+    "nl": "informal: je, jouw. Never u",
+    "pl": "informal second person: możesz, twój. Never Pan or Państwo",
+    "ru": "formal: вы, ваш, lower case. Never ты",
+    "tr": "formal second person: siz, yapabilirsiniz",
+    "zh-CN": "你. Never 您",
+    "ja": "polite です and ます style",
+    "ko": "polite 합니다 style"
+  }
 }
