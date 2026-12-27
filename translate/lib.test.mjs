@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 import {
   buildLanguageFile,
+  buildPrompt,
   buildRequest,
   buildUnits,
   checkString,
@@ -212,4 +213,23 @@ test("a stream that stops early or reports an error throws", async () => {
     yield 'data: {"error":{"message":"boom"}}\n\n';
   }
   await assert.rejects(readStream(bad()), /boom/);
+});
+
+test("the docs prompt asks for full sentences, the default stays UI text", () => {
+  const language = { code: "de", name: "German" };
+  const glossary = {
+    keep: ["Termix"],
+    terms: ["host: a server"],
+    address: { de: "Sie" },
+  };
+  const ui = buildPrompt(language, ["one", "other"], glossary);
+  const docs = buildPrompt(language, ["one", "other"], glossary, "docs");
+  assert.match(ui, /user interface strings/);
+  assert.match(ui, /short, natural UI text/);
+  assert.match(docs, /documentation website/);
+  assert.match(docs, /Do not shorten/);
+  assert.match(docs, /everywhere: Sie\./);
+  assert.doesNotMatch(ui, /everywhere: Sie/);
+  assert.doesNotMatch(docs, /short, natural UI text/);
+  for (const prompt of [ui, docs]) assert.match(prompt, /{{placeholders}}/);
 });

@@ -189,21 +189,35 @@ export function toJson(value) {
   return `${JSON.stringify(value, null, 2)}\n`;
 }
 
-export function buildPrompt(language, cats, glossary) {
+/** The system prompt. The style is "ui" for app strings or "docs" for a docs site. */
+export function buildPrompt(language, cats, glossary, style = "ui") {
+  const docs = style === "docs";
   return [
-    `You translate user interface strings for Termix, a self-hosted server management app (SSH terminal, file manager, remote desktop, tunnels, host metrics, Docker and more). Translate from English into ${language.name}.`,
+    `You translate ${docs ? "the documentation website of" : "user interface strings for"} Termix, a self-hosted server management app (SSH terminal, file manager, remote desktop, tunnels, host metrics, Docker and more). Translate from English into ${language.name}.`,
     "",
     "Input is a JSON object of numbered entries. Return a JSON object with the same numbers.",
     '- An entry with "text": return its translation as a string.',
     `- An entry with "forms" is a plural. Return an object with exactly these plural categories for ${language.name}: ${cats.join(", ")}. Each must be correct for a count in that category. The "other" form must keep every placeholder from the English "other" form, like {{count}}.`,
-    '- "key" is the string\'s id in the app. Use it only for context. Never translate or return it.',
+    `- "key" is the string's id${docs ? "" : " in the app"}. Use it only for context. Never translate or return it.`,
     "",
     "Rules:",
     "- Keep {{placeholders}} exactly as written. Do not translate or remove them.",
     "- Keep line breaks, leading and trailing spaces, and Markdown.",
-    "- Write short, natural UI text the way a native app in this language would. Use the usual words for common actions like Save, Cancel and Settings.",
+    ...(docs
+      ? [
+          "- The entries are paragraphs, headings, list items and table cells of guides, in page order. Use the entries around one as context.",
+          "- Translate the full meaning of every sentence. Do not shorten, summarize or add anything.",
+          "- Write clear, natural sentences, the way good technical documentation in this language reads. Do not follow English word order.",
+          "- A placeholder stands for code, a link target or a tag. {{l1}}text{{/l1}} is a link: translate the text and keep both markers around it. Move placeholders to where the grammar needs them.",
+          "- Names of buttons, menus and settings: use the usual words an app in this language would show.",
+        ]
+      : [
+          "- Write short, natural UI text the way a native app in this language would. Use the usual words for common actions like Save, Cancel and Settings.",
+        ]),
     "- Be consistent: translate the same English term the same way everywhere.",
-    "- Use a friendly, neutral tone. Address the user the way modern apps in this language do.",
+    docs && glossary.address?.[language.code]
+      ? `- Use a friendly, neutral tone. How to address the reader, everywhere: ${glossary.address[language.code]}.`
+      : "- Use a friendly, neutral tone. Address the user the way modern apps in this language do.",
     `- Never translate these names: ${glossary.keep.join(", ")}.`,
     "",
     "Meaning of common terms:",
