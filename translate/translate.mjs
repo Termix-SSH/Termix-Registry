@@ -32,7 +32,7 @@ import {
 const here = path.dirname(fileURLToPath(import.meta.url));
 const BASE_URL =
   process.env.TERMIX_LLM_BASE_URL || "https://llm.termix.site/v1";
-const MODEL = process.env.TERMIX_LLM_MODEL || "qwen3.6-27b";
+const MODEL = process.env.TERMIX_LLM_MODEL || "qwen4-35b-a3b";
 const ROUNDS = 3;
 
 const { values: args } = parseArgs({
