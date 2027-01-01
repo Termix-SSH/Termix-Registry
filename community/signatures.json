@@ -107,6 +107,33 @@
       }
     ]
   },
+  "doorman@1.0.0": {
+    "sha256": "3538a09e45b20a47d2310f034de0014afe73853a29412976a2e0ba865591ecf9",
+    "signatures": [
+      {
+        "keyId": "89d5fca007e3704a",
+        "sig": "2Uu4wueieDpfk1Yvy1UeWUyItrSGmTgo9j5l3M1C0yI/jq7jmMGFnD+d+DHhPaZ6XqhOHqA6oMCTKm0Ni7JFBw=="
+      }
+    ]
+  },
+  "gliff@1.0.0": {
+    "sha256": "addadd2470f7b0ea93da189946bbe2edec4293ee7eb161554595616e79a6ec18",
+    "signatures": [
+      {
+        "keyId": "89d5fca007e3704a",
+        "sig": "m10xEPIc/NBxF2bXKNrr0NLgYlUBzkNMMkPWqFVDwsKggU/i3E4evJnQPzhj52a08/P0k5GFXZSnstX5ncSRCQ=="
+      }
+    ]
+  },
+  "gliff@1.2.5": {
+    "sha256": "0bcb8187dff2c73b8f7d81a23b86224ffa5aea81b4accb2f10bc6a1480906fa2",
+    "signatures": [
+      {
+        "keyId": "89d5fca007e3704a",
+        "sig": "cZFQvVYE9b3ozw7zGnzyvJtK4gNsDp/Gx2sLDiC5eX7JZAzKeGDtKrBzRKI3hlaS8T85Vlk1sSl9Rm13hVbYBg=="
+      }
+    ]
+  },
   "herdr@1.0.0": {
     "sha256": "68a43323b11b155d964a93447cbfe2cc63b58e14dd5a1d7dcdd0fafb76f9dbf6",
     "signatures": [
@@ -350,6 +377,15 @@
       }
     ]
   },
+  "pve-power@0.8.4": {
+    "sha256": "0dd4926755113a0de2f2bcbd4ee29eef667df11eabca3562962f4ab9a053ed8c",
+    "signatures": [
+      {
+        "keyId": "89d5fca007e3704a",
+        "sig": "bqowq0dJe1S48NPy4J/Jse+yqyHHrGBLZ9YCvA6OzmKVmrGw2tWNPuleyppNgBZ9vOch7T1FlSyKEQEMe4UsBg=="
+      }
+    ]
+  },
   "runbooks@1.4.18": {
     "sha256": "8492122bc062a90ffdd9b4a3c1b8e331047f135392d7c686911705b6312da917",
     "signatures": [
@@ -365,6 +401,15 @@
       {
         "keyId": "89d5fca007e3704a",
         "sig": "SFA5b3rKDe1wbBZA2k8qlSi9C70YFU3ZjSutN9GZ/tN7BwHmKS+3ap0SMgW2B5amqoBFjSqVmHaUC+GYInrnDw=="
+      }
+    ]
+  },
+  "sftp-snap@1.0.1": {
+    "sha256": "6ee5bb5859bbf862aefd64b5c0ff722ff7eaca895385208742486d1870cc43b6",
+    "signatures": [
+      {
+        "keyId": "89d5fca007e3704a",
+        "sig": "J4DxFUQ1apK+/JO0eYpH1VdKn4hr27E9AuVm6j7yn7huDTCcOxoBTsn05Pic2K2lZpSnBKeFCv4HMn/7diVpDQ=="
       }
     ]
   },
