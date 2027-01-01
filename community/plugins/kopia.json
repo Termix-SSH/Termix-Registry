@@ -1,0 +1,12 @@
+{
+  "$schema": "../../community-submission-schema.json",
+  "id": "kopia",
+  "repository": "https://github.com/vcaligiuri/termix-kopia",
+  "maintainers": ["vcaligiuri"],
+  "versions": [
+    {
+      "version": "1.0.0",
+      "sha256": "87c07a7efc904ae57c57ceb837fee282475753e1462c937f4364dde3a1155749"
+    }
+  ]
+}
